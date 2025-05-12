@@ -21,7 +21,7 @@ class Brand(db.Model):
     # Fabric colums : niet zeker of dit wel de juiste manier is om dit te doen hoor
     polyester = db.Column(db.Integer, nullable = False, default=0)
     cotton = db.Column(db.Integer, nullable = False, default=0)
-    polyester = db.Column(db.Integer, nullable = False, default=0)
+    viscose = db.Column(db.Integer, nullable = False, default=0)
 
     #mixed = db.Column(db.Integer, nullable = False)
     mixed_fabrics_count = db.Column(db.Integer, nullable=False, default=0)
@@ -34,5 +34,3 @@ class Brand(db.Model):
     
     def __repr__(self):
         return f"<Brand {self.name}>"
-
-

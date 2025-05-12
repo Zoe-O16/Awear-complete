@@ -1,7 +1,6 @@
 6/5/2025
 Behind on everything.
 
-
 Need to do: create functional system of import/ models/ create at first, just import the name of the brand and all fabric types & display these
 
 App should contain index and search (and save / compare later)
@@ -27,7 +26,6 @@ Doel voor vandaag:
 - Opdracht voor morgen klaar hebben
 - en dan morgen alleen finetunen
 
-
 Dus:
 - Scraper uitzoeken: eerste versie met minimaal resultaat, 1 brand en als er meer kunnen dan fantastisch
 - Basic log uitzoeken: zorg ervoor dat de database alles goed opslaat en kijk hoe het ook alweer werkte
@@ -47,28 +45,28 @@ hoe omgaan met fabric colums?
 scraper fixen
 database fixen
 
+ik blijf deze error krijgen: Error handling popups: Message: 
+Hoe kan ik hier nou mee omgaan? suggesties:
+- langer wachten
+-  kijken of ie de window wel goed pakt 
 
-9/5/2025
-Voorbereiding versie 1:
-Wat was het lastigste om uit te vinden of te maken?
-Het lastigste om te maken is de scraping tool. Het heeft tijd gekost om uit te zoeken welke scraping tool het beste is (Selenium), hoe deze werkt, en hoe ik het goed geïnstalleerd krijg op mijn laptop, maar dit verliep nog soepel. 
-Het lastigste (dit was wel naar verwachting) is dat commerciele sites als zalando niet echt scraping friendly zijn, en dat ik goed uit moet zoeken hoe ik pop ups wegklik zodat mijn bot bij de juiste data kan.
-Hierdoor zat ik echt met loose stukjes code half overgenomen van tutorials en toegepast op de site maar werkte er nog niks. Dit heb ik donderdagavond gestructureerd, maar toen liep ik tegen de pop-ups op Zalando aan.
-
-Waar en waarom ben je afgeweken van het oorspronkelijke ontwerp?
-
-Ik ben afgweken van het idee om een individueel item te checken, omdat ik uiteindelijk denk dat een heel merk kunnen checken meer impact heeft. Wat betreft de analse, merk ik dat met de hoeveelheid tijd die het kost, het wel het beste is om het zo klein mogelijk te houden, dus om echt alleen materiaal te gebruiken.
-Voor nu is mijn score ook niet zo genuanceerd, het geeft alleen een slechte score als er polyester is. Ook heb ik tot nu toe maar 1 webpagina gescraped, en dus maar 1 merk als mogelijkheid
-
-Wat is er nog onzeker aan het project en hoe ga je dit uitzoeken?
-
-Ik weet op zich wat er uitgebreid moet worden qua functies die ik al wel heb, maar ik weet nog niet hoe ik bijvoorbeeld ervoor kan zorgen dat mensen brands kunnen vergelijken en hoe ik ervoor kan zorgen dat 
+hoe zit het als een item in meerdere kleuren bestaat?
+- artikelnummer: fuzzy matching - als het erg op elkaar lijkt
 
 
-Wat is het eerstvolgende waar je aan gaat werken en waarom?
+12/05/2025
 
-Het eerstvolgende is het corrigeren van de scraping tool, ik wil dat het van merkpagina naar merk kan gaan en per merk wel aan de hand van meerdere items dingen in de database kan zetten.
+Scraper werkt nog steeds niet
+Samen met Jelle gezeten: uitgevonden dat shadowroot de reden is dat bepaalde divs niet geselecteerd kunnen worden
+Ook oplossing gevonden voor selecteren van de buttons
 
-Ontbreekt er nog iets fundamenteels, bijvoorbeeld omdat het lastiger was dan verwacht, of dat een alternatief toch handiger is? Beschrijf dan kort wat er aan de hand is.
 
-Ja! Die scraping tool is echt heel lastig om te bouwen en is zeker nog niet waar ik hem wil hebben.
+Aparte functie voor:
+- scrapen van materiaal
+- scrapen van urls waarvaan materiaal gescraped moet worden
+Tip van Jelle: eerst alles in een textbestand zetten
+
+Scrapen van urls:
+Lukt niet want website wordt dynamisch geladen
+Moet een scroll functie bij
+https://stackoverflow.com/questions/68675254/how-can-i-scroll-down-using-selenium

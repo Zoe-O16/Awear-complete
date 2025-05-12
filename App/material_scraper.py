@@ -8,38 +8,40 @@ from selenium.webdriver.support.ui import WebDriverWait
 import re
 
 
-
-def wait():
-    # globale wait functie maken
-
-    return None
 def initialize_driver():
     """
     Opens the web driver with Chrome
     """
     driver = webdriver.Chrome()
+    driver.maximize_window()
     return driver
 
 def handle_popups(driver):
     """
     Handles  popups: cookie consent banner
     """
-    try:
-        # Wait for the cookie consent popup
-        WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.ID, "usercentrics-root"))
-        )
-        print("Cookie consent popup detected.")
-        
-        # Close the "Deny All" button if present - hier gaat het mis!!
-        deny_all_button = WebDriverWait(driver, 20).until(
-            EC.element_to_be_clickable((By.XPATH, "//button[@data-testid='uc-deny-all-button']"))
-        )
-        deny_all_button.click()
-        print("Deny All button clicked.")
 
-    except Exception as e:
-        print("Error handling popups:", e)
+    #code tm click met hulp van jelle gemaakt
+    
+    # Find shadowroot element
+    usercentrics = WebDriverWait(driver, 10).until(
+        EC.presence_of_element_located((By.ID, 'usercentrics-root'))
+        )
+
+    shadow_root = usercentrics.shadow_root
+
+    # Surpass shadowroot element
+    button_container = WebDriverWait(shadow_root, 10).until(
+        EC.presence_of_element_located((By.CSS_SELECTOR, "div[data-testid='uc-buttons-container']"))
+    )
+
+
+    # Locate buttons and click button
+    buttons = button_container.find_elements(By.CSS_SELECTOR, "button")
+
+    # Click button if its available
+    if buttons:
+        buttons[1].click()
 
 def find_materials(driver, website):
     """
@@ -47,13 +49,19 @@ def find_materials(driver, website):
     """
 
     driver.get(website)
-    # Navigate to brand page: for now I'll be using 1 brand to develop the rest
     handle_popups(driver)
-    # Navigate to item page
+
+    # Implement later
+    #   Navigate to brand page: for now I'll be using 1 brand to develop the rest
+    #   Navigate to item page -> aparte functie en in een tekstbestand oid zetten
 
     # Item page
     #   Open materials section on page
     #   Wait until things are clickable
+
+    #scrape item ID!!!
+
+
     try:
         WebDriverWait(driver, 10).until(
             EC.element_to_be_clickable((By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]"))
@@ -68,20 +76,22 @@ def find_materials(driver, website):
     # Extract all material information
     materials = []
 
-    material_elements = driver.find_elements(By.XPATH, "//dl/div[contains(@class, 'qMOFyE')]")
+    #vervang
+    #<div class="QsQR-j NN8L-8 JT3_zV _8sTSoF MxUWj-" data-testid="pdp-accordion-material_care">
+    # en dan specifieke class
+
+    # material_elements = driver.find_elements(By.XPATH, "//dl/div[data-testid=pdp-accordion-material_care]/div[contains(@class, 'qMOFyE')]")
+    material_elements = driver.find_elements(By.CSS_SELECTOR, "div[data-testid=pdp-accordion-material_care] .qMOFyE")
     print("Material elements found:", len(material_elements))
 
-
-    
-    
         # Iterate over material values
         # Finds material terms and values
         #   Terms indicate things like "materiaal buitenlaag" and "voering"
         #   Values indicate the fabric type
     for element in material_elements:
         try:
-            material_term = material_elements.find_element(By.XPATH, ".//dt[contains(@role, 'term')]")
-            material_value = material_elements.find_element(By.XPATH, ".//dd[contains(@role, 'definition')]")
+            material_term = element.find_element(By.XPATH, ".//dt[contains(@role, 'term')]")
+            material_value = element.find_element(By.XPATH, ".//dd[contains(@role, 'definition')]")
 
             # Get the string
             material_string = material_value.text.strip().lower()
@@ -124,6 +134,10 @@ def find_materials(driver, website):
     #   alle materialen in het algemeen met een waarde per merk
     #dit moet dan geanalyseerd worden op basis van hoeveelheid items die gechecked zijn
     #dit stopt ie in een dataframe
+
+    #item_id stof_id #percentage
+    # many to many relaties
+    #ergens stoffen tabel, ergens item tabel, en een tussentabel die de relatie bij houdt
     """
     data = {
     "brand": [],
@@ -140,8 +154,8 @@ def brand_data(driver):
 if __name__ == "__main__":
     driver = initialize_driver()  # Get the driver
     # Nu alleen voor Mango, maar bouw in toekomst op vanaf de brands lijst op Zalando
-    website = 'https://www.zalando.nl/mango-broek-brown-m9121a3ov-o11.html' #make this dynamic later, maybe input the brand they're trying to search here
-    find_materials(driver, website)  # Open the website
+    website = 'https://www.zalando.nl/mango-bodywarmer-black-m9121u1qa-q11.html' #make this dynamic later, maybe input the brand they're trying to search here
+    find_materials(driver, website)
 
 #notes
 #     Possible path: //div[@data-testid="pdp-accordion-material_care"]//dl'
