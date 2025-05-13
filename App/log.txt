@@ -70,3 +70,14 @@ Scrapen van urls:
 Lukt niet want website wordt dynamisch geladen
 Moet een scroll functie bij
 https://stackoverflow.com/questions/68675254/how-can-i-scroll-down-using-selenium
+
+Scroll functie bij website gezet maar doet het nog niet
+
+
+13/05/2025
+
+Scroll functie doet het nu!!! links worden opgeslagen :)
+Toevoegen dat hij ook over meerdere paginas kan gaan: button voor next page vinden en dit dan loopen
+
+Button voor next page gevonden
+Implementeren zodat als er geen links meer zijn, het naar de volgende pagina gaat

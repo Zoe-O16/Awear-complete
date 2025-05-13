@@ -34,32 +34,34 @@ def get_urls(driver, website):
     """
     links = []
     i = 0
-    prev_count = 0
+    count = 0
 
     while True:
         try:
             element = scroll(driver, i)
-            link = get_link(element)
+            link = element.get_attribute("href")
+            print("link able to check")
+
             if link:
+                print("link found")
                 links.append(link)
             i += 1
 
-            if len(links) == prev_count:
+            if len(links) == count:
                 print("No new links")
                 break
-            prev_count = len(links)
+
+                # go to next page
+            count = len(links)
 
         except Exception as e:
+            #deze error krijgt ie aan het eind
             print(f"Error at index {i}: {e}")
             break
 
-    print(links)
 
-def get_link(element):
-    try:
-        element.get_attribute("href")
-    except:
-        return None
+
+    print(links)
 
 def scroll(driver, index):
     action = ActionChains(driver)
@@ -71,6 +73,7 @@ def scroll(driver, index):
         sleep(.5)
         return element
     else:
+        #sad 
         raise IndexError(f"No element at index {index}")
 
     
@@ -86,3 +89,5 @@ if __name__ == "__main__":
     #   get brands from text files
     #step n + 1
     #   get brands from brand page
+
+#Kijk naar json ipv text
