@@ -35,7 +35,48 @@ def get_urls(driver, website):
     links = []
     i = 0
     count = 0
+    page_count = 1
+    
 
+    while True:
+        while True:
+            try:
+                element = scroll(driver, i)
+                link = element.get_attribute("href")
+
+                if link:
+                    print("link found")
+                    links.append(link)
+                i += 1
+
+                # logica hier klopt nog niet, moet stoppen als er geen links meer zijn. probeer later te debuggen met if else
+                if len(links) == count:
+                    print("No new links")
+                    break
+
+                count = len(links)
+
+            except Exception as e:
+                #deze error krijgt ie aan het eind
+                print(f"Error at index {i}: {e}")
+                break
+        
+        # Get the element for the next page
+        nextpage_element = driver.find_element(By.CSS_SELECTOR, "nav a[title='Volgende pagina']")
+        try:
+            print("next page found")
+            # Click to navigate to next page
+            nextpage_element.click()
+            page_count += 2
+            # Reset index so the scroll function keeps working
+            i = 0
+            # Give the website time to load
+            sleep(1)
+        except:
+            print("no next page")
+            break
+    
+    """
     while True:
         try:
             element = scroll(driver, i)
@@ -51,16 +92,15 @@ def get_urls(driver, website):
                 print("No new links")
                 break
 
-                # go to next page
             count = len(links)
 
         except Exception as e:
             #deze error krijgt ie aan het eind
             print(f"Error at index {i}: {e}")
             break
+    """
 
-
-
+    print(page_count)
     print(links)
 
 def scroll(driver, index):
@@ -73,15 +113,13 @@ def scroll(driver, index):
         sleep(.5)
         return element
     else:
-        #sad 
+        #dit stopt hij in de andere error
+        #dus ik moet hiervoor zorgen dat het geen error is maar gewoon door vloeit i guess
         raise IndexError(f"No element at index {index}")
-
-    
-
 
 if __name__ == "__main__":
     driver = initialize_driver()
-    website = "https://www.zalando.nl/mango/"
+    website = "https://www.zalando.nl/balr/"
     get_urls(driver, website)
 
 
