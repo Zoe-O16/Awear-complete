@@ -81,3 +81,10 @@ Toevoegen dat hij ook over meerdere paginas kan gaan: button voor next page vind
 
 Button voor next page gevonden
 Implementeren zodat als er geen links meer zijn, het naar de volgende pagina gaat
+
+URL scraper werkt nu met meerdere pagina's
+Volgende stappen:
+- textbestand met merken maken waar scraper data vandaan haalt (begin met 3 ofzo)
+- urls laden en in txt file zetten
+- materialen scrapen van de urls die ik heb en in txt file zetten
+- daarna database opzetten 
