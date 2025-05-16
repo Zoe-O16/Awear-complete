@@ -4,6 +4,7 @@ from flask import Flask, render_template, request
 from models import *
 from create import *
 
+
 # Check for environment variable
 if not os.getenv("DATABASE_URL"):
     raise RuntimeError("DATABASE_URL is not set")
@@ -21,11 +22,11 @@ def main():
         reader = csv.reader(f)
         next(reader) #skip header
 
-        for isbn, title, author, year in reader:
-            #create a new Book instance
-            book = Book(isbn=isbn, title=title, author=author, year=int(year))
-            db.session.add(book)
-            print(f"Added book: {title} by {author}, ISBN: {isbn}, Year: {year}")
+        for item_id, item_name, brand, material_percentage, material_name in reader:
+            # Creaye an item instance
+            item = Item(item_id=item_id, item_name=item_name, brand=brand, material_percentage=material_percentage, material_name=material_name)
+            db.session.add(item)
+            print(f"Added item: {item_name}")
 
         # Commit the session to save the data to the database
         db.session.commit()

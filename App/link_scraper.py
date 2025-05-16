@@ -75,33 +75,14 @@ def get_urls(driver, website):
         except:
             print("no next page")
             break
-    
-    """
-    while True:
-        try:
-            element = scroll(driver, i)
-            link = element.get_attribute("href")
-            print("link able to check")
-
-            if link:
-                print("link found")
-                links.append(link)
-            i += 1
-
-            if len(links) == count:
-                print("No new links")
-                break
-
-            count = len(links)
-
-        except Exception as e:
-            #deze error krijgt ie aan het eind
-            print(f"Error at index {i}: {e}")
-            break
-    """
 
     print(page_count)
     print(links)
+
+    df = pd.DataFrame(data=links)
+    df.to_csv("urls.csv")
+    sleep(1)
+    print("export to csv done")
 
 def scroll(driver, index):
     action = ActionChains(driver)
@@ -119,13 +100,5 @@ def scroll(driver, index):
 
 if __name__ == "__main__":
     driver = initialize_driver()
-    website = "https://www.zalando.nl/balr/"
+    website = "https://www.zalando.nl/vivienne-westwood/"
     get_urls(driver, website)
-
-
-    #step n
-    #   get brands from text files
-    #step n + 1
-    #   get brands from brand page
-
-#Kijk naar json ipv text

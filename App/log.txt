@@ -88,3 +88,19 @@ Volgende stappen:
 - urls laden en in txt file zetten
 - materialen scrapen van de urls die ik heb en in txt file zetten
 - daarna database opzetten 
+
+
+15/05/2025
+
+Niet veel gedaan maar wel meer de models/ import functie beetje bijgewerkt
+
+16/05/2025
+
+https://stackoverflow.com/questions/65146473/python-selenium-web-scraped-data-to-csv-export
+Gebruikt voor de to-csv functie in link_scraper.py
+
+Diep in de lore met de material scraper, bezig met toevoegen:
+- naam item
+- naam merk
+- item id op site
+- moet uitzoeken hoe ik materialen wil structureren
