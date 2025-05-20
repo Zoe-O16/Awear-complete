@@ -1,0 +1,6 @@
+item_id,item_name,brand_name
+M9121E5QE-K11,ronaldi - blouse - light blue,mango
+M9121C7KO-A11,ocean - jurk - white,mango
+M9111B0EV-Q11,lucida - klassieke pumps - black,mango
+M9121U1T0-N11,swiss - lichte jas - khaki,mango
+M9121I3HP-A11,vest - ecru,mango

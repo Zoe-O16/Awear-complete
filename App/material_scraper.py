@@ -7,16 +7,12 @@ from link_scraper import *
 from helpers import *
 from time import sleep
 
-# Global variables in order to pass data
-unique_materials = set()
-item_material_data = []
-item_data = []  # (item_id, item_name, brand_name)
-brand_names = set() 
 
 def find_item_name(driver, website):
     elements = driver.find_elements(By.CSS_SELECTOR, 'h1 span span')
     item_name = elements[1].text.lower()
 
+    print(item_name)
     return item_name
 
 
@@ -26,7 +22,7 @@ def find_item_webid(driver, website):
             EC.element_to_be_clickable((By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]"))
         )
         sections = driver.find_elements(By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]")
-        sections[1].click()  # Open the "about this product" section
+        sections[0].click()  # Open the "about this product" section
         print("About section found", sections[1])
     except Exception as e:
         print("Error opening the section:", e)
@@ -82,10 +78,12 @@ def find_materials(driver, website):
                 #   Values indicate the fabric type   
             material_term = element.find_element(By.XPATH, ".//dt[contains(@role, 'term')]").text.strip().lower()
             material_value = element.find_element(By.XPATH, ".//dd[contains(@role, 'definition')]")
+            print("materials found")
 
             # Get the string and split it
             material_string = material_value.text.strip().lower()
             materials_list = [mat.strip() for mat in material_string.split(',')]
+            print("material list found")
 
             # CHeck all materials and match percentages. 
             for mat in materials_list:
@@ -95,15 +93,15 @@ def find_materials(driver, website):
                     material = match.group(2).strip()
 
                     materials_found.append((material, percentage, material_term))
+                    print(materials_found)
         except:
             print("Error extracting materials")
 
-    
-    # Print the materials
-        #zorg ervoor dat ie zoveel materialen als er zijn kopieert
 
-    print(unique_materials)
-    print(item_material_data)
+    return materials_found
+    
+
+    
     
 def open_brand_links(brand, driver):
     """
@@ -120,8 +118,8 @@ def open_brand_links(brand, driver):
         handle_popups(driver, url)
 
         item_name = find_item_name(driver, url)
-        item_id = find_item_webid(driver, url)
         materials = find_materials(driver, url)  # This returns list of (material, percentage, term)
+        item_id = find_item_webid(driver, url)
 
         item_data.append((item_id, item_name, brand))
 
@@ -135,7 +133,8 @@ def brand_data():
     """
     Accumulates overall datasets and saves data to database
     """
-    brands = get_brands()
+    # brands = get_brands()
+    brands = ["mango"]
     all_item_data = []
     all_item_material_data = []
     all_unique_materials = set()
@@ -179,10 +178,7 @@ def save_data_to_txt(item_data, item_material_data, brand_names, unique_material
         for item_id, item_name, brand in item_data:
             item_file.write(f"{item_id},{item_name},{brand}\n")
 
-    # Brands table
-    with open("brands.txt", "w", encoding="utf-8") as brand_file:
-        for brand in sorted(brand_names):
-            brand_file.write(f"{brand}\n")
+    # Brands table isn't needed: use brands.txt
 
 # Main execution
 if __name__ == "__main__":

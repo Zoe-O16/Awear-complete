@@ -8,7 +8,7 @@ class Brand(db.Model):
     __tablename__ = "brands"
 
     brand_id = db.Column(db.Integer, primary_key=True, autoincrement=True)
-    name = db.Column(db.String, nullable=False, unique=True)
+    brand_name = db.Column(db.String, nullable=False, unique=True)
 
     items = db.relationship("Item", backref="brand", lazy=True)
 
@@ -26,7 +26,7 @@ class Item(db.Model):
     
     # Connnect to the brand table
     brand_id = db.Column(db.Integer, db.ForeignKey("brands.brand_id"), nullable=False)
-    brand = db.relationship("Brand", back_populates="items")
+    brand_name = db.relationship("Brand", back_populates="items")
 
     # Many-to many relationship with materials
     item_materials = db.relationship("ItemMaterial", back_populates="item", cascade="all, delete-orphan")
@@ -55,4 +55,5 @@ class ItemMaterial(db.Model):
     item_id = db.Column(db.Integer, db.ForeignKey("items.item_id"), primary_key=True)
     material_id = db.Column(db.Integer, db.ForeignKey("materials.material_id"), primary_key=True)
     material_percentage = db.Column(db.Float, nullable=False)
+    material_term = db.Column(db.String, nullable=False)
 

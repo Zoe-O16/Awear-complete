@@ -1,0 +1,7 @@
+item_id,material,material_percentage,material_term
+M9121E5QE-K11,polyester,100.0,materiaal buitenlaag:
+M9121C7KO-A11,katoen,100.0,materiaal buitenlaag:
+M9121U1T0-N11,katoen,100.0,materiaal buitenlaag:
+M9121I3HP-A11,polyester,59.0,materiaal buitenlaag:
+M9121I3HP-A11,acryl,35.0,materiaal buitenlaag:
+M9121I3HP-A11,wol,6.0,materiaal buitenlaag:
