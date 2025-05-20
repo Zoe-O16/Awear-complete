@@ -6,21 +6,11 @@ db = SQLAlchemy()
     
 class Brand(db.Model):
     __tablename__ = "brands"
-    
-    # Saves brand id, name, amount of items analyzed, and a couple of scores based on the items table
-    # Bestand maken wat: 
-    #   Brands lijst importeerd
-    #   Per brand het unieke aantal items telt
-    #   Per brand het percentage gemixte materialen telt 
-    #   Per brand het gemiddelde aantal materialen per item telt
-    #   Per brand het percentage syntetische materialen telt
-    brand_id = db.Column(db.Integer, primary_key=True, autoincrement=True)
-    name = db.Column(db.String, nullable=False)  # unique = true toevoegen?
-    items_analyzed = db.Column(db.Integer, nullable=False, default=0)
 
-    mixed_fabrics_count = db.Column(db.Integer, nullable=False, default=0)
-    materials_per_item_avg = db.Column(db.Float, nullable=False, default=0.0)
-    synthetic_percentage = db.Column(db.Float, nullable=False, default=0.0)
+    brand_id = db.Column(db.Integer, primary_key=True, autoincrement=True)
+    name = db.Column(db.String, nullable=False, unique=True)
+
+    items = db.relationship("Item", backref="brand", lazy=True)
 
 
     def __repr__(self):
@@ -29,13 +19,40 @@ class Brand(db.Model):
 class Item(db.Model):
     __tablename__ = "Items"
 
-    # Saves item id, name, brand name, material percentage and material
-    # Dit is van het bestand van dingen die ik gescraped heb
-    item_id = db.Column(db.Integer, primary_key=True)
+
+    item_id = db.Column(db.Integer, primary_key=True, autoincrement=True)
+    item_webid = db.Column(db.String, unique=True)
     item_name = db.Column(db.String, nullable=False)
-    brand = db.Column(db.String, nullable=False)
-    material_percentage = db.Column(db.Integer, nullable=False)
-    material_name = db.Column(db.Integer, nullable=False)
     
+    # Connnect to the brand table
+    brand_id = db.Column(db.Integer, db.ForeignKey("brands.brand_id"), nullable=False)
+    brand = db.relationship("Brand", back_populates="items")
+
+    # Many-to many relationship with materials
+    item_materials = db.relationship("ItemMaterial", back_populates="item", cascade="all, delete-orphan")
+    materials = db.relationship("Material", secondary="item_materials", back_populates="items")
+
+
     def __repr__(self):
         return f"<Item {self.name}>"
+    
+
+class Material(db.Model):
+    __tablename__ = "Materials"
+
+    material_id = db.Column(db.Integer, primary_key=True, autoincrement=True)
+    material_name = db.Column(db.String, nullable=False)
+
+    item_materials = db.relationship("ItemMaterial", back_populates="material", cascade="all, delete-orphan")
+    items = db.relationship("Item", secondary="item_materials", back_populates="materials")
+
+    def __repr__(self):
+        return f"<Material {self.name}>"
+    
+class ItemMaterial(db.Model):
+    __tablename__ = "item_materials"
+
+    item_id = db.Column(db.Integer, db.ForeignKey("items.item_id"), primary_key=True)
+    material_id = db.Column(db.Integer, db.ForeignKey("materials.material_id"), primary_key=True)
+    material_percentage = db.Column(db.Float, nullable=False)
+

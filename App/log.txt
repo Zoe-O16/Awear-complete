@@ -104,3 +104,27 @@ Diep in de lore met de material scraper, bezig met toevoegen:
 - naam merk
 - item id op site
 - moet uitzoeken hoe ik materialen wil structureren
+
+importing CSVs: https://www.analyticsvidhya.com/blog/2021/08/python-tutorial-working-with-csv-file-for-data-science/#h-steps-to-read-csv-files-in-python-using-csv-reader
+
+
+17/05/2025
+
+Models tables updates
+
+models.py logica klopt nu
+link scraper logica klopt nu
+Ervoor zorgen dat de material scraper percentages goed oplsaat --> klopt nu
+als vervolg executie van material scraper kloppend maken --> klopt nu bijna
+
+
+19/05/2025
+Laatste logica dingen kloppend maken
+Zorg voor export in kloppende tetxbestanden met models.py
+Text files creeren met links
+
+match function: https://www.tutorialspoint.com/What-is-the-match-function-in-Python
+extend function: https://www.w3schools.com/python/ref_list_extend.asp
+update function: https://www.geeksforgeeks.org/python-set-update/
+
+Computer urls laten scrapen!

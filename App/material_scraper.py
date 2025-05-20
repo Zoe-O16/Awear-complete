@@ -1,84 +1,63 @@
 import requests
-from bs4 import BeautifulSoup
-import pandas as pd
-from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
-from selenium.common.exceptions import TimeoutException, NoSuchElementException
 import re
-import pandas as pd
+from link_scraper import *
+from helpers import *
+from time import sleep
 
-
-def initialize_driver():
-    """
-    Opens the web driver with Chrome
-    """
-    driver = webdriver.Chrome()
-    driver.maximize_window()
-    return driver
-
-def handle_popups(driver):
-    """
-    Handles  popups: cookie consent banner
-    """
-
-    # Try except route to avoid errors in case button has already been clicked
-    try:
-        # Find shadowroot element
-        usercentrics = WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.ID, 'usercentrics-root'))
-            )
-
-        shadow_root = usercentrics.shadow_root
-
-        # Surpass shadowroot element
-        button_container = WebDriverWait(shadow_root, 10).until(
-            EC.presence_of_element_located((By.CSS_SELECTOR, "div[data-testid='uc-buttons-container']"))
-        )
-
-        # Locate buttons and click button
-        buttons = button_container.find_elements(By.CSS_SELECTOR, "button")
-
-        # Click button if its available
-        buttons[1].click()
-    
-    except (TimeoutException, NoSuchElementException):
-        print("No cookie popup found or already accepted.")
-
-def find_brand_name(driver, website):
-    element = driver.find_element(By.CSS_SELECTOR, 'h1 div a')
-    brand = driver.get_attribute('title')
-
-    return brand
+# Global variables in order to pass data
+unique_materials = set()
+item_material_data = []
+item_data = []  # (item_id, item_name, brand_name)
+brand_names = set() 
 
 def find_item_name(driver, website):
     elements = driver.find_elements(By.CSS_SELECTOR, 'h1 span span')
-    item_name = elements[1].text
+    item_name = elements[1].text.lower()
 
     return item_name
 
 
-def find_item_id(driver, website):
-
+def find_item_webid(driver, website):
     try:
         WebDriverWait(driver, 10).until(
             EC.element_to_be_clickable((By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]"))
         )
-        material_section = driver.find_element(By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]")
-        material_section.click()  # Open the material & care section
-        print("Material section found:", material_section)
+        sections = driver.find_elements(By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]")
+        sections[1].click()  # Open the "about this product" section
+        print("About section found", sections[1])
     except Exception as e:
-        print("Error opening the material section:", e)
+        print("Error opening the section:", e)
         return
     
-    
+    try:
+        sleep(1)
+        # Get all term/definition pairs
+        article_section = driver.find_element(By.CSS_SELECTOR, "div[data-testid='pdp-accordion-details']")
+        pairs = article_section.find_elements(By.CSS_SELECTOR, ".qMOFyE")
+
+        for pair in pairs:
+            try:
+                term = pair.find_element(By.XPATH, ".//dt").text.strip()
+                value = pair.find_element(By.XPATH, ".//dd").text.strip()
+                if "Artikelnummer" in term:
+                    print("Artikelnummer found:", value)
+                    return value
+            except Exception as inner_e:
+                print("Skipping one pair due to error:", inner_e)
+                continue
+
+        return "0"
+
+    except:
+        return "0"
 
 def find_materials(driver, website):
     """
     Functie die navigeert van brand overview page naar brand page naar individuele items, en daar de materialen van scraped
     """
-    #scrape item ID!!!
 
     try:
         WebDriverWait(driver, 10).until(
@@ -86,81 +65,135 @@ def find_materials(driver, website):
         )
         material_section = driver.find_element(By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]")
         material_section.click()  # Open the material & care section
-        print("Material section found:", material_section)
     except Exception as e:
         print("Error opening the material section:", e)
         return
-    
-    # Extract all material information
-    materials = []
 
 
     # Find the elements
+    materials_found = []
     material_elements = driver.find_elements(By.CSS_SELECTOR, "div[data-testid=pdp-accordion-material_care] .qMOFyE")
-    print("Material elements found:", len(material_elements))
 
-    # Iterate over material values
-        
-        #   Terms indicate things like "materiaal buitenlaag" and "voering"
-        #   Values indicate the fabric type
+    # Iterate over material values    
     for element in material_elements:
         try:
             # Finds material terms and values
-            material_term = element.find_element(By.XPATH, ".//dt[contains(@role, 'term')]")
+                #   Terms indicate things like "materiaal buitenlaag" and "voering"
+                #   Values indicate the fabric type   
+            material_term = element.find_element(By.XPATH, ".//dt[contains(@role, 'term')]").text.strip().lower()
             material_value = element.find_element(By.XPATH, ".//dd[contains(@role, 'definition')]")
 
-            # Get the string
+            # Get the string and split it
             material_string = material_value.text.strip().lower()
-            print(f"Material string found: {material_string}")
-            # If the material string contains multiple materials
-            if ',' in material_string:
-                # Split the string into individual materials by the comma
-                materials_list = [mat.strip() for mat in material_string.split(',')]
-                for mat in materials_list:
-                    # Remove percentages using regex
-                    #keep them! only the numbers though per material and pass them as an integer
-                    material_name = re.sub(r'\d+%', '', mat).strip()
-                    materials.append(material_name)
-            # In case of one material
-            else:
-                # Remove percentages using regex
-                material_name = re.sub(r'\d+%', '', material_string).strip()
-                materials.append(material_name)
+            materials_list = [mat.strip() for mat in material_string.split(',')]
 
-        except Exception as e:
-            print("Error extracting materials:", e)
+            # CHeck all materials and match percentages. 
+            for mat in materials_list:
+                match = re.match(r'(\d+)%\s*(.+)', mat)
+                if match:
+                    percentage = float(match.group(1))
+                    material = match.group(2).strip()
+
+                    materials_found.append((material, percentage, material_term))
+        except:
+            print("Error extracting materials")
+
     
     # Print the materials
         #zorg ervoor dat ie zoveel materialen als er zijn kopieert
-    if materials:
-        print("Materials Found:")
-        for mat in materials:
-            print(mat)
-    else:
-        print("No materials found.")
-    
-    #per item materials ook weer leeghalen
-    # return text string of material percentages and names? idk hwo to do this
-    # pd.DataFrame({'brand': brand, 'item_id': item_id, 'materials': materials,  'material_count': material_count})
 
-def brand_data(driver):
-    """saves data to database"""
+    print(unique_materials)
+    print(item_material_data)
+    
+def open_brand_links(brand, driver):
+    """
+    Executes scraping functions and collects data
+    """
+    item_data = []
+    item_material_data = []
+    unique_materials = set()
+
+    urls = get_brand_urls(brand)
+
+    for url in urls:
+        driver.get(url)
+        handle_popups(driver, url)
+
+        item_name = find_item_name(driver, url)
+        item_id = find_item_webid(driver, url)
+        materials = find_materials(driver, url)  # This returns list of (material, percentage, term)
+
+        item_data.append((item_id, item_name, brand))
+
+        for material_name, percentage, term in materials:
+            unique_materials.add(material_name)
+            item_material_data.append((item_id, material_name, percentage, term))
+
+    return item_data, item_material_data, unique_materials
+
+def brand_data():
+    """
+    Accumulates overall datasets and saves data to database
+    """
+    brands = get_brands()
+    all_item_data = []
+    all_item_material_data = []
+    all_unique_materials = set()
 
     driver = initialize_driver()
-    driver.get(website)
-    handle_popups(driver)
-    website = 'https://www.zalando.nl/mango-bodywarmer-black-m9121u1qa-q11.html' #make this dynamic later, maybe input the brand they're trying to search here
-    find_materials(driver, website)
-    find_item_id(driver, website)
-    
+
+    for brand in brands:
+        filename = f"{brand}.txt"
+        with open(filename, "r", encoding="utf-8") as brand_file:
+                # Execute the scraping functions over all links
+                item_data, item_material_data, unique_materials = open_brand_links(brand, driver)
+
+                # Update & extend all lists
+                all_item_data.extend(item_data)
+                all_item_material_data.extend(item_material_data)
+                all_unique_materials.update(unique_materials)
+        
+    driver.quit()
+
+    save_data_to_txt(all_item_data, all_item_material_data, brands, all_unique_materials)
+
+def save_data_to_txt(item_data, item_material_data, brand_names, unique_materials):
+    """
+    Provides template to save data to database
+    """
+    # Material table
+    with open("materials.txt", "w", encoding="utf-8") as mat_file:
+        mat_file.write("material_name\n")
+        for material in sorted(unique_materials):
+            mat_file.write(f"{material}\n")
+
+    # Item-Material table
+    with open("item_materials.txt", "w", encoding="utf-8") as item_mat_file:
+        item_mat_file.write("item_id,material,material_percentage,material_term\n")
+        for item_id, material, perc, term in item_material_data:
+            item_mat_file.write(f"{item_id},{material},{perc},{term}\n")
+
+    # Items table
+    with open("items.txt", "w", encoding="utf-8") as item_file:
+        item_file.write("item_id,item_name,brand_name\n")
+        for item_id, item_name, brand in item_data:
+            item_file.write(f"{item_id},{item_name},{brand}\n")
+
+    # Brands table
+    with open("brands.txt", "w", encoding="utf-8") as brand_file:
+        for brand in sorted(brand_names):
+            brand_file.write(f"{brand}\n")
 
 # Main execution
 if __name__ == "__main__":
-    driver = initialize_driver()  # Get the driver
-    # Doe hier vanuit txt file
-    website = 'https://www.zalando.nl/mango-bodywarmer-black-m9121u1qa-q11.html' #make this dynamic later, maybe input the brand they're trying to search here
-    find_materials(driver, website)
-    find_item_id(driver, website)
+    brand_data()
 
-    # dus per website krijg je 1 naam, 1 brand, maar meerdere materials & percentages
-    # for material in materials, save ...
+"""
+if __name__ == "__main__":
+    driver = initialize_driver()
+    website = 'https://www.zalando.nl/we-fashion-t-shirt-basic-brown-wf522o0u0-o11.html' #make this dynamic later, maybe input the brand they're trying to search here
+    driver.get(website)
+    handle_popups(driver, website)
+    find_materials(driver, website)
+"""
+

@@ -34,3 +34,9 @@ def main():
 if __name__ == "__main__":
     with app.app_context():
         main()
+
+#kopieer wat hierboven staat
+
+#stop hier de text file in
+# filter deze van bvb creator accounts
+# maak de database aan 
