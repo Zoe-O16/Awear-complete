@@ -58,6 +58,7 @@ def get_score(brand):
     """
     Should query database and calculate it 
     """
+    # get the overall score based on synthetic count
     scores = {
         "Mango": 35,
         "Patagonia": 90,

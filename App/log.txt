@@ -128,3 +128,20 @@ extend function: https://www.w3schools.com/python/ref_list_extend.asp
 update function: https://www.geeksforgeeks.org/python-set-update/
 
 Computer urls laten scrapen!
+
+20/05/2025
+
+Computer heeft urls gescraped
+Doet het niet goed zonder supervisie: carhartt wel rest niet maar gewoon opnieuw proberen totdat het Lukt
+
+Met kleine url file (mango) scraper het ook 
+
+maakt txt files met alles! dus dat is fijn
+- moet wel updaten dat ie eigenlijk iteratively alles opslaat maar voor nu ook
+
+To do:
+- iteratively txt files updaten in material_scraper --> done
+- data direct in txt files zetten --> done
+- meer links verzamelen, maar misschien wel een cap zetten
+- filters maken voor txt files (af en toe een foute link, missende materialen etc)
+- alvast kijken naar app.py

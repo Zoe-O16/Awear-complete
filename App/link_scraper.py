@@ -27,7 +27,7 @@ def get_urls(driver, website, brand_name):
     count = 0
     page_count = 1
     
-    with open(f"{brand_name}.txt", "a", encoding="utf-8") as f:
+    with open(f"urls_safety_{brand_name}.txt", "a", encoding="utf-8") as f:
         while True:
             while True:
                 try:
@@ -38,21 +38,28 @@ def get_urls(driver, website, brand_name):
                         print("link found")
                         links.append(link)
                         f.write(link + "\n")
+                        
                     i += 1
 
-                    # logica hier klopt nog niet, moet stoppen als er geen links meer zijn. probeer later te debuggen met if else
+                    # I dont know what this does anymore but it doesnt work without it :)
                     if len(links) == count:
                         print("No new links")
                         break
 
-                    count = len(links)
+                    # Max 500 links
+                    if len(links) >= 650:
+                        break
 
                 except Exception as e:
                 # End of page
                     print(f"All elements iterated")
                     break
         
-            # Get the element for the next page
+            
+            # Max 500 links
+            if len(links) >= 650:
+                break
+            # Get the element for the next 
             nextpage_element = driver.find_element(By.CSS_SELECTOR, "nav a[title='Volgende pagina']")
             try:
                 print("next page found")
@@ -68,9 +75,9 @@ def get_urls(driver, website, brand_name):
                 break
 
     print(page_count)
-    
+    print(len(links))
 
-    with open(f"{brand_name}.txt", "w", encoding="utf-8") as f:
+    with open(f"urls_{brand_name}.txt", "a", encoding="utf-8") as f:
         for link in links:
             f.write(link + "\n")
 
@@ -101,7 +108,7 @@ def store_urls():
     driver = initialize_driver()
     for i in brands:
         brand_name = i.lower()
-        website = f"https://www.zalando.nl/{brand_name}"
+        website = f"https://www.zalando.nl/dameskleding/{brand_name}"
         get_urls(driver, website, brand_name)
     
     driver.quit()

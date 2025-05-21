@@ -1,0 +1,1704 @@
+item_id,item_name,brand,material,percentage,term
+N1241F0BC-K11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0BC-K11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241F0BC-K11,academy track - trainingsvest,nike,niet gevoerd,None,voeringdikte:
+N1241F0BC-K11,academy track - trainingsvest,nike,dri-fit (nike),None,technologie:
+N1241D27E-K11,crop - longsleeve,nike,,None,
+N1241D27E-K11,crop - longsleeve,nike,,None,
+N1241D27E-K11,crop - longsleeve,nike,,None,
+N1241E1YC-Q11,trainingsbroek,nike,polyester,91.0,materiaal buitenlaag:
+N1241E1YC-Q11,trainingsbroek,nike,elastaan,9.0,materiaal buitenlaag:
+NI121B01O-Q11,pleated skirt - plooirok - black,nike,polyester,83.0,materiaal buitenlaag:
+NI121B01O-Q11,pleated skirt - plooirok - black,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D296-I12,sport t-shirt - lilac ice,nike,polyester,88.0,materiaal buitenlaag:
+N1241D296-I12,sport t-shirt - lilac ice,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D296-I12,sport t-shirt - lilac ice,nike,jersey,None,materiaalverwerking:
+N1241D296-I12,sport t-shirt - lilac ice,nike,dri-fit (nike),None,technologie:
+NI121D0X3-A11,slim tee - t-shirt print,nike,modal,48.0,materiaal buitenlaag:
+NI121D0X3-A11,slim tee - t-shirt print,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0X3-A11,slim tee - t-shirt print,nike,elastaan,6.0,materiaal buitenlaag:
+NI121S06Z-G11,shorts - red,nike,katoen,80.0,materiaal buitenlaag:
+NI121S06Z-G11,shorts - red,nike,polyester,20.0,materiaal buitenlaag:
+NI121S06Z-G11,shorts - red,nike,sweatstof,None,materiaalverwerking:
+N1241E21K-K11,one short - legging,nike,polyester,80.0,materiaal buitenlaag:
+N1241E21K-K11,one short - legging,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E21K-K11,one short - legging,nike,jersey,None,materiaalverwerking:
+N1241D2GH-Q11,top - longsleeve,nike,trivinyl,83.0,materiaal buitenlaag:
+N1241D2GH-Q11,top - longsleeve,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2GH-Q11,top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EN-I11,crop - sport t-shirt,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2EN-I11,crop - sport t-shirt,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2EN-I11,crop - sport t-shirt,nike,jersey,None,materiaalverwerking:
+NI121S07F-A11,korte broeken - white,nike,polyester,96.0,materiaal buitenlaag:
+NI121S07F-A11,korte broeken - white,nike,elastaan,4.0,materiaal buitenlaag:
+NI121S07F-A11,korte broeken - white,nike,sweatstof,None,materiaalverwerking:
+N1241E1M6-O12,zenvy - legging,nike,nylon,63.0,materiaal buitenlaag:
+N1241E1M6-O12,zenvy - legging,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1M6-O12,zenvy - legging,nike,jersey,None,materiaalverwerking:
+N1241E1M6-O12,zenvy - legging,nike,dri-fit (nike),None,technologie:
+NS4210019-B12,tee logo - t-shirt print - light bone,nike,katoen,100.0,materiaal buitenlaag:
+NS4210019-B12,tee logo - t-shirt print - light bone,nike,jersey,None,materiaalverwerking:
+N1241D2ER-A11,baby tee bra - t-shirt print,nike,polyester,50.0,materiaal buitenlaag:
+N1241D2ER-A11,baby tee bra - t-shirt print,nike,katoen,41.0,materiaal buitenlaag:
+N1241D2ER-A11,baby tee bra - t-shirt print,nike,elastaan,9.0,materiaal buitenlaag:
+N1241D2ER-A11,baby tee bra - t-shirt print,nike,polyester,88.0,voering:
+N1241D2ER-A11,baby tee bra - t-shirt print,nike,elastaan,12.0,voering:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,polyester,75.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,katoen,13.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,viscose,12.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,dri-fit (nike),None,technologie:
+N1241E1X1-O11,one - legging - mink brown,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1X1-O11,one - legging - mink brown,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1X1-O11,one - legging - mink brown,nike,jersey,None,materiaalverwerking:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,polyester,63.0,materiaal buitenlaag:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,rib,None,materiaalverwerking:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,dri-fit (nike),None,technologie:
+NI121D0X7-M11,ringer tee run - t-shirt print,nike,katoen,100.0,materiaal buitenlaag:
+N1241D2CN-B11,paris st germain nike strike crew top k third - fanartikel,nike,polyester,91.0,materiaal buitenlaag:
+N1241D2CN-B11,paris st germain nike strike crew top k third - fanartikel,nike,elastaan,9.0,materiaal buitenlaag:
+N1241D2CN-B11,paris st germain nike strike crew top k third - fanartikel,nike,jersey,None,materiaalverwerking:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag achterkant:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag voorkant:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag bovenste deel:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag middelste deel:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag inzetstuk:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,voering:
+NI121S073-C11,street - trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0JJ-N11,one crew - sweater,nike,polyester,58.0,materiaal buitenlaag:
+N1241G0JJ-N11,one crew - sweater,nike,katoen,37.0,materiaal buitenlaag:
+N1241G0JJ-N11,one crew - sweater,nike,elastaan,5.0,materiaal buitenlaag:
+N1241G0JJ-N11,one crew - sweater,nike,sweatstof,None,materiaalverwerking:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag achterkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag achterkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag achterkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag voorkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag voorkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag voorkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag bovenste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag bovenste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag bovenste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag middelste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag middelste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag middelste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag inzetstuk:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag inzetstuk:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag inzetstuk:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,voering:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,voering:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,voering:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,jersey,None,materiaalverwerking:
+NI121E00E-Q11,overhemdblouse - black,nike,polyester,83.0,materiaal buitenlaag:
+NI121E00E-Q11,overhemdblouse - black,nike,elastaan,17.0,materiaal buitenlaag:
+NI121A0PW-Q12,trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+NI121A0PW-Q12,trainingsbroek,nike,polyester,100.0,voering:
+N1241D2BW-K15,crop tank - top,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2BW-K15,crop tank - top,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2BW-K15,crop tank - top,nike,jersey,None,materiaalverwerking:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,katoen,100.0,voering:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,fleece,None,materiaalverwerking:
+N1241E1ZV-O11,zenvy flare - legging,nike,nylon,77.0,materiaal buitenlaag:
+N1241E1ZV-O11,zenvy flare - legging,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZV-O11,zenvy flare - legging,nike,rib,None,materiaalverwerking:
+N1241D2EC-C11,swift - longsleeve,nike,polyester,88.0,materiaal buitenlaag:
+N1241D2EC-C11,swift - longsleeve,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D2EC-C11,swift - longsleeve,nike,jersey,None,materiaalverwerking:
+NI121G09H-K11,evrthng - lichte jas - armory navy,nike,nylon,100.0,materiaal buitenlaag:
+NI121G09H-K11,evrthng - lichte jas - armory navy,nike,niet gevoerd,None,voeringdikte:
+NI121D0WJ-O11,slim tee - t-shirt print - mink brown,nike,,None,
+NI121D0WJ-O11,slim tee - t-shirt print - mink brown,nike,,None,
+-----
+N1241D2EZ-A11,crew top - longsleeve,nike,polyester,100.0,
+N1241D2EZ-A11,crew top - longsleeve,nike,jersey,None,
+N1241D2EZ-A11,crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241E1UA-Q11,fussball - team textil academy 23 - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1UA-Q11,fussball - team textil academy 23 - korte broeken,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1241E1UA-Q11,fussball - team textil academy 23 - korte broeken,nike,polyester,100.0,voering:
+N1241E1ZU-Q11,one - korte broeken - black,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1ZU-Q11,one - korte broeken - black,nike,polyester,100.0,voering:
+N1241I148-K11,racerback one piece - badpak - game royal,nike,polyester,82.0,materiaal buitenlaag:
+N1241I148-K11,racerback one piece - badpak - game royal,nike,elastaan,18.0,materiaal buitenlaag:
+N1241D1NC-K11,t-shirt print - blauweiss,nike,polyester,75.0,materiaal buitenlaag:
+N1241D1NC-K11,t-shirt print - blauweiss,nike,katoen,13.0,materiaal buitenlaag:
+N1241D1NC-K11,t-shirt print - blauweiss,nike,viscose,12.0,materiaal buitenlaag:
+N1241D2BM-K11,w nk inf df ss wd - sport t-shirt - smoky blue white,nike,nylon,77.0,materiaal buitenlaag:
+N1241D2BM-K11,w nk inf df ss wd - sport t-shirt - smoky blue white,nike,elastaan,23.0,materiaal buitenlaag:
+N1241D2BM-K11,w nk inf df ss wd - sport t-shirt - smoky blue white,nike,rib,None,materiaalverwerking:
+N1241I0F8-Q11,bra tank - top - black,nike,polyester,82.0,materiaal buitenlaag:
+N1241I0F8-Q11,bra tank - top - black,nike,elastaan,18.0,materiaal buitenlaag:
+N1241I0F8-Q11,bra tank - top - black,nike,polyester,81.0,voering:
+N1241I0F8-Q11,bra tank - top - black,nike,elastaan,19.0,voering:
+N1241I0F8-Q11,bra tank - top - black,nike,jersey,None,materiaalverwerking:
+N1241I0F8-Q11,bra tank - top - black,nike,dri-fit (nike),None,technologie:
+NI121S06F-G11,trainingsbroek - burnt sunrise,nike,katoen,100.0,materiaal buitenlaag:
+NI121A0QD-A11,trainingsbroek - light orewood brown,nike,polyester,51.0,materiaal buitenlaag:
+NI121A0QD-A11,trainingsbroek - light orewood brown,nike,modal,25.0,materiaal buitenlaag:
+NI121A0QD-A11,trainingsbroek - light orewood brown,nike,katoen,15.0,materiaal buitenlaag:
+NI121A0QD-A11,trainingsbroek - light orewood brown,nike,elastaan,9.0,materiaal buitenlaag:
+NI121A0QD-A11,trainingsbroek - light orewood brown,nike,sweatstof,None,materiaalverwerking:
+N1244D08H-A11,court multiplier max 2 pack - sportsokken - white,nike,polyester,96.0,
+N1244D08H-A11,court multiplier max 2 pack - sportsokken - white,nike,elastaan,4.0,
+N1244D08H-A11,court multiplier max 2 pack - sportsokken - white,nike,rib,None,materiaalverwerking:
+NI121A0QU-Q11,trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+None,w nk flc park20 fz hoodie - sweater met rits,nike,,None,
+None,w nk flc park20 fz hoodie - sweater met rits,nike,,None,
+None,w nk flc park20 fz hoodie - sweater met rits,nike,,None,
+N1241D2EM-I11,one top - sport t-shirt - lilac ice,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2EM-I11,one top - sport t-shirt - lilac ice,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2EM-I11,one top - sport t-shirt - lilac ice,nike,jersey,None,materiaalverwerking:
+N1244D06D-Q11,everyday lightweight unisex 6 pack - sokken,nike,katoen,66.0,materiaal buitenlaag:
+N1244D06D-Q11,everyday lightweight unisex 6 pack - sokken,nike,polyester,32.0,materiaal buitenlaag:
+N1244D06D-Q11,everyday lightweight unisex 6 pack - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D06D-Q11,everyday lightweight unisex 6 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+N1241D29B-A11,singlet - top - white black,nike,polyester,100.0,materiaal buitenlaag:
+N1241D29B-A11,singlet - top - white black,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241D29B-A11,singlet - top - white black,nike,polyester,100.0,voering:
+N1241D29B-A11,singlet - top - white black,nike,jersey,None,materiaalverwerking:
+N1241G0JI-A11,mid - longsleeve - white,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0JI-A11,mid - longsleeve - white,nike,jersey,None,materiaalverwerking:
+NI121A0Q9-A11,trouser - broek - sail,nike,katoen,58.0,materiaal buitenlaag:
+NI121A0Q9-A11,trouser - broek - sail,nike,polyester,40.0,materiaal buitenlaag:
+NI121A0Q9-A11,trouser - broek - sail,nike,elastaan,2.0,materiaal buitenlaag:
+NI121D0T8-A12,tank - top,nike,polyester,61.0,materiaal buitenlaag:
+NI121D0T8-A12,tank - top,nike,lyocell,30.0,materiaal buitenlaag:
+NI121D0T8-A12,tank - top,nike,elastaan,9.0,materiaal buitenlaag:
+NI121D0T8-A12,tank - top,nike,rib,None,materiaalverwerking:
+NI181000U-A11,everyday essential crew unisex 3 pack - sokken,nike,polyester,97.0,materiaal buitenlaag:
+NI181000U-A11,everyday essential crew unisex 3 pack - sokken,nike,elastaan,3.0,materiaal buitenlaag:
+NI181000U-A11,everyday essential crew unisex 3 pack - sokken,nike,rib,None,materiaalverwerking:
+N1241E207-G11,short - tights,nike,polyester,78.0,materiaal buitenlaag:
+N1241E207-G11,short - tights,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E207-G11,short - tights,nike,jersey,None,materiaalverwerking:
+NI121J0SC-A11,club crew - sweater - orewood,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0SC-A11,club crew - sweater - orewood,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0SC-A11,club crew - sweater - orewood,nike,sweatstof,None,materiaalverwerking:
+NI121J0SG-C11,crew - sweater - grey heather,nike,katoen,80.0,
+NI121J0SG-C11,crew - sweater - grey heather,nike,polyester,20.0,
+NI121J0SG-C11,crew - sweater - grey heather,nike,sweatstof,None,
+N1241E21K-Q11,one short - legging - black,nike,polyester,80.0,
+N1241E21K-Q11,one short - legging - black,nike,elastaan,20.0,
+N1241E21K-Q11,one short - legging - black,nike,jersey,None,materiaalverwerking:
+N1241D283-C11,strike crew top - longsleeve,nike,,None,
+N1241D283-C11,strike crew top - longsleeve,nike,jersey,None,
+N1241D283-C11,strike crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241D2EM-K11,one top - sport t-shirt - blue tint,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2EM-K11,one top - sport t-shirt - blue tint,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2EM-K11,one top - sport t-shirt - blue tint,nike,jersey,None,materiaalverwerking:
+N1241E200-Q11,one - korte broeken - black,nike,polyester,100.0,materiaal buitenlaag:
+N1241E200-Q11,one - korte broeken - black,nike,polyester,90.0,voering:
+N1241E200-Q11,one - korte broeken - black,nike,elastaan,10.0,voering:
+N1241E200-Q11,one - korte broeken - black,nike,jersey,None,materiaalverwerking:
+NI121D0XE-Q11,slim crop tee street - t-shirt print - black,nike,modal,48.0,materiaal buitenlaag:
+NI121D0XE-Q11,slim crop tee street - t-shirt print - black,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0XE-Q11,slim crop tee street - t-shirt print - black,nike,elastaan,6.0,materiaal buitenlaag:
+N1241E1ZA-I11,zenvy sheer pant - trainingsbroek - plum dust,nike,nylon,63.0,materiaal buitenlaag:
+N1241E1ZA-I11,zenvy sheer pant - trainingsbroek - plum dust,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1ZA-I11,zenvy sheer pant - trainingsbroek - plum dust,nike,nylon,84.0,voering:
+N1241E1ZA-I11,zenvy sheer pant - trainingsbroek - plum dust,nike,elastaan,16.0,voering:
+N1241E1ZA-I11,zenvy sheer pant - trainingsbroek - plum dust,nike,jersey,None,materiaalverwerking:
+N1241E15M-K21,tights,nike,polyester,78.0,materiaal buitenlaag:
+N1241E15M-K21,tights,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E15M-K21,tights,nike,jersey,None,materiaalverwerking:
+N1241D2GE-Q11,one classic top - longsleeve,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2GE-Q11,one classic top - longsleeve,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2GE-Q11,one classic top - longsleeve,nike,jersey,None,materiaalverwerking:
+NI121J0RL-Q11,sweater - black,nike,polyester,51.0,materiaal buitenlaag:
+NI121J0RL-Q11,sweater - black,nike,modal,49.0,materiaal buitenlaag:
+N1241I0H2-Q11,indy plunge bra bold - sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0H2-Q11,indy plunge bra bold - sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0H2-Q11,indy plunge bra bold - sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+NI121G08T-K12,windjack,nike,nylon,100.0,materiaal buitenlaag:
+NI121G08T-K12,windjack,nike,polyester,75.0,voering:
+NI121G08T-K12,windjack,nike,katoen,13.0,voering:
+NI121G08T-K12,windjack,nike,viscose,12.0,voering:
+NI121A0PM-C11,dance pant - cargobroek,nike,katoen,97.0,materiaal buitenlaag:
+NI121A0PM-C11,dance pant - cargobroek,nike,elastaan,3.0,materiaal buitenlaag:
+N1221U003-Q11,fussball - team - allwetter academy - outdoorjas - schwarzweiss,nike,polyester,100.0,materiaal buitenlaag:
+N1221U003-Q11,fussball - team - allwetter academy - outdoorjas - schwarzweiss,nike,polypropeen,100.0,materiaal buitenlaag inzetstuk:
+N1221U003-Q11,fussball - team - allwetter academy - outdoorjas - schwarzweiss,nike,polyester,100.0,voering:
+N1221U003-Q11,fussball - team - allwetter academy - outdoorjas - schwarzweiss,nike,polyester,100.0,materiaal vulling:
+N1221U003-Q11,fussball - team - allwetter academy - outdoorjas - schwarzweiss,nike,polyester,100.0,voering:
+N1241J008-T12,everyday plus footie 3 pack - enkelsokken,nike,nylon,57.0,materiaal buitenlaag:
+N1241J008-T12,everyday plus footie 3 pack - enkelsokken,nike,polyester,40.0,materiaal buitenlaag:
+N1241J008-T12,everyday plus footie 3 pack - enkelsokken,nike,elastaan,3.0,materiaal buitenlaag:
+N1241J008-T12,everyday plus footie 3 pack - enkelsokken,nike,breiwerk,None,materiaalverwerking:
+NI141D02D-O11,longsleeve - multicolor,nike,polyester,100.0,materiaal buitenlaag:
+NI141D02D-O11,longsleeve - multicolor,nike,polyester,100.0,materiaal buitenlaag achterkant:
+NI141D02D-O11,longsleeve - multicolor,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+NI141D02D-O11,longsleeve - multicolor,nike,polyester,100.0,materiaal vulling:
+NI141D02D-O11,longsleeve - multicolor,nike,polyester,100.0,voering:
+NI121I00L-Q11,cardigan - vest - black,nike,viscose,33.0,materiaal buitenlaag:
+NI121I00L-Q11,cardigan - vest - black,nike,acryl,32.0,materiaal buitenlaag:
+NI121I00L-Q11,cardigan - vest - black,nike,katoen,31.0,materiaal buitenlaag:
+NI121I00L-Q11,cardigan - vest - black,nike,elastaan,4.0,materiaal buitenlaag:
+NI121I00L-Q11,cardigan - vest - black,nike,rib,None,
+N1241G0II-M11,longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0II-M11,longsleeve,nike,jersey,None,materiaalverwerking:
+NI441D04I-K11,tour polo - sport t-shirt,nike,polyester,89.0,materiaal buitenlaag:
+NI441D04I-K11,tour polo - sport t-shirt,nike,elastaan,11.0,materiaal buitenlaag:
+NI441D04I-K11,tour polo - sport t-shirt,nike,jersey,None,materiaalverwerking:
+NI121S03Z-Q12,shorts,nike,nylon,100.0,materiaal buitenlaag:
+N1241I0GQ-H13,indy bra - sport-bh met light support - turf orange,nike,polyester,79.0,materiaal buitenlaag:
+N1241I0GQ-H13,indy bra - sport-bh met light support - turf orange,nike,elastaan,21.0,materiaal buitenlaag:
+N1241I0GQ-H13,indy bra - sport-bh met light support - turf orange,nike,polyester,84.0,voering:
+N1241I0GQ-H13,indy bra - sport-bh met light support - turf orange,nike,elastaan,16.0,voering:
+N1241E20A-C12,short - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E20A-C12,short - korte broeken,nike,jersey,None,materiaalverwerking:
+N1241I148-Q11,racerback one piece - badpak - black,nike,polyester,82.0,materiaal buitenlaag:
+N1241I148-Q11,racerback one piece - badpak - black,nike,elastaan,18.0,materiaal buitenlaag:
+N1241E1XT-K12,sculpt - legging - smoky blue white,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1XT-K12,sculpt - legging - smoky blue white,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1XT-K12,sculpt - legging - smoky blue white,nike,jersey,None,materiaalverwerking:
+N1241E1KO-K16,zenvy 7/8 - tights - university blue,nike,nylon,63.0,materiaal buitenlaag:
+N1241E1KO-K16,zenvy 7/8 - tights - university blue,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1KO-K16,zenvy 7/8 - tights - university blue,nike,jersey,None,materiaalverwerking:
+N1241D2G8-H11,one classic top - sport t-shirt,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2G8-H11,one classic top - sport t-shirt,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2G8-H11,one classic top - sport t-shirt,nike,jersey,None,materiaalverwerking:
+N1241D2GA-H11,one classic - top,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2GA-H11,one classic - top,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2GA-H11,one classic - top,nike,jersey,None,materiaalverwerking:
+NI121E00E-A11,overhemdblouse - sail,nike,polyester,83.0,materiaal buitenlaag:
+NI121E00E-A11,overhemdblouse - sail,nike,elastaan,17.0,materiaal buitenlaag:
+NI121E00E-A11,overhemdblouse - sail,nike,jersey,None,materiaalverwerking:
+N1241I0FO-O13,sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-O13,sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0FO-O13,sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+N1241E15M-H12,tights - turf orange,nike,polyester,78.0,materiaal buitenlaag:
+N1241E15M-H12,tights - turf orange,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E15M-H12,tights - turf orange,nike,jersey,None,materiaalverwerking:
+N1241E1ZR-Q11,tights,nike,polyester,77.0,materiaal buitenlaag:
+N1241E1ZR-Q11,tights,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZR-Q11,tights,nike,jersey,None,materiaalverwerking:
+N1241E1ZR-Q11,tights,nike,dri-fit (nike),None,technologie:
+NI121J0Q5-A11,w nsw nk chll - vest - light orewood,nike,viscose,33.0,materiaal buitenlaag:
+NI121J0Q5-A11,w nsw nk chll - vest - light orewood,nike,acryl,32.0,materiaal buitenlaag:
+NI121J0Q5-A11,w nsw nk chll - vest - light orewood,nike,katoen,31.0,materiaal buitenlaag:
+NI121J0Q5-A11,w nsw nk chll - vest - light orewood,nike,elastaan,4.0,materiaal buitenlaag:
+NI121J0Q5-A11,w nsw nk chll - vest - light orewood,nike,rib,None,materiaalverwerking:
+NI181000Q-K11,unisex 2 pack - sokken - washed coral red,nike,katoen,64.0,materiaal buitenlaag:
+NI181000Q-K11,unisex 2 pack - sokken - washed coral red,nike,polyester,33.0,materiaal buitenlaag:
+NI181000Q-K11,unisex 2 pack - sokken - washed coral red,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000Q-K11,unisex 2 pack - sokken - washed coral red,nike,nylon,1.0,materiaal buitenlaag:
+NI181000Q-K11,unisex 2 pack - sokken - washed coral red,nike,rib,None,materiaalverwerking:
+N1241D2EN-N11,crop - sport t-shirt,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2EN-N11,crop - sport t-shirt,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2EN-N11,crop - sport t-shirt,nike,jersey,None,materiaalverwerking:
+N1241E1V2-Q12,nike strike short k - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1V2-Q12,nike strike short k - korte broeken,nike,jersey,None,materiaalverwerking:
+N1241E1V2-Q12,nike strike short k - korte broeken,nike,dri-fit (nike),None,technologie:
+N1241D296-I12,sport t-shirt - lilac ice,nike,polyester,88.0,materiaal buitenlaag:
+N1241D296-I12,sport t-shirt - lilac ice,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D296-I12,sport t-shirt - lilac ice,nike,jersey,None,materiaalverwerking:
+N1241D296-I12,sport t-shirt - lilac ice,nike,dri-fit (nike),None,technologie:
+NI121S072-Q11,club - trainingsbroek - black,nike,katoen,80.0,materiaal buitenlaag:
+NI121S072-Q11,club - trainingsbroek - black,nike,polyester,20.0,materiaal buitenlaag:
+N1242D4W9-K11,nfl bills game team colour player allen 17 unisex - fanartikel - old royal,nike,polyester,100.0,materiaal buitenlaag:
+N1242D4W9-K11,nfl bills game team colour player allen 17 unisex - fanartikel - old royal,nike,mesh,None,materiaalverwerking:
+N1242D4W9-K11,nfl bills game team colour player allen 17 unisex - fanartikel - old royal,nike,jersey,None,materiaalverwerking:
+NI121D0XG-A11,top,nike,katoen,70.0,materiaal buitenlaag:
+NI121D0XG-A11,top,nike,polyester,30.0,materiaal buitenlaag:
+NI121D0XG-A11,top,nike,katoen,100.0,voering:
+NI121D0XG-A11,top,nike,jersey,None,materiaalverwerking:
+N1241D1VU-Q11,top - black white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D1VU-Q11,top - black white,nike,mesh,None,materiaalverwerking:
+N1241D1VU-Q11,top - black white,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal buitenlaag bovenste deel:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal buitenlaag middelste deel:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal buitenlaag mouwen:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polypropeen,100.0,materiaal buitenlaag inzetstuk:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,materiaal vulling:
+N1241D2M4-A11,t-shirt basic - weiss,nike,polyester,100.0,voering:
+NI121U03N-Q11,winterjas,nike,polyester,100.0,materiaal buitenlaag:
+NI121U03N-Q11,winterjas,nike,polyester,100.0,materiaal vulling:
+NI121U03N-Q11,winterjas,nike,polyester,100.0,voering:
+NI121U03N-Q11,winterjas,nike,warm gevoerd,None,voeringdikte:
+N1241I0HP-K11,indy bra - sport-bh met light support - light armory blue,nike,polyester,79.0,materiaal buitenlaag:
+N1241I0HP-K11,indy bra - sport-bh met light support - light armory blue,nike,elastaan,21.0,materiaal buitenlaag:
+N1241I0HP-K11,indy bra - sport-bh met light support - light armory blue,nike,polyester,84.0,voering:
+N1241I0HP-K11,indy bra - sport-bh met light support - light armory blue,nike,elastaan,16.0,voering:
+N1241I0HP-K11,indy bra - sport-bh met light support - light armory blue,nike,jersey,None,materiaalverwerking:
+N1241I0SS-J11,aja single leg left - tights - pinksicle,nike,polyester,78.0,materiaal buitenlaag:
+N1241I0SS-J11,aja single leg left - tights - pinksicle,nike,elastaan,22.0,materiaal buitenlaag:
+N1241I0SS-J11,aja single leg left - tights - pinksicle,nike,dri-fit (nike),None,technologie:
+N1241D2EZ-Q11,crew top - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2EZ-Q11,crew top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EZ-Q11,crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241D2F5-H11,chelsea fc w nk df strk top k se - sport t-shirt,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2F5-H11,chelsea fc w nk df strk top k se - sport t-shirt,nike,jersey,None,materiaalverwerking:
+NI121D0UZ-A12,cami - top - birch heather,nike,modal,48.0,materiaal buitenlaag:
+NI121D0UZ-A12,cami - top - birch heather,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0UZ-A12,cami - top - birch heather,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0UZ-A12,cami - top - birch heather,nike,jersey,None,materiaalverwerking:
+N1241E1KO-O14,zenvy 7/8 - tights - mink brown black,nike,nylon,63.0,materiaal buitenlaag:
+N1241E1KO-O14,zenvy 7/8 - tights - mink brown black,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1KO-O14,zenvy 7/8 - tights - mink brown black,nike,jersey,None,materiaalverwerking:
+N1241I0SX-L11,indy bra - sport-bh met light support - dusty cactus,nike,polyester,79.0,materiaal buitenlaag:
+N1241I0SX-L11,indy bra - sport-bh met light support - dusty cactus,nike,elastaan,21.0,materiaal buitenlaag:
+N1241I0SX-L11,indy bra - sport-bh met light support - dusty cactus,nike,polyester,84.0,voering:
+N1241I0SX-L11,indy bra - sport-bh met light support - dusty cactus,nike,elastaan,16.0,voering:
+N1241E1NF-Q11,plus - legging,nike,polyester,83.0,materiaal buitenlaag:
+N1241E1NF-Q11,plus - legging,nike,elastaan,17.0,materiaal buitenlaag:
+N1241E1NF-Q11,plus - legging,nike,polyester,81.0,materiaal buitenlaag onderste deel:
+N1241E1NF-Q11,plus - legging,nike,elastaan,19.0,materiaal buitenlaag onderste deel:
+N1241E1NF-Q11,plus - legging,nike,jersey,None,materiaalverwerking:
+N1241E1NF-Q11,plus - legging,nike,dri-fit (nike),None,technologie:
+N1241D2ED-A11,one tank - top - white,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2ED-A11,one tank - top - white,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2ED-A11,one tank - top - white,nike,jersey,None,materiaalverwerking:
+N1241D1NC-K11,t-shirt print - blauweiss,nike,polyester,75.0,materiaal buitenlaag:
+N1241D1NC-K11,t-shirt print - blauweiss,nike,katoen,13.0,materiaal buitenlaag:
+N1241D1NC-K11,t-shirt print - blauweiss,nike,viscose,12.0,materiaal buitenlaag:
+N1241D275-H11,tee - sport t-shirt - apricot agate,nike,polyester,100.0,materiaal buitenlaag:
+N1241D275-H11,tee - sport t-shirt - apricot agate,nike,jersey,None,materiaalverwerking:
+N1241E1ER-C11,trainingsbroek - grauschwarz,nike,katoen,80.0,materiaal buitenlaag:
+N1241E1ER-C11,trainingsbroek - grauschwarz,nike,polyester,20.0,materiaal buitenlaag:
+NI121002B-K11,frog track pant unisex - trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+NI121002B-K11,frog track pant unisex - trainingsbroek,nike,nylon,100.0,materiaal buitenlaag inzetstuk:
+NI121002B-K11,frog track pant unisex - trainingsbroek,nike,polyester,100.0,voering:
+N1241I0HT-Q11,ball - tights,nike,polyester,79.0,materiaal buitenlaag:
+N1241I0HT-Q11,ball - tights,nike,elastaan,21.0,materiaal buitenlaag:
+N1241I0HT-Q11,ball - tights,nike,jersey,None,materiaalverwerking:
+N1241I0HT-Q11,ball - tights,nike,dri-fit (nike),None,technologie:
+N1241E1EM-A11,heritage pant - trainingsbroek - white,nike,polyester,88.0,materiaal buitenlaag:
+N1241E1EM-A11,heritage pant - trainingsbroek - white,nike,elastaan,12.0,materiaal buitenlaag:
+N1241E1EM-A11,heritage pant - trainingsbroek - white,nike,jersey,None,materiaalverwerking:
+N1241F0EG-Q11,windjack - black,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0EG-Q11,windjack - black,nike,niet gevoerd,None,voeringdikte:
+N1241I0FO-G15,sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-G15,sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0FO-G15,sport-bh met medium support,nike,polyester,72.0,voering:
+N1241I0FO-G15,sport-bh met medium support,nike,elastaan,28.0,voering:
+N1241E1XT-I11,sculpt - legging,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1XT-I11,sculpt - legging,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1XT-I11,sculpt - legging,nike,jersey,None,materiaalverwerking:
+NI121A0O5-Q11,air - trainingsbroek - black,nike,katoen,47.0,materiaal buitenlaag:
+NI121A0O5-Q11,air - trainingsbroek - black,nike,polyester,41.0,materiaal buitenlaag:
+NI121A0O5-Q11,air - trainingsbroek - black,nike,elastaan,12.0,materiaal buitenlaag:
+N1241J01D-T14,everyday girls 6 pack - sportsokken,nike,polyester,98.0,materiaal buitenlaag:
+N1241J01D-T14,everyday girls 6 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1241J01D-T14,everyday girls 6 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+NI121D0XB-Q11,tee - t-shirt print - smokey blue,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0XB-Q11,tee - t-shirt print - smokey blue,nike,jersey,None,materiaalverwerking:
+N1241D296-O11,sport t-shirt - mink brown,nike,polyester,88.0,materiaal buitenlaag:
+N1241D296-O11,sport t-shirt - mink brown,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D296-O11,sport t-shirt - mink brown,nike,jersey,None,materiaalverwerking:
+N1241E1TJ-K11,academy - trainingsbroek - obsidian obsidian white,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1TJ-K11,academy - trainingsbroek - obsidian obsidian white,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241E1TJ-K11,academy - trainingsbroek - obsidian obsidian white,nike,polyester,100.0,voering:
+N1241E1TJ-K11,academy - trainingsbroek - obsidian obsidian white,nike,sweatstof,None,materiaalverwerking:
+N1241E1TJ-K11,academy - trainingsbroek - obsidian obsidian white,nike,dri-fit (nike),None,technologie:
+N1241E1TJ-K11,academy - trainingsbroek - obsidian obsidian white,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241E18Q-Q16,crop - tights,nike,polyester,83.0,materiaal buitenlaag:
+N1241E18Q-Q16,crop - tights,nike,elastaan,17.0,materiaal buitenlaag:
+N1241E18Q-Q16,crop - tights,nike,jersey,None,materiaalverwerking:
+N1241E18Q-Q16,crop - tights,nike,dri-fit (nike),None,technologie:
+N1241I15N-Q11,non-padded zenvy - sport-bh met medium support - black black,nike,nylon,78.0,materiaal buitenlaag:
+N1241I15N-Q11,non-padded zenvy - sport-bh met medium support - black black,nike,elastaan,22.0,materiaal buitenlaag:
+N1241J003-A11,everyday foot new 3 pack - enkelsokken,nike,katoen,71.0,materiaal buitenlaag:
+N1241J003-A11,everyday foot new 3 pack - enkelsokken,nike,nylon,26.0,materiaal buitenlaag:
+N1241J003-A11,everyday foot new 3 pack - enkelsokken,nike,elastaan,3.0,materiaal buitenlaag:
+N1241I0GC-J11,indy plunge bra - sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0GC-J11,indy plunge bra - sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0GC-J11,indy plunge bra - sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+NI121S06S-A11,trainingsbroek,nike,katoen,70.0,materiaal buitenlaag:
+NI121S06S-A11,trainingsbroek,nike,polyester,30.0,materiaal buitenlaag:
+NI121S06S-A11,trainingsbroek,nike,sweatstof,None,materiaalverwerking:
+N1241E1Z8-K11,sculpt 7/8 - legging,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1Z8-K11,sculpt 7/8 - legging,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1Z8-K11,sculpt 7/8 - legging,nike,jersey,None,materiaalverwerking:
+N1241E1Y9-K11,fc barcelona nike stadium short home - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1Y9-K11,fc barcelona nike stadium short home - fanartikel,nike,jersey,None,materiaalverwerking:
+N1241D2EN-L11,crop - sport t-shirt,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2EN-L11,crop - sport t-shirt,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2EN-L11,crop - sport t-shirt,nike,jersey,None,materiaalverwerking:
+N1241D2CN-B11,paris st germain nike strike crew top k third - fanartikel,nike,polyester,91.0,materiaal buitenlaag:
+N1241D2CN-B11,paris st germain nike strike crew top k third - fanartikel,nike,elastaan,9.0,materiaal buitenlaag:
+N1241D2CN-B11,paris st germain nike strike crew top k third - fanartikel,nike,jersey,None,materiaalverwerking:
+NI121J0QZ-M11,sweater met rits,nike,katoen,53.0,materiaal buitenlaag:
+NI121J0QZ-M11,sweater met rits,nike,polyester,47.0,materiaal buitenlaag:
+NI121J0QZ-M11,sweater met rits,nike,katoen,53.0,voering:
+NI121J0QZ-M11,sweater met rits,nike,polyester,47.0,voering:
+NI121A0QH-K11,trainingsbroek,nike,polyester,96.0,materiaal buitenlaag:
+NI121A0QH-K11,trainingsbroek,nike,elastaan,4.0,materiaal buitenlaag:
+NI121A0QH-K11,trainingsbroek,nike,jersey,None,materiaalverwerking:
+N1241E1ES-Q11,korte broeken - schwarzweiss,nike,katoen,82.0,materiaal buitenlaag:
+N1241E1ES-Q11,korte broeken - schwarzweiss,nike,polyester,18.0,materiaal buitenlaag:
+NI121S071-A11,shorts - sail,nike,katoen,60.0,materiaal buitenlaag:
+NI121S071-A11,shorts - sail,nike,nylon,40.0,materiaal buitenlaag:
+NI1810010-G11,unisex - sokken,nike,katoen,68.0,materiaal buitenlaag:
+NI1810010-G11,unisex - sokken,nike,polyester,29.0,materiaal buitenlaag:
+NI1810010-G11,unisex - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI1810010-G11,unisex - sokken,nike,nylon,1.0,materiaal buitenlaag:
+NI121J0MG-C11,hoodie - sweater - grey heather,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0MG-C11,hoodie - sweater - grey heather,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0MG-C11,hoodie - sweater - grey heather,nike,sweatstof,None,materiaalverwerking:
+N1241F0EC-B11,trail jacket - windjack,nike,nylon,100.0,materiaal buitenlaag:
+N1241F0EC-B11,trail jacket - windjack,nike,niet gevoerd,None,voeringdikte:
+N1241D24X-E11,dri-fit academy 23 - sport t-shirt - gelbgold,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24X-E11,dri-fit academy 23 - sport t-shirt - gelbgold,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1241D24X-E11,dri-fit academy 23 - sport t-shirt - gelbgold,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1241D24X-E11,dri-fit academy 23 - sport t-shirt - gelbgold,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241D24X-E11,dri-fit academy 23 - sport t-shirt - gelbgold,nike,jersey,None,materiaalverwerking:
+N1241D24X-E11,dri-fit academy 23 - sport t-shirt - gelbgold,nike,dri-fit (nike),None,technologie:
+N1241F0EG-G11,windjack - magic ember,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0EG-G11,windjack - magic ember,nike,niet gevoerd,None,voeringdikte:
+NI121G09I-K11,street - lichte jas - light armory blue,nike,polyester,100.0,materiaal buitenlaag:
+NI121G09I-K11,street - lichte jas - light armory blue,nike,nylon,100.0,materiaal buitenlaag inzetstuk:
+NI121G09I-K11,street - lichte jas - light armory blue,nike,polyester,100.0,voering:
+NI121D0XG-Q11,top - black,nike,katoen,70.0,materiaal buitenlaag:
+NI121D0XG-Q11,top - black,nike,polyester,30.0,materiaal buitenlaag:
+NI121D0XG-Q11,top - black,nike,katoen,100.0,voering:
+NI121D0XG-Q11,top - black,nike,jersey,None,materiaalverwerking:
+N1241E1XZ-Q11,short - legging,nike,polyester,78.0,materiaal buitenlaag:
+N1241E1XZ-Q11,short - legging,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E1XZ-Q11,short - legging,nike,jersey,None,materiaalverwerking:
+N1241G0GT-Q11,swift - longsleeve,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0GT-Q11,swift - longsleeve,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0GT-Q11,swift - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241G0GT-Q11,swift - longsleeve,nike,dri-fit (nike),None,technologie:
+N1244D0CH-T15,everyday plus cush crew retro unisex 3 pack - sportsokken,nike,katoen,68.0,materiaal buitenlaag:
+N1244D0CH-T15,everyday plus cush crew retro unisex 3 pack - sportsokken,nike,polyester,29.0,materiaal buitenlaag:
+N1244D0CH-T15,everyday plus cush crew retro unisex 3 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D0CH-T15,everyday plus cush crew retro unisex 3 pack - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D0CH-T15,everyday plus cush crew retro unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1244D0CH-T15,everyday plus cush crew retro unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1241I0FO-J15,sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-J15,sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0FO-J15,sport-bh met medium support,nike,polyester,91.0,voering:
+N1241I0FO-J15,sport-bh met medium support,nike,elastaan,9.0,voering:
+N1241I14E-Q11,v neck midkini - bikinitop - black,nike,polyester,83.0,materiaal buitenlaag:
+N1241I14E-Q11,v neck midkini - bikinitop - black,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I14E-Q11,v neck midkini - bikinitop - black,nike,polyester,100.0,voering:
+N1241I0FO-G16,sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-G16,sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0H2-K14,indy plunge bra bold - sport-bh met medium support - armory navy,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0H2-K14,indy plunge bra bold - sport-bh met medium support - armory navy,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0H2-K14,indy plunge bra bold - sport-bh met medium support - armory navy,nike,polyester,88.0,voering:
+N1241I0H2-K14,indy plunge bra bold - sport-bh met medium support - armory navy,nike,elastaan,12.0,voering:
+N1241I0H2-K14,indy plunge bra bold - sport-bh met medium support - armory navy,nike,jersey,None,materiaalverwerking:
+N1241D272-G11,one fitted - sport t-shirt,nike,polyester,80.0,materiaal buitenlaag:
+N1241D272-G11,one fitted - sport t-shirt,nike,elastaan,20.0,materiaal buitenlaag:
+N1241D272-G11,one fitted - sport t-shirt,nike,jersey,None,materiaalverwerking:
+NI181000U-Q11,everyday essential crew unisex 3 pack - sokken,nike,polyester,97.0,materiaal buitenlaag:
+NI181000U-Q11,everyday essential crew unisex 3 pack - sokken,nike,elastaan,3.0,materiaal buitenlaag:
+NI181000U-Q11,everyday essential crew unisex 3 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+N1241E1ZM-B11,swift - tights,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1ZM-B11,swift - tights,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1ZM-B11,swift - tights,nike,jersey,None,materiaalverwerking:
+N1241E1ZM-B11,swift - tights,nike,dri-fit (nike),None,technologie:
+N1241E15O-C11,short - tights,nike,polyester,78.0,materiaal buitenlaag:
+N1241E15O-C11,short - tights,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E15O-C11,short - tights,nike,jersey,None,materiaalverwerking:
+N1241E15O-C11,short - tights,nike,dri-fit (nike),None,technologie:
+NI121S031-C11,biker - shorts - grey heather/white,nike,katoen,61.0,materiaal buitenlaag:
+NI121S031-C11,biker - shorts - grey heather/white,nike,polyester,33.0,materiaal buitenlaag:
+NI121S031-C11,biker - shorts - grey heather/white,nike,elastaan,6.0,materiaal buitenlaag:
+NI121S031-C11,biker - shorts - grey heather/white,nike,jersey,None,materiaalverwerking:
+N1241I14G-K12,badpak - midnight blue,nike,polyester,100.0,materiaal buitenlaag:
+N1244D09N-T14,everyday plus cush crew unisex 3 pack - sportsokken,nike,katoen,64.0,materiaal buitenlaag:
+N1244D09N-T14,everyday plus cush crew unisex 3 pack - sportsokken,nike,polyester,33.0,materiaal buitenlaag:
+N1244D09N-T14,everyday plus cush crew unisex 3 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D09N-T14,everyday plus cush crew unisex 3 pack - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D09N-T14,everyday plus cush crew unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1244D09N-T14,everyday plus cush crew unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241E202-K11,7/8 - legging - armory navy,nike,polyester,80.0,materiaal buitenlaag:
+N1241E202-K11,7/8 - legging - armory navy,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E202-K11,7/8 - legging - armory navy,nike,jersey,None,materiaalverwerking:
+N1244D07V-A11,court multiplier cushioned 2 pack unisex - sportsokken - white,nike,polyester,96.0,materiaal buitenlaag:
+N1244D07V-A11,court multiplier cushioned 2 pack unisex - sportsokken - white,nike,elastaan,4.0,materiaal buitenlaag:
+N1244D07V-A11,court multiplier cushioned 2 pack unisex - sportsokken - white,nike,rib,None,materiaalverwerking:
+NI121A0OR-H11,chll ft hr - trainingsbroek,nike,katoen,70.0,materiaal buitenlaag:
+NI121A0OR-H11,chll ft hr - trainingsbroek,nike,polyester,30.0,materiaal buitenlaag:
+NI121A0OR-H11,chll ft hr - trainingsbroek,nike,sweatstof,None,materiaalverwerking:
+NI121S07V-B11,chill - trainingsbroek - beige,nike,katoen,100.0,materiaal buitenlaag:
+N1241D2GH-Q11,top - longsleeve,nike,trivinyl,83.0,materiaal buitenlaag:
+N1241D2GH-Q11,top - longsleeve,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2GH-Q11,top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EG-K11,tank - top - armory navy,nike,polyester,72.0,materiaal buitenlaag:
+N1241D2EG-K11,tank - top - armory navy,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I14G-Q11,badpak - black,nike,,None,
+None,sweater - off white,nike,,None,
+None,sweater - off white,nike,,None,
+NI121S07E-Q11,korte broeken - black,nike,polyester,100.0,materiaal buitenlaag:
+N1244D06T-A12,unisex 2 pack - sportsokken,nike,polyester,54.0,materiaal buitenlaag:
+N1244D06T-A12,unisex 2 pack - sportsokken,nike,nylon,41.0,materiaal buitenlaag:
+N1244D06T-A12,unisex 2 pack - sportsokken,nike,elastaan,5.0,materiaal buitenlaag:
+N1244D06T-A12,unisex 2 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1241E1HK-G13,tights,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1HK-G13,tights,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1HK-G13,tights,nike,jersey,None,materiaalverwerking:
+N1241E1HK-G13,tights,nike,dri-fit (nike),None,technologie:
+NI121D0X7-Q11,ringer tee run - t-shirt print,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0X7-Q11,ringer tee run - t-shirt print,nike,jersey,None,materiaalverwerking:
+N1241F0EF-Q11,trail - runningjack,nike,nylon,100.0,materiaal buitenlaag:
+N1241F0EF-Q11,trail - runningjack,nike,niet gevoerd,None,voeringdikte:
+N1241E1ZN-B11,swift short - legging - mink brown,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1ZN-B11,swift short - legging - mink brown,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1ZN-B11,swift short - legging - mink brown,nike,jersey,None,materiaalverwerking:
+N1241I14G-I17,badpak - hydrangeas,nike,polyester,100.0,materiaal buitenlaag:
+N1241I14G-I17,badpak - hydrangeas,nike,polyester,100.0,voering:
+N1241F0DU-Q11,fcb - fanartikel - black,nike,nylon,100.0,materiaal buitenlaag:
+NI121G09J-J11,destroyer - bomberjacks - elemental pink,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1X1-G11,one - legging - magic ember,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1X1-G11,one - legging - magic ember,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1X1-G11,one - legging - magic ember,nike,jersey,None,materiaalverwerking:
+N1241D2EM-E11,one top - sport t-shirt - barely volt,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2EM-E11,one top - sport t-shirt - barely volt,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2EM-E11,one top - sport t-shirt - barely volt,nike,jersey,None,materiaalverwerking:
+N1241D2EI-Q11,one fitted tank - top - black,nike,polyester,80.0,materiaal buitenlaag:
+N1241D2EI-Q11,one fitted tank - top - black,nike,elastaan,20.0,materiaal buitenlaag:
+N1241D2EI-Q11,one fitted tank - top - black,nike,jersey,None,materiaalverwerking:
+N1241D2EI-Q11,one fitted tank - top - black,nike,dri-fit (nike),None,technologie:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag achterkant:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag voorkant:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag bovenste deel:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag middelste deel:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,materiaal buitenlaag inzetstuk:
+NI121D0RV-K13,club tee - t-shirt basic - blue tint,nike,katoen,100.0,voering:
+NI121A0Q9-Q11,trouser - broek - black,nike,katoen,58.0,materiaal buitenlaag:
+NI121A0Q9-Q11,trouser - broek - black,nike,polyester,40.0,materiaal buitenlaag:
+NI121A0Q9-Q11,trouser - broek - black,nike,elastaan,2.0,materiaal buitenlaag:
+N1241E1ES-C12,korte broeken - grauschwarz,nike,katoen,82.0,materiaal buitenlaag:
+N1241E1ES-C12,korte broeken - grauschwarz,nike,polyester,18.0,materiaal buitenlaag:
+N1241E1ES-C12,korte broeken - grauschwarz,nike,katoen,100.0,materiaal vulling:
+N1241E1ES-C12,korte broeken - grauschwarz,nike,katoen,100.0,voering:
+NI121B01O-Q12,pleated skirt - plooirok - ironstone,nike,polyester,51.0,materiaal buitenlaag:
+NI121B01O-Q12,pleated skirt - plooirok - ironstone,nike,modal,25.0,materiaal buitenlaag:
+NI121B01O-Q12,pleated skirt - plooirok - ironstone,nike,katoen,15.0,materiaal buitenlaag:
+NI121B01O-Q12,pleated skirt - plooirok - ironstone,nike,elastaan,9.0,materiaal buitenlaag:
+N1241E206-G11,one - tights - team red,nike,polyester,80.0,materiaal buitenlaag:
+N1241E206-G11,one - tights - team red,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E206-G11,one - tights - team red,nike,jersey,None,materiaalverwerking:
+N1241G0BN-G11,w nk flc park20 fz hoodie - sweater met rits - university red white,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BN-G11,w nk flc park20 fz hoodie - sweater met rits - university red white,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BN-G11,w nk flc park20 fz hoodie - sweater met rits - university red white,nike,katoen,100.0,voering:
+N1241G0BN-G11,w nk flc park20 fz hoodie - sweater met rits - university red white,nike,fleece,None,materiaalverwerking:
+N1241D2BM-Q11,w nk inf df ss wd - sport t-shirt - black,nike,nylon,77.0,materiaal buitenlaag:
+N1241D2BM-Q11,w nk inf df ss wd - sport t-shirt - black,nike,elastaan,23.0,materiaal buitenlaag:
+N1241D2BM-Q11,w nk inf df ss wd - sport t-shirt - black,nike,rib,None,materiaalverwerking:
+N1241I0HR-E11,zenvy - sport-bh met light support - barely volt,nike,nylon,63.0,
+N1241I0HR-E11,zenvy - sport-bh met light support - barely volt,nike,elastaan,37.0,
+N1241I0HR-E11,zenvy - sport-bh met light support - barely volt,nike,polyester,80.0,voering:
+N1241I0HR-E11,zenvy - sport-bh met light support - barely volt,nike,elastaan,20.0,voering:
+N1221S00B-Q11,team basketball stock - shorts - black white,nike,polyester,100.0,materiaal buitenlaag:
+N1221S00B-Q11,team basketball stock - shorts - black white,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+NI121J0Q5-Q11,w nsw nk chll - vest - black,nike,katoen,100.0,materiaal buitenlaag:
+NI121J0Q5-Q11,w nsw nk chll - vest - black,nike,rib,None,materiaalverwerking:
+N1241F0DE-K11,fc barcelona academy anthem jacket home - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1241I146-Q11,triangle - bikinitop - black,nike,polyester,83.0,materiaal buitenlaag:
+N1241I146-Q11,triangle - bikinitop - black,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I146-Q11,triangle - bikinitop - black,nike,polyester,100.0,voering:
+N1241D27E-I13,crop - longsleeve,nike,polyester,83.0,materiaal buitenlaag:
+N1241D27E-I13,crop - longsleeve,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D27E-I13,crop - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D27E-I13,crop - longsleeve,nike,dri-fit (nike),None,technologie:
+NI121A0PV-Q12,tch jgger - trainingsbroek - black,nike,katoen,53.0,materiaal buitenlaag:
+NI121A0PV-Q12,tch jgger - trainingsbroek - black,nike,polyester,47.0,materiaal buitenlaag:
+NI121A0PV-Q12,tch jgger - trainingsbroek - black,nike,sweatstof,None,materiaalverwerking:
+N1244D0BF-Q11,everyday lightweight crew unisex 3 pack - sportsokken,nike,katoen,57.0,materiaal buitenlaag:
+N1244D0BF-Q11,everyday lightweight crew unisex 3 pack - sportsokken,nike,polyester,40.0,materiaal buitenlaag:
+N1244D0BF-Q11,everyday lightweight crew unisex 3 pack - sportsokken,nike,elastaan,3.0,materiaal buitenlaag:
+N1244D0BF-Q11,everyday lightweight crew unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241I0FO-K21,sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-K21,sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+NI121A0P9-G12,pant - trainingsbroek,nike,nylon,100.0,materiaal buitenlaag:
+N1241E1ZS-G11,one - legging - team red,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1ZS-G11,one - legging - team red,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1ZS-G11,one - legging - team red,nike,jersey,None,materiaalverwerking:
+N1241E1UF-Q11,zenvy short - tights - black,nike,nylon,63.0,materiaal buitenlaag:
+N1241E1UF-Q11,zenvy short - tights - black,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1UF-Q11,zenvy short - tights - black,nike,jersey,None,materiaalverwerking:
+N1241E1UF-Q11,zenvy short - tights - black,nike,dri-fit (nike),None,technologie:
+NI121D0WO-A11,tank - top - white,nike,katoen,61.0,materiaal buitenlaag:
+NI121D0WO-A11,tank - top - white,nike,polyester,33.0,materiaal buitenlaag:
+NI121D0WO-A11,tank - top - white,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0WO-A11,tank - top - white,nike,jersey,None,materiaalverwerking:
+N1241D2EB-E11,swift top - sport t-shirt,nike,polyester,88.0,materiaal buitenlaag:
+N1241D2EB-E11,swift top - sport t-shirt,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D2EB-E11,swift top - sport t-shirt,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1241D2EB-E11,swift top - sport t-shirt,nike,jersey,None,materiaalverwerking:
+N1241D2EB-E11,swift top - sport t-shirt,nike,mesh,None,materiaalverwerking:
+N1241I0SS-Q11,aja single leg left - tights - black,nike,,None,
+N1241I0SS-Q11,aja single leg left - tights - black,nike,,None,
+N1241I148-G11,racerback one piece - badpak - university red,nike,,None,
+N1241E1ZR-I11,tights,nike,polyester,77.0,materiaal buitenlaag:
+N1241E1ZR-I11,tights,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZR-I11,tights,nike,jersey,None,materiaalverwerking:
+N1241E1ZR-I11,tights,nike,dri-fit (nike),None,technologie:
+NI121D0WD-M11,logo - trui - vintage green/light army,nike,,None,
+NI121D0WD-M11,logo - trui - vintage green/light army,nike,,None,
+N1241D2EP-G11,pacer - longsleeve - team red,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2EP-G11,pacer - longsleeve - team red,nike,jersey,None,materiaalverwerking:
+N1241E1Y2-I11,fast 7/8 - legging,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1Y2-I11,fast 7/8 - legging,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1Y2-I11,fast 7/8 - legging,nike,jersey,None,materiaalverwerking:
+N1241E1Y2-I11,fast 7/8 - legging,nike,dri-fit (nike),None,technologie:
+NI121G09C-Q11,street - lichte jas,nike,nylon,100.0,materiaal buitenlaag:
+NI121G09C-Q11,street - lichte jas,nike,polyester,100.0,voering:
+N1241E15M-K23,tights - hyper royal white,nike,polyester,78.0,materiaal buitenlaag:
+N1241E15M-K23,tights - hyper royal white,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E15M-K23,tights - hyper royal white,nike,polyester,78.0,materiaal buitenlaag voorkant:
+N1241E15M-K23,tights - hyper royal white,nike,elastaan,22.0,materiaal buitenlaag voorkant:
+N1241E15M-K23,tights - hyper royal white,nike,polyester,78.0,materiaal buitenlaag bovenste deel:
+N1241E15M-K23,tights - hyper royal white,nike,elastaan,22.0,materiaal buitenlaag bovenste deel:
+N1241E15M-K23,tights - hyper royal white,nike,polyester,78.0,materiaal buitenlaag middelste deel:
+N1241E15M-K23,tights - hyper royal white,nike,elastaan,22.0,materiaal buitenlaag middelste deel:
+N1241E15M-K23,tights - hyper royal white,nike,polyester,78.0,materiaal buitenlaag inzetstuk:
+N1241E15M-K23,tights - hyper royal white,nike,elastaan,22.0,materiaal buitenlaag inzetstuk:
+N1241E15M-K23,tights - hyper royal white,nike,polyester,78.0,voering:
+N1241E15M-K23,tights - hyper royal white,nike,elastaan,22.0,voering:
+NI121G099-Q11,lichte jas - black,nike,katoen,60.0,materiaal buitenlaag:
+NI121G099-Q11,lichte jas - black,nike,nylon,40.0,materiaal buitenlaag:
+N1241I0GN-Q11,alate minimalist bra - sport-bh met light support,nike,polyester,74.0,materiaal buitenlaag:
+N1241I0GN-Q11,alate minimalist bra - sport-bh met light support,nike,elastaan,26.0,materiaal buitenlaag:
+N1241I0GN-Q11,alate minimalist bra - sport-bh met light support,nike,polyester,74.0,voering:
+N1241I0GN-Q11,alate minimalist bra - sport-bh met light support,nike,elastaan,26.0,voering:
+N1241I0GN-Q11,alate minimalist bra - sport-bh met light support,nike,jersey,None,materiaalverwerking:
+NI121G09B-G11,jacket - trainingsvest - team red,nike,polyester,80.0,materiaal buitenlaag:
+NI121G09B-G11,jacket - trainingsvest - team red,nike,elastaan,20.0,materiaal buitenlaag:
+NI121G09B-G11,jacket - trainingsvest - team red,nike,jersey,None,materiaalverwerking:
+N1241I156-Q15,bralette - bikinitop - black,nike,polyester,83.0,materiaal buitenlaag:
+N1241I156-Q15,bralette - bikinitop - black,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I156-Q15,bralette - bikinitop - black,nike,polyester,100.0,voering:
+N1241E15M-C13,tights,nike,polyester,83.0,materiaal buitenlaag:
+N1241E15M-C13,tights,nike,elastaan,17.0,materiaal buitenlaag:
+N1241E15M-C13,tights,nike,jersey,None,materiaalverwerking:
+N1241E15M-C13,tights,nike,dri-fit (nike),None,technologie:
+N1241E206-G12,one - tights - magic ember,nike,polyester,80.0,materiaal buitenlaag:
+N1241E206-G12,one - tights - magic ember,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E206-G12,one - tights - magic ember,nike,jersey,None,materiaalverwerking:
+N1241G0JI-I11,mid - longsleeve - lilac ice,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0JI-I11,mid - longsleeve - lilac ice,nike,jersey,None,materiaalverwerking:
+N1241D2EM-G11,one top - sport t-shirt - magic ember,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2EM-G11,one top - sport t-shirt - magic ember,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2EM-G11,one top - sport t-shirt - magic ember,nike,jersey,None,materiaalverwerking:
+N1241G0JI-Q11,mid - longsleeve - black,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0JI-Q11,mid - longsleeve - black,nike,jersey,None,materiaalverwerking:
+N1241D2GC-H11,one tank - top,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2GC-H11,one tank - top,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2GC-H11,one tank - top,nike,jersey,None,materiaalverwerking:
+NI181000U-A12,everyday essential crew unisex 3 pack - sokken,nike,polyester,97.0,materiaal buitenlaag:
+NI181000U-A12,everyday essential crew unisex 3 pack - sokken,nike,elastaan,3.0,materiaal buitenlaag:
+NI181000U-A12,everyday essential crew unisex 3 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+NI181000U-A12,everyday essential crew unisex 3 pack - sokken,nike,rib,None,materiaalverwerking:
+NI121D0WK-A11,street crop - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+NI121D0WK-A11,street crop - longsleeve,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+NI121D0WK-A11,street crop - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241F0BC-G11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0BC-G11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241F0BC-G11,academy track - trainingsvest,nike,niet gevoerd,None,voeringdikte:
+N1241F0BC-G11,academy track - trainingsvest,nike,dri-fit (nike),None,technologie:
+N1241D296-G11,sport t-shirt - magic ember,nike,polyester,88.0,materiaal buitenlaag:
+N1241D296-G11,sport t-shirt - magic ember,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D296-G11,sport t-shirt - magic ember,nike,jersey,None,materiaalverwerking:
+N1241E1ZS-N11,one - legging - jade horizon,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1ZS-N11,one - legging - jade horizon,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1ZS-N11,one - legging - jade horizon,nike,jersey,None,materiaalverwerking:
+N1241G0I3-Q11,fcb - fanartikel,nike,katoen,53.0,materiaal buitenlaag:
+N1241G0I3-Q11,fcb - fanartikel,nike,polyester,47.0,materiaal buitenlaag:
+N1241G0I3-Q11,fcb - fanartikel,nike,sweatstof,None,materiaalverwerking:
+N1241E1Y5-L11,one short - legging,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1Y5-L11,one short - legging,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1Y5-L11,one short - legging,nike,jersey,None,materiaalverwerking:
+N1241E1Y5-L11,one short - legging,nike,dri-fit (nike),None,technologie:
+NI121J0R1-B11,longsleeve - parachute beige,nike,katoen,100.0,materiaal buitenlaag:
+NI121J0R1-B11,longsleeve - parachute beige,nike,jersey,None,materiaalverwerking:
+NI441D04M-I11,victory - poloshirt,nike,polyester,79.0,materiaal buitenlaag:
+NI441D04M-I11,victory - poloshirt,nike,elastaan,21.0,materiaal buitenlaag:
+NI441D04M-I11,victory - poloshirt,nike,jersey,None,materiaalverwerking:
+N1241D27E-K11,crop - longsleeve,nike,polyester,83.0,materiaal buitenlaag:
+N1241D27E-K11,crop - longsleeve,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D27E-K11,crop - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D27E-K11,crop - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241G0BE-K12,park - hoodie,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BE-K12,park - hoodie,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BE-K12,park - hoodie,nike,katoen,100.0,voering:
+N1241G0BE-K12,park - hoodie,nike,fleece,None,materiaalverwerking:
+N1241I0F8-A11,bra tank - top,nike,polyester,82.0,materiaal buitenlaag:
+N1241I0F8-A11,bra tank - top,nike,elastaan,18.0,materiaal buitenlaag:
+N1241I0F8-A11,bra tank - top,nike,polyester,81.0,voering:
+N1241I0F8-A11,bra tank - top,nike,elastaan,19.0,voering:
+N1241I0F8-A11,bra tank - top,nike,jersey,None,materiaalverwerking:
+N1241I0F8-A11,bra tank - top,nike,dri-fit (nike),None,technologie:
+NI121D0W0-A11,t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0W0-A11,t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag voorkant:
+NI121D0W0-A11,t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag bovenste deel:
+NI121D0W0-A11,t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag middelste deel:
+NI121D0W0-A11,t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag inzetstuk:
+NI121D0W0-A11,t-shirt print - white,nike,katoen,100.0,voering:
+N1244D08O-Q11,everyday lightweight ankle unisex 3 pack - sportsokken,nike,katoen,65.0,materiaal buitenlaag:
+N1244D08O-Q11,everyday lightweight ankle unisex 3 pack - sportsokken,nike,polyester,33.0,materiaal buitenlaag:
+N1244D08O-Q11,everyday lightweight ankle unisex 3 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D08O-Q11,everyday lightweight ankle unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1244D08O-Q11,everyday lightweight ankle unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+NI121D0UO-M12,t-shirt basic - stadium green,nike,modal,48.0,materiaal buitenlaag:
+NI121D0UO-M12,t-shirt basic - stadium green,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0UO-M12,t-shirt basic - stadium green,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0UO-M12,t-shirt basic - stadium green,nike,jersey,None,materiaalverwerking:
+NI121D0X1-Q11,tank - top - smokey blue,nike,modal,48.0,materiaal buitenlaag:
+NI121D0X1-Q11,tank - top - smokey blue,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0X1-Q11,tank - top - smokey blue,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0X1-Q11,tank - top - smokey blue,nike,jersey,None,materiaalverwerking:
+NI121G09F-Q11,street - jas,nike,polyester,100.0,materiaal buitenlaag:
+NI121G09F-Q11,street - jas,nike,polyester,100.0,materiaal vulling:
+NI121G09F-Q11,street - jas,nike,nylon,100.0,voering:
+NI121G09F-Q11,street - jas,nike,licht gevoerd,None,voeringdikte:
+NI121U043-E11,jas - barely volt,nike,nylon,100.0,materiaal buitenlaag:
+NI121U043-E11,jas - barely volt,nike,polyester,75.0,voering:
+NI121U043-E11,jas - barely volt,nike,katoen,13.0,voering:
+NI121U043-E11,jas - barely volt,nike,viscose,12.0,voering:
+NI121A0F4-C11,w nsw essntl lggng 7/8 lbr mr - legging,nike,katoen,61.0,materiaal buitenlaag:
+NI121A0F4-C11,w nsw essntl lggng 7/8 lbr mr - legging,nike,polyester,33.0,materiaal buitenlaag:
+NI121A0F4-C11,w nsw essntl lggng 7/8 lbr mr - legging,nike,elastaan,6.0,materiaal buitenlaag:
+NI121A0F4-C11,w nsw essntl lggng 7/8 lbr mr - legging,nike,jersey,None,materiaalverwerking:
+N1241I0HR-K11,zenvy - sport-bh met light support,nike,nylon,63.0,materiaal buitenlaag:
+N1241I0HR-K11,zenvy - sport-bh met light support,nike,elastaan,37.0,materiaal buitenlaag:
+N1241I0HR-K11,zenvy - sport-bh met light support,nike,polyester,80.0,voering:
+N1241I0HR-K11,zenvy - sport-bh met light support,nike,elastaan,20.0,voering:
+NI181000V-Q11,everyday essential ankle unisex 3 pack - sokken,nike,polyester,98.0,materiaal buitenlaag:
+NI181000V-Q11,everyday essential ankle unisex 3 pack - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000V-Q11,everyday essential ankle unisex 3 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+NI121D0T9-K15,tee - t-shirt basic - liquid lime,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0T9-K15,tee - t-shirt basic - liquid lime,nike,jersey,None,materiaalverwerking:
+N1241I0H2-K13,indy plunge bra bold - sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0H2-K13,indy plunge bra bold - sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0H2-K13,indy plunge bra bold - sport-bh met medium support,nike,polyester,88.0,voering:
+N1241I0H2-K13,indy plunge bra bold - sport-bh met medium support,nike,elastaan,12.0,voering:
+N1241I0H2-K13,indy plunge bra bold - sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+N1241I0GC-Q11,indy plunge bra - sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0GC-Q11,indy plunge bra - sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0GC-Q11,indy plunge bra - sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+NI121D0X1-A11,tank - top - sail,nike,modal,48.0,materiaal buitenlaag:
+NI121D0X1-A11,tank - top - sail,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0X1-A11,tank - top - sail,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0X1-A11,tank - top - sail,nike,rib,None,materiaalverwerking:
+NI121002D-O12,parachute pant unisex - trainingsbroek,nike,nylon,100.0,materiaal buitenlaag:
+N1241D24X-K11,dri-fit academy 23 - sport t-shirt,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24X-K11,dri-fit academy 23 - sport t-shirt,nike,mesh,None,materiaalverwerking:
+N1241D24X-K11,dri-fit academy 23 - sport t-shirt,nike,dri-fit (nike),None,technologie:
+N1241D24X-K11,dri-fit academy 23 - sport t-shirt,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241D2HB-K11,top - sport t-shirt,nike,nylon,83.0,materiaal buitenlaag:
+N1241D2HB-K11,top - sport t-shirt,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2HB-K11,top - sport t-shirt,nike,jersey,None,materiaalverwerking:
+NI121A0QG-A11,pant - cargobroek - sail,nike,katoen,60.0,materiaal buitenlaag:
+NI121A0QG-A11,pant - cargobroek - sail,nike,nylon,40.0,materiaal buitenlaag:
+N1241D2EN-G11,crop - sport t-shirt,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2EN-G11,crop - sport t-shirt,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2EN-G11,crop - sport t-shirt,nike,jersey,None,materiaalverwerking:
+N1241I14G-G11,badpak - university red,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2EV-I11,advantage tank - top - hydrangeas,nike,polyester,71.0,materiaal buitenlaag:
+N1241D2EV-I11,advantage tank - top - hydrangeas,nike,elastaan,29.0,materiaal buitenlaag:
+N1241D2EV-I11,advantage tank - top - hydrangeas,nike,rib,None,materiaalverwerking:
+N1241D2EV-I11,advantage tank - top - hydrangeas,nike,dri-fit (nike),None,technologie:
+N1241K01V-C11,suit set - trainingspak,nike,polyester,100.0,materiaal buitenlaag:
+N1241K01V-C11,suit set - trainingspak,nike,polyester,100.0,voering:
+N1241E1S9-O12,tights,nike,nylon,68.0,materiaal buitenlaag:
+N1241E1S9-O12,tights,nike,elastaan,32.0,materiaal buitenlaag:
+N1241E1S9-O12,tights,nike,jersey,None,materiaalverwerking:
+N1241E1S9-O12,tights,nike,dri-fit (nike),None,technologie:
+N1241I15F-Q11,essential one piece - badpak - black,nike,polyester,83.0,materiaal buitenlaag:
+N1241I15F-Q11,essential one piece - badpak - black,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I15F-Q11,essential one piece - badpak - black,nike,polyester,100.0,voering:
+NI181000X-A12,everyday essential unisex 3 pack - sokken - white,nike,polyester,98.0,materiaal buitenlaag:
+NI181000X-A12,everyday essential unisex 3 pack - sokken - white,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000X-A12,everyday essential unisex 3 pack - sokken - white,nike,breiwerk,None,materiaalverwerking:
+N1241E1ZU-Q11,one - korte broeken - black,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1ZU-Q11,one - korte broeken - black,nike,polyester,100.0,voering:
+N1241I14I-K11,fastback one piece - badpak - midnight navy,nike,polyester,82.0,materiaal buitenlaag:
+N1241I14I-K11,fastback one piece - badpak - midnight navy,nike,elastaan,18.0,materiaal buitenlaag:
+N1241I0HP-G11,indy bra - sport-bh met light support - magic ember,nike,polyester,79.0,materiaal buitenlaag:
+N1241I0HP-G11,indy bra - sport-bh met light support - magic ember,nike,elastaan,21.0,materiaal buitenlaag:
+N1241I0HP-G11,indy bra - sport-bh met light support - magic ember,nike,polyester,84.0,voering:
+N1241I0HP-G11,indy bra - sport-bh met light support - magic ember,nike,elastaan,16.0,voering:
+N1241I0HP-G11,indy bra - sport-bh met light support - magic ember,nike,jersey,None,materiaalverwerking:
+N1241D2L6-Q11,running - top - nero,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2L6-Q11,running - top - nero,nike,breiwerk,None,materiaalverwerking:
+N1241D2EZ-C12,crew top - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2EZ-C12,crew top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EZ-C12,crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241D2GH-E11,top - longsleeve,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2GH-E11,top - longsleeve,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2GH-E11,top - longsleeve,nike,jersey,None,materiaalverwerking:
+NI181000W-A12,everyday essential crew stripes unisex 3 pack - sokken,nike,polyester,97.0,materiaal buitenlaag:
+NI181000W-A12,everyday essential crew stripes unisex 3 pack - sokken,nike,elastaan,3.0,materiaal buitenlaag:
+NI181000W-A12,everyday essential crew stripes unisex 3 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+NI181000W-A12,everyday essential crew stripes unisex 3 pack - sokken,nike,rib,None,materiaalverwerking:
+NI121J0SB-K11,hoodie - sweater - blue tint,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0SB-K11,hoodie - sweater - blue tint,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0SB-K11,hoodie - sweater - blue tint,nike,sweatstof,None,materiaalverwerking:
+NI121A0S3-O11,legging - brown,nike,polyester,100.0,materiaal buitenlaag:
+NI121A0S3-O11,legging - brown,nike,polyester,100.0,voering:
+NI121A0Q9-O11,trouser - broek,nike,katoen,58.0,materiaal buitenlaag:
+NI121A0Q9-O11,trouser - broek,nike,polyester,40.0,materiaal buitenlaag:
+NI121A0Q9-O11,trouser - broek,nike,elastaan,2.0,materiaal buitenlaag:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,materiaal buitenlaag:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,materiaal buitenlaag:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,materiaal buitenlaag achterkant:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,materiaal buitenlaag achterkant:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,materiaal buitenlaag voorkant:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,materiaal buitenlaag voorkant:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,materiaal buitenlaag bovenste deel:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,materiaal buitenlaag bovenste deel:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,materiaal buitenlaag middelste deel:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,materiaal buitenlaag middelste deel:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,materiaal buitenlaag inzetstuk:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,materiaal buitenlaag inzetstuk:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,katoen,82.0,voering:
+NS422S032-B11,logo unisex - hoodie - parachute beige white,nike,polyester,18.0,voering:
+NI121G099-B11,lichte jas,nike,katoen,60.0,materiaal buitenlaag:
+NI121G099-B11,lichte jas,nike,nylon,40.0,materiaal buitenlaag:
+N1241E21Q-Q11,fast 7/8 - legging,nike,polyester,80.0,materiaal buitenlaag:
+N1241E21Q-Q11,fast 7/8 - legging,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E21Q-Q11,fast 7/8 - legging,nike,jersey,None,materiaalverwerking:
+N1241F0EF-O11,trail - runningjack,nike,nylon,100.0,materiaal buitenlaag:
+N1241F0EF-O11,trail - runningjack,nike,niet gevoerd,None,voeringdikte:
+N1241I0H2-I11,indy plunge bra bold - sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0H2-I11,indy plunge bra bold - sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0H2-I11,indy plunge bra bold - sport-bh met medium support,nike,polyester,88.0,voering:
+N1241I0H2-I11,indy plunge bra bold - sport-bh met medium support,nike,elastaan,12.0,voering:
+N1241I0H2-I11,indy plunge bra bold - sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+NI181000W-A13,everyday essential crew stripes unisex 3 pack - sokken,nike,polyester,97.0,materiaal buitenlaag:
+NI181000W-A13,everyday essential crew stripes unisex 3 pack - sokken,nike,elastaan,3.0,materiaal buitenlaag:
+NI181000W-A13,everyday essential crew stripes unisex 3 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+NI181000W-A13,everyday essential crew stripes unisex 3 pack - sokken,nike,rib,None,materiaalverwerking:
+N1241E1Z8-Q11,sculpt 7/8 - legging - black,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1Z8-Q11,sculpt 7/8 - legging - black,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1Z8-Q11,sculpt 7/8 - legging - black,nike,jersey,None,materiaalverwerking:
+N1241D24X-C11,dri-fit academy 23 - sport t-shirt,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24X-C11,dri-fit academy 23 - sport t-shirt,nike,mesh,None,materiaalverwerking:
+N1241D24X-C11,dri-fit academy 23 - sport t-shirt,nike,dri-fit (nike),None,technologie:
+N1241D24X-C11,dri-fit academy 23 - sport t-shirt,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241E1X3-Q11,tights,nike,polyester,83.0,materiaal buitenlaag:
+N1241E1X3-Q11,tights,nike,elastaan,17.0,materiaal buitenlaag:
+N1241E1X3-Q11,tights,nike,jersey,None,materiaalverwerking:
+N1244D08O-T12,everyday lightweight ankle unisex 3 pack - sportsokken,nike,katoen,65.0,materiaal buitenlaag:
+N1244D08O-T12,everyday lightweight ankle unisex 3 pack - sportsokken,nike,polyester,33.0,materiaal buitenlaag:
+N1244D08O-T12,everyday lightweight ankle unisex 3 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D08O-T12,everyday lightweight ankle unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1244D08O-T12,everyday lightweight ankle unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241E1ZK-C12,pant - trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1ZK-C12,pant - trainingsbroek,nike,jersey,None,materiaalverwerking:
+N1244D0D1-A11,unisex - sportsokken,nike,katoen,66.0,materiaal buitenlaag:
+N1244D0D1-A11,unisex - sportsokken,nike,polyester,31.0,materiaal buitenlaag:
+N1244D0D1-A11,unisex - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D0D1-A11,unisex - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D0D1-A11,unisex - sportsokken,nike,rib,None,materiaalverwerking:
+NI121G09I-G11,street - lichte jas - team red,nike,polyester,100.0,materiaal buitenlaag:
+NI121G09I-G11,street - lichte jas - team red,nike,nylon,100.0,materiaal buitenlaag inzetstuk:
+NI121G09I-G11,street - lichte jas - team red,nike,polyester,100.0,voering:
+N1241I0SV-Q11,alate minimalist bra - sport-bh met light support - black/cool grey,nike,polyester,74.0,materiaal buitenlaag:
+N1241I0SV-Q11,alate minimalist bra - sport-bh met light support - black/cool grey,nike,elastaan,26.0,materiaal buitenlaag:
+N1241I0SV-Q11,alate minimalist bra - sport-bh met light support - black/cool grey,nike,polyester,80.0,voering:
+N1241I0SV-Q11,alate minimalist bra - sport-bh met light support - black/cool grey,nike,elastaan,20.0,voering:
+N1241I0SV-Q11,alate minimalist bra - sport-bh met light support - black/cool grey,nike,jersey,None,materiaalverwerking:
+N1241D24X-G11,dri-fit academy 23 - sport t-shirt - red,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24X-G11,dri-fit academy 23 - sport t-shirt - red,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1241D24X-G11,dri-fit academy 23 - sport t-shirt - red,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1241D24X-G11,dri-fit academy 23 - sport t-shirt - red,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241D24X-G11,dri-fit academy 23 - sport t-shirt - red,nike,jersey,None,materiaalverwerking:
+N1241D24X-G11,dri-fit academy 23 - sport t-shirt - red,nike,dri-fit (nike),None,technologie:
+N1241E1VZ-C11,one 7/8 - tights,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1VZ-C11,one 7/8 - tights,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1VZ-C11,one 7/8 - tights,nike,jersey,None,materiaalverwerking:
+N1241E1VZ-C11,one 7/8 - tights,nike,dri-fit (nike),None,technologie:
+N1241D2HI-C11,tank ring - top - phantom,nike,polyester,88.0,materiaal buitenlaag:
+N1241D2HI-C11,tank ring - top - phantom,nike,elastaan,12.0,materiaal buitenlaag:
+N1241D2HI-C11,tank ring - top - phantom,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1241D2HI-C11,tank ring - top - phantom,nike,jersey,None,materiaalverwerking:
+N1241D2HI-C11,tank ring - top - phantom,nike,mesh,None,materiaalverwerking:
+N1244D0BO-T13,everyday plus cush ankle unisex 3 pack - sportsokken,nike,katoen,70.0,materiaal buitenlaag:
+N1244D0BO-T13,everyday plus cush ankle unisex 3 pack - sportsokken,nike,polyester,27.0,materiaal buitenlaag:
+N1244D0BO-T13,everyday plus cush ankle unisex 3 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D0BO-T13,everyday plus cush ankle unisex 3 pack - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D0BO-T13,everyday plus cush ankle unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241E1ZY-Q11,7/8 - legging,nike,polyester,77.0,materiaal buitenlaag:
+N1241E1ZY-Q11,7/8 - legging,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZY-Q11,7/8 - legging,nike,jersey,None,materiaalverwerking:
+NI441D04M-A11,victory - poloshirt,nike,polyester,79.0,materiaal buitenlaag:
+NI441D04M-A11,victory - poloshirt,nike,elastaan,21.0,materiaal buitenlaag:
+NI441D04M-A11,victory - poloshirt,nike,jersey,None,materiaalverwerking:
+N1241E1ER-C12,trainingsbroek - grauweiss,nike,katoen,80.0,materiaal buitenlaag:
+N1241E1ER-C12,trainingsbroek - grauweiss,nike,polyester,20.0,materiaal buitenlaag:
+N1241E1ER-C12,trainingsbroek - grauweiss,nike,katoen,100.0,materiaal vulling:
+N1241E1ER-C12,trainingsbroek - grauweiss,nike,katoen,100.0,voering:
+NI121A0RK-B11,trainingsbroek - light orewood brown sail,nike,polyester,93.0,materiaal buitenlaag:
+NI121A0RK-B11,trainingsbroek - light orewood brown sail,nike,elastaan,7.0,materiaal buitenlaag:
+NI121A0RK-B11,trainingsbroek - light orewood brown sail,nike,sweatstof,None,materiaalverwerking:
+N1241I11N-K18,bikini - midnight navy,nike,polyester,83.0,materiaal buitenlaag:
+N1241I11N-K18,bikini - midnight navy,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I11N-K18,bikini - midnight navy,nike,polyester,100.0,voering:
+N1242J01T-A11,everyday crew unisex 3 pack - sportsokken,nike,polyester,79.0,materiaal buitenlaag:
+N1242J01T-A11,everyday crew unisex 3 pack - sportsokken,nike,katoen,17.0,materiaal buitenlaag:
+N1242J01T-A11,everyday crew unisex 3 pack - sportsokken,nike,elastaan,3.0,materiaal buitenlaag:
+N1242J01T-A11,everyday crew unisex 3 pack - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1242J01T-A11,everyday crew unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1242J01T-A11,everyday crew unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241D2EO-H11,zenvy tank - top,nike,nylon,80.0,materiaal buitenlaag:
+N1241D2EO-H11,zenvy tank - top,nike,elastaan,20.0,materiaal buitenlaag:
+N1241D2EO-H11,zenvy tank - top,nike,nylon,80.0,voering:
+N1241D2EO-H11,zenvy tank - top,nike,elastaan,20.0,voering:
+N1241D2EO-H11,zenvy tank - top,nike,jersey,None,materiaalverwerking:
+N1241I14E-K18,v neck midkini - bikinitop - university blue,nike,polyester,83.0,materiaal buitenlaag:
+N1241I14E-K18,v neck midkini - bikinitop - university blue,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I14E-K18,v neck midkini - bikinitop - university blue,nike,polyester,100.0,voering:
+N1244D0D1-Q11,unisex - sportsokken,nike,katoen,66.0,materiaal buitenlaag:
+N1244D0D1-Q11,unisex - sportsokken,nike,polyester,31.0,materiaal buitenlaag:
+N1244D0D1-Q11,unisex - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D0D1-Q11,unisex - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D0D1-Q11,unisex - sportsokken,nike,rib,None,materiaalverwerking:
+N1241I0H2-H11,indy plunge bra bold - sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0H2-H11,indy plunge bra bold - sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0H2-H11,indy plunge bra bold - sport-bh met medium support,nike,polyester,88.0,voering:
+N1241I0H2-H11,indy plunge bra bold - sport-bh met medium support,nike,elastaan,12.0,voering:
+N1241I0H2-H11,indy plunge bra bold - sport-bh met medium support,nike,jersey,None,materiaalverwerking:
+NI121D0XN-A11,crop tee - t-shirt print,nike,katoen,61.0,materiaal buitenlaag:
+NI121D0XN-A11,crop tee - t-shirt print,nike,polyester,33.0,materiaal buitenlaag:
+NI121D0XN-A11,crop tee - t-shirt print,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0XN-A11,crop tee - t-shirt print,nike,jersey,None,materiaalverwerking:
+N1241E1XY-K12,one pant - tights,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1XY-K12,one pant - tights,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1XY-K12,one pant - tights,nike,jersey,None,materiaalverwerking:
+N1241E1XY-K12,one pant - tights,nike,dri-fit (nike),None,technologie:
+NI121D0RK-B12,mock - longsleeve - parachute beige,nike,polyester,61.0,materiaal buitenlaag:
+NI121D0RK-B12,mock - longsleeve - parachute beige,nike,lyocell,30.0,materiaal buitenlaag:
+NI121D0RK-B12,mock - longsleeve - parachute beige,nike,elastaan,9.0,materiaal buitenlaag:
+NI121D0RK-B12,mock - longsleeve - parachute beige,nike,rib,None,materiaalverwerking:
+NS4210019-C12,tee logo - t-shirt print - smoke grey,nike,katoen,100.0,materiaal buitenlaag:
+NS4210019-C12,tee logo - t-shirt print - smoke grey,nike,jersey,None,materiaalverwerking:
+NI121D0X5-Q11,club tee moto - t-shirt print - black,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0X5-Q11,club tee moto - t-shirt print - black,nike,jersey,None,materiaalverwerking:
+NI121G074-Q11,windjack,nike,nylon,100.0,materiaal buitenlaag:
+NI121G074-Q11,windjack,nike,polyester,100.0,voering:
+NI121U047-I11,jas - lilac,nike,polyester,100.0,materiaal buitenlaag:
+NI121U047-I11,jas - lilac,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+NI121U047-I11,jas - lilac,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1244D0BF-A12,everyday lightweight crew unisex 3 pack - sportsokken,nike,katoen,64.0,materiaal buitenlaag:
+N1244D0BF-A12,everyday lightweight crew unisex 3 pack - sportsokken,nike,polyester,33.0,materiaal buitenlaag:
+N1244D0BF-A12,everyday lightweight crew unisex 3 pack - sportsokken,nike,elastaan,3.0,materiaal buitenlaag:
+N1244D0BF-A12,everyday lightweight crew unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1244D0BF-A12,everyday lightweight crew unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+NI121U044-Q11,lichte jas,nike,katoen,58.0,materiaal buitenlaag:
+NI121U044-Q11,lichte jas,nike,polyester,40.0,materiaal buitenlaag:
+NI121U044-Q11,lichte jas,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000R-Q11,unisex 2 pack - sokken,nike,polyester,96.0,materiaal buitenlaag:
+NI181000R-Q11,unisex 2 pack - sokken,nike,elastaan,4.0,materiaal buitenlaag:
+NI181000R-Q11,unisex 2 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+N1241I0FO-I19,sport-bh met medium support - dusty amethyst,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-I19,sport-bh met medium support - dusty amethyst,nike,elastaan,28.0,materiaal buitenlaag:
+N1241G0JG-Q11,trail midlayer - longsleeve - black,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0JG-Q11,trail midlayer - longsleeve - black,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0JG-Q11,trail midlayer - longsleeve - black,nike,jersey,None,materiaalverwerking:
+N1241G0JI-G11,mid - longsleeve - magic ember,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0JI-G11,mid - longsleeve - magic ember,nike,jersey,None,materiaalverwerking:
+N1241I148-K11,racerback one piece - badpak - game royal,nike,polyester,82.0,materiaal buitenlaag:
+N1241I148-K11,racerback one piece - badpak - game royal,nike,elastaan,18.0,materiaal buitenlaag:
+N1241I14D-J12,v neck one piece - badpak - hyper pink,nike,polyester,83.0,materiaal buitenlaag:
+N1241I14D-J12,v neck one piece - badpak - hyper pink,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I14D-J12,v neck one piece - badpak - hyper pink,nike,polyester,100.0,voering:
+N1241E1XH-M11,short - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1XH-M11,short - korte broeken,nike,jersey,None,materiaalverwerking:
+N1241E1XH-M11,short - korte broeken,nike,dri-fit (nike),None,technologie:
+N1241G0HN-E11,academy 23 drill training - sweater - tour yellow university gold black,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0HN-E11,academy 23 drill training - sweater - tour yellow university gold black,nike,sweatstof,None,materiaalverwerking:
+N1241G0HN-E11,academy 23 drill training - sweater - tour yellow university gold black,nike,dri-fit (nike),None,technologie:
+N1241G0JG-H11,trail midlayer - longsleeve,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0JG-H11,trail midlayer - longsleeve,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0JG-H11,trail midlayer - longsleeve,nike,jersey,None,materiaalverwerking:
+NI121A0N2-Q11,trainingsbroek - black,nike,katoen,53.0,materiaal buitenlaag:
+NI121A0N2-Q11,trainingsbroek - black,nike,polyester,47.0,materiaal buitenlaag:
+NI121A0N2-Q11,trainingsbroek - black,nike,sweatstof,None,materiaalverwerking:
+N1242E33X-I11,dry park iii - korte broeken - court purple white,nike,polyester,100.0,materiaal buitenlaag:
+N1242E33X-I11,dry park iii - korte broeken - court purple white,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1242E33X-I11,dry park iii - korte broeken - court purple white,nike,katoen,100.0,voering:
+N1242E33X-I11,dry park iii - korte broeken - court purple white,nike,jersey,None,materiaalverwerking:
+N1241E1YQ-Q11,paris st germain nike strike pants third - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1YQ-Q11,paris st germain nike strike pants third - fanartikel,nike,jersey,None,materiaalverwerking:
+N1241E1YQ-Q11,paris st germain nike strike pants third - fanartikel,nike,dri-fit (nike),None,technologie:
+N1241D2ET-Q11,nikecourt advantage midlayer - longsleeve - black,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2ET-Q11,nikecourt advantage midlayer - longsleeve - black,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2ET-Q11,nikecourt advantage midlayer - longsleeve - black,nike,jersey,None,materiaalverwerking:
+NI121D0RO-Q11,poloshirt - black,nike,katoen,97.0,materiaal buitenlaag:
+NI121D0RO-Q11,poloshirt - black,nike,elastaan,3.0,materiaal buitenlaag:
+NI121D0RO-Q11,poloshirt - black,nike,jersey,None,materiaalverwerking:
+N1241E1UA-Q11,fussball - team textil academy 23 - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1UA-Q11,fussball - team textil academy 23 - korte broeken,nike,polyester,100.0,materiaal buitenlaag achterkant:
+N1241E1UA-Q11,fussball - team textil academy 23 - korte broeken,nike,polyester,100.0,voering:
+NI121D0UF-Q11,t-shirt basic,nike,polyester,61.0,materiaal buitenlaag:
+NI121D0UF-Q11,t-shirt basic,nike,lyocell,30.0,materiaal buitenlaag:
+NI121D0UF-Q11,t-shirt basic,nike,elastaan,9.0,materiaal buitenlaag:
+NI121J0Q7-H11,sweater met rits,nike,katoen,70.0,materiaal buitenlaag:
+NI121J0Q7-H11,sweater met rits,nike,polyester,30.0,materiaal buitenlaag:
+NI121J0Q7-H11,sweater met rits,nike,sweatstof,None,materiaalverwerking:
+NI121J0Q7-H11,sweater met rits,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241E1L5-Q11,universa - legging - black,nike,nylon,76.0,materiaal buitenlaag:
+N1241E1L5-Q11,universa - legging - black,nike,elastaan,24.0,materiaal buitenlaag:
+NI1810011-A11,unisex - sokken,nike,katoen,68.0,materiaal buitenlaag:
+NI1810011-A11,unisex - sokken,nike,polyester,29.0,materiaal buitenlaag:
+NI1810011-A11,unisex - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI1810011-A11,unisex - sokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D06S-A11,elite crew - sportsokken,nike,polyester,61.0,materiaal buitenlaag:
+N1244D06S-A11,elite crew - sportsokken,nike,nylon,20.0,materiaal buitenlaag:
+N1244D06S-A11,elite crew - sportsokken,nike,katoen,17.0,materiaal buitenlaag:
+N1244D06S-A11,elite crew - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D06S-A11,elite crew - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241E20M-K12,crossover - korte broeken - blue tint smoky blue,nike,polyester,100.0,materiaal buitenlaag:
+N1241E20M-K12,crossover - korte broeken - blue tint smoky blue,nike,jersey,None,materiaalverwerking:
+N1241E1KU-O22,zenvy plus - legging - mink brown,nike,nylon,84.0,materiaal buitenlaag:
+N1241E1KU-O22,zenvy plus - legging - mink brown,nike,elastaan,16.0,materiaal buitenlaag:
+N1241E1KU-O22,zenvy plus - legging - mink brown,nike,jersey,None,materiaalverwerking:
+N1241E1KU-O22,zenvy plus - legging - mink brown,nike,dri-fit (nike),None,technologie:
+NI121S07D-Q11,shorts,nike,katoen,58.0,materiaal buitenlaag:
+NI121S07D-Q11,shorts,nike,polyester,40.0,materiaal buitenlaag:
+NI121S07D-Q11,shorts,nike,elastaan,2.0,materiaal buitenlaag:
+N1241D27E-G11,crop - longsleeve - red,nike,polyester,83.0,materiaal buitenlaag:
+N1241D27E-G11,crop - longsleeve - red,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D27E-G11,crop - longsleeve - red,nike,jersey,None,materiaalverwerking:
+N1241D27E-G11,crop - longsleeve - red,nike,dri-fit (nike),None,technologie:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,katoen,100.0,voering:
+N1241G0BE-K11,park - hoodie - obsidian white,nike,fleece,None,materiaalverwerking:
+N1241I14G-J17,badpak - hyper pink,nike,polyester,100.0,materiaal buitenlaag:
+N1241I14G-J17,badpak - hyper pink,nike,polyester,100.0,voering:
+N1241E21U-Q11,korte broeken,nike,polyester,86.0,materiaal buitenlaag:
+N1241E21U-Q11,korte broeken,nike,elastaan,14.0,materiaal buitenlaag:
+N1241E21U-Q11,korte broeken,nike,polyester,88.0,voering:
+N1241E21U-Q11,korte broeken,nike,elastaan,12.0,voering:
+NI121U03O-Q11,bodywarmer - black white,nike,polyester,100.0,materiaal buitenlaag:
+NI121U03O-Q11,bodywarmer - black white,nike,warm gevoerd,None,voeringdikte:
+N1241E1X1-I12,one - legging - lilac ice,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1X1-I12,one - legging - lilac ice,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1X1-I12,one - legging - lilac ice,nike,jersey,None,materiaalverwerking:
+N1241E1X1-I12,one - legging - lilac ice,nike,dri-fit (nike),None,technologie:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag achterkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag achterkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag achterkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag voorkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag voorkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag voorkant:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag bovenste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag bovenste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag bovenste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag middelste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag middelste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag middelste deel:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,materiaal buitenlaag inzetstuk:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,materiaal buitenlaag inzetstuk:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,materiaal buitenlaag inzetstuk:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,modal,48.0,voering:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,katoen,46.0,voering:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,elastaan,6.0,voering:
+NI121D0UO-I12,t-shirt basic - lilac ice,nike,jersey,None,materiaalverwerking:
+NI121J0QD-Q11,hoodie - schwarz,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0QD-Q11,hoodie - schwarz,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0QD-Q11,hoodie - schwarz,nike,katoen,100.0,voering:
+NI121J0QD-Q11,hoodie - schwarz,nike,sweatstof,None,materiaalverwerking:
+NI121J0QD-Q11,hoodie - schwarz,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241G0BE-Q11,park - hoodie,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BE-Q11,park - hoodie,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BE-Q11,park - hoodie,nike,katoen,100.0,voering:
+N1241G0BE-Q11,park - hoodie,nike,fleece,None,materiaalverwerking:
+N1241G0BE-Q11,park - hoodie,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+NI1810010-Q11,unisex - sokken,nike,katoen,68.0,materiaal buitenlaag:
+NI1810010-Q11,unisex - sokken,nike,polyester,29.0,materiaal buitenlaag:
+NI1810010-Q11,unisex - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI1810010-Q11,unisex - sokken,nike,nylon,1.0,materiaal buitenlaag:
+N1241E1YC-M11,trainingsbroek,nike,polyester,91.0,materiaal buitenlaag:
+N1241E1YC-M11,trainingsbroek,nike,elastaan,9.0,materiaal buitenlaag:
+NI441E011-A11,dri fit victory - korte broeken,nike,polyester,88.0,materiaal buitenlaag:
+NI441E011-A11,dri fit victory - korte broeken,nike,elastaan,12.0,materiaal buitenlaag:
+NI441E011-A11,dri fit victory - korte broeken,nike,satijn,None,materiaalverwerking:
+NI441E011-A11,dri fit victory - korte broeken,nike,dri-fit (nike),None,technologie:
+N1244D0DI-T12,crew unisex 3 pack - sportsokken,nike,katoen,64.0,materiaal buitenlaag:
+N1244D0DI-T12,crew unisex 3 pack - sportsokken,nike,polyester,33.0,materiaal buitenlaag:
+N1244D0DI-T12,crew unisex 3 pack - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D0DI-T12,crew unisex 3 pack - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D0DI-T12,crew unisex 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1244D0DI-T12,crew unisex 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+NI121C04O-I11,dress femme - jerseyjurk - dark raisin,nike,polyester,75.0,materiaal buitenlaag:
+NI121C04O-I11,dress femme - jerseyjurk - dark raisin,nike,katoen,13.0,materiaal buitenlaag:
+NI121C04O-I11,dress femme - jerseyjurk - dark raisin,nike,viscose,12.0,materiaal buitenlaag:
+NI121C04O-I11,dress femme - jerseyjurk - dark raisin,nike,jersey,None,materiaalverwerking:
+NI121G07Q-Q11,trainingsvest - black,nike,nylon,100.0,materiaal buitenlaag:
+NI121G07Q-Q11,trainingsvest - black,nike,polyester,100.0,voering:
+N1244D0CK-K12,u nike strike crew wc22 - sportsokken,nike,polyester,84.0,materiaal buitenlaag:
+N1244D0CK-K12,u nike strike crew wc22 - sportsokken,nike,katoen,10.0,materiaal buitenlaag:
+N1244D0CK-K12,u nike strike crew wc22 - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1241E15I-G11,dry park iii - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E15I-G11,dry park iii - korte broeken,nike,polyester,100.0,voering:
+N1241E15I-G11,dry park iii - korte broeken,nike,dri-fit (nike),None,technologie:
+N1241I0ST-K11,bra - sport-bh met light support,nike,nylon,63.0,materiaal buitenlaag:
+N1241I0ST-K11,bra - sport-bh met light support,nike,elastaan,37.0,materiaal buitenlaag:
+N1241I0ST-K11,bra - sport-bh met light support,nike,polyester,82.0,voering:
+N1241I0ST-K11,bra - sport-bh met light support,nike,elastaan,18.0,voering:
+N1241I156-J11,bralette - bikinitop - hyper pink,nike,polyester,83.0,materiaal buitenlaag:
+N1241I156-J11,bralette - bikinitop - hyper pink,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I156-J11,bralette - bikinitop - hyper pink,nike,polyester,100.0,voering:
+N1241E1ZV-G11,zenvy flare - legging,nike,nylon,77.0,materiaal buitenlaag:
+N1241E1ZV-G11,zenvy flare - legging,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZV-G11,zenvy flare - legging,nike,rib,None,materiaalverwerking:
+NI121G08T-G11,windjack - university red,nike,nylon,100.0,materiaal buitenlaag:
+NI121G08T-G11,windjack - university red,nike,polyester,75.0,voering:
+NI121G08T-G11,windjack - university red,nike,katoen,13.0,voering:
+NI121G08T-G11,windjack - university red,nike,viscose,12.0,voering:
+N1241D2BW-C11,crop tank - top,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2BW-C11,crop tank - top,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2BW-C11,crop tank - top,nike,jersey,None,materiaalverwerking:
+NI121002C-G11,track jacket unisex - lichte jas,nike,polyester,100.0,materiaal buitenlaag:
+NI121002C-G11,track jacket unisex - lichte jas,nike,polyester,100.0,voering:
+N1241E1S9-G29,tights,nike,nylon,68.0,materiaal buitenlaag:
+N1241E1S9-G29,tights,nike,elastaan,32.0,materiaal buitenlaag:
+N1241E1S9-G29,tights,nike,jersey,None,materiaalverwerking:
+N1241E1S9-G29,tights,nike,dri-fit (nike),None,technologie:
+N1241E1XV-H11,sculpt short - tights,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1XV-H11,sculpt short - tights,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1XV-H11,sculpt short - tights,nike,jersey,None,materiaalverwerking:
+N1241I0FO-H14,sport-bh met medium support,nike,polyester,72.0,materiaal buitenlaag:
+N1241I0FO-H14,sport-bh met medium support,nike,elastaan,28.0,materiaal buitenlaag:
+N1241I0FO-H14,sport-bh met medium support,nike,polyester,91.0,voering:
+N1241I0FO-H14,sport-bh met medium support,nike,elastaan,9.0,voering:
+N1241D24Y-K13,academy 23 drill trainings - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24Y-K13,academy 23 drill trainings - longsleeve,nike,dri-fit (nike),None,technologie:
+NI121A0QG-B11,pant - cargobroek - parachute beige,nike,katoen,60.0,materiaal buitenlaag:
+NI121A0QG-B11,pant - cargobroek - parachute beige,nike,nylon,40.0,materiaal buitenlaag:
+N1241D25S-B11,swift - longsleeve - mink brown reflective silv,nike,polyester,95.0,materiaal buitenlaag:
+N1241D25S-B11,swift - longsleeve - mink brown reflective silv,nike,elastaan,5.0,materiaal buitenlaag:
+N1241D25S-B11,swift - longsleeve - mink brown reflective silv,nike,dri-fit (nike),None,technologie:
+N1241I11N-K28,bikini - university blue,nike,polyester,83.0,materiaal buitenlaag:
+N1241I11N-K28,bikini - university blue,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I11N-K28,bikini - university blue,nike,polyester,100.0,voering:
+NI121S06O-K11,shorts,nike,nylon,100.0,materiaal buitenlaag:
+NI121S06O-K11,shorts,nike,polyester,75.0,voering:
+NI121S06O-K11,shorts,nike,katoen,13.0,voering:
+NI121S06O-K11,shorts,nike,viscose,12.0,voering:
+NI121G09C-K11,street - lichte jas - armory navy,nike,nylon,100.0,materiaal buitenlaag:
+NI121G09C-K11,street - lichte jas - armory navy,nike,polyester,100.0,voering:
+NI121G08T-G12,windjack,nike,nylon,100.0,materiaal buitenlaag:
+NI121G08T-G12,windjack,nike,polyester,75.0,voering:
+NI121G08T-G12,windjack,nike,katoen,13.0,voering:
+NI121G08T-G12,windjack,nike,viscose,12.0,voering:
+NI181000Q-T11,unisex 2 pack - sokken - universityblue,nike,katoen,64.0,materiaal buitenlaag:
+NI181000Q-T11,unisex 2 pack - sokken - universityblue,nike,polyester,33.0,materiaal buitenlaag:
+NI181000Q-T11,unisex 2 pack - sokken - universityblue,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000Q-T11,unisex 2 pack - sokken - universityblue,nike,nylon,1.0,materiaal buitenlaag:
+NI181000Q-T11,unisex 2 pack - sokken - universityblue,nike,rib,None,materiaalverwerking:
+NI121J0R1-A11,longsleeve,nike,katoen,100.0,materiaal buitenlaag:
+NI121J0R1-A11,longsleeve,nike,sweatstof,None,materiaalverwerking:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,polyester,63.0,materiaal buitenlaag:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,elastaan,37.0,materiaal buitenlaag:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,rib,None,materiaalverwerking:
+N1241E1XW-K11,zenvy 7/8 - legging,nike,dri-fit (nike),None,technologie:
+N1241D25S-Q11,swift - longsleeve - black,nike,polyester,95.0,materiaal buitenlaag:
+N1241D25S-Q11,swift - longsleeve - black,nike,elastaan,5.0,materiaal buitenlaag:
+N1241D25S-Q11,swift - longsleeve - black,nike,polyester,95.0,materiaal buitenlaag voorkant:
+N1241D25S-Q11,swift - longsleeve - black,nike,elastaan,5.0,materiaal buitenlaag voorkant:
+N1241D25S-Q11,swift - longsleeve - black,nike,polyester,95.0,materiaal buitenlaag bovenste deel:
+N1241D25S-Q11,swift - longsleeve - black,nike,elastaan,5.0,materiaal buitenlaag bovenste deel:
+N1241D25S-Q11,swift - longsleeve - black,nike,polyester,95.0,materiaal buitenlaag middelste deel:
+N1241D25S-Q11,swift - longsleeve - black,nike,elastaan,5.0,materiaal buitenlaag middelste deel:
+N1241D25S-Q11,swift - longsleeve - black,nike,polyester,95.0,materiaal buitenlaag inzetstuk:
+N1241D25S-Q11,swift - longsleeve - black,nike,elastaan,5.0,materiaal buitenlaag inzetstuk:
+N1241D25S-Q11,swift - longsleeve - black,nike,polyester,95.0,voering:
+N1241D25S-Q11,swift - longsleeve - black,nike,elastaan,5.0,voering:
+N1241D25S-Q11,swift - longsleeve - black,nike,jersey,None,materiaalverwerking:
+N1241D25S-Q11,swift - longsleeve - black,nike,dri-fit (nike),None,technologie:
+N1244D0D2-A11,dri-fit strike unisex - sportsokken,nike,polyester,84.0,materiaal buitenlaag:
+N1244D0D2-A11,dri-fit strike unisex - sportsokken,nike,katoen,10.0,materiaal buitenlaag:
+N1244D0D2-A11,dri-fit strike unisex - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D0D2-A11,dri-fit strike unisex - sportsokken,nike,breiwerk,None,materiaalverwerking:
+NI121D0XE-A11,slim crop tee street - t-shirt print - sail,nike,modal,48.0,materiaal buitenlaag:
+NI121D0XE-A11,slim crop tee street - t-shirt print - sail,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0XE-A11,slim crop tee street - t-shirt print - sail,nike,elastaan,6.0,materiaal buitenlaag:
+NI121A0R3-A11,trainingsbroek - white,nike,katoen,80.0,materiaal buitenlaag:
+NI121A0R3-A11,trainingsbroek - white,nike,polyester,20.0,materiaal buitenlaag:
+NI121A0R3-A11,trainingsbroek - white,nike,katoen,80.0,materiaal buitenlaag onderste deel:
+NI121A0R3-A11,trainingsbroek - white,nike,polyester,20.0,materiaal buitenlaag onderste deel:
+NI121A0R3-A11,trainingsbroek - white,nike,katoen,100.0,voering:
+NI121D0XB-K11,tee - t-shirt print - armory navy,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0XB-K11,tee - t-shirt print - armory navy,nike,jersey,None,materiaalverwerking:
+NI181000Q-E11,unisex 2 pack - sokken,nike,katoen,66.0,materiaal buitenlaag:
+NI181000Q-E11,unisex 2 pack - sokken,nike,polyester,31.0,materiaal buitenlaag:
+NI181000Q-E11,unisex 2 pack - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000Q-E11,unisex 2 pack - sokken,nike,nylon,1.0,materiaal buitenlaag:
+NI181000Q-E11,unisex 2 pack - sokken,nike,rib,None,materiaalverwerking:
+NI121G08Z-M11,jas - vintage green,nike,polyester,100.0,materiaal buitenlaag:
+NI121G08Z-M11,jas - vintage green,nike,polyester,100.0,materiaal vulling:
+NI121G08Z-M11,jas - vintage green,nike,polyester,100.0,voering:
+NI121G08Z-M11,jas - vintage green,nike,licht gevoerd,None,voeringdikte:
+N1241D2HF-Q11,tempo tank - top,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2HF-Q11,tempo tank - top,nike,polyester,80.0,materiaal buitenlaag achterkant:
+N1241D2HF-Q11,tempo tank - top,nike,elastaan,20.0,materiaal buitenlaag achterkant:
+N1241D2HF-Q11,tempo tank - top,nike,jersey,None,materiaalverwerking:
+N1241D2HF-Q11,tempo tank - top,nike,mesh,None,materiaalverwerking:
+N1241G0GT-I11,swift - longsleeve,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0GT-I11,swift - longsleeve,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0GT-I11,swift - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241G0GT-I11,swift - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241E1ZY-O11,7/8 - legging,nike,polyester,77.0,materiaal buitenlaag:
+N1241E1ZY-O11,7/8 - legging,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZY-O11,7/8 - legging,nike,jersey,None,materiaalverwerking:
+N1241D2G3-A11,aja wilson signature tee - t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag:
+N1241D24U-Q11,academy 23 - poloshirt - black white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24U-Q11,academy 23 - poloshirt - black white,nike,jersey,None,materiaalverwerking:
+N1241D24U-Q11,academy 23 - poloshirt - black white,nike,dri-fit (nike),None,technologie:
+N1241E1ZS-K11,one - legging - light armory blue,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1ZS-K11,one - legging - light armory blue,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1ZS-K11,one - legging - light armory blue,nike,jersey,None,materiaalverwerking:
+N1241E209-Q11,short heritage - korte broeken - black,nike,katoen,80.0,materiaal buitenlaag:
+N1241E209-Q11,short heritage - korte broeken - black,nike,polyester,20.0,materiaal buitenlaag:
+N1241E209-Q11,short heritage - korte broeken - black,nike,sweatstof,None,materiaalverwerking:
+N1241D1L9-Q11,fast top - sport t-shirt,nike,polyester,100.0,materiaal buitenlaag:
+N1241D1L9-Q11,fast top - sport t-shirt,nike,jersey,None,materiaalverwerking:
+N1241D1L9-Q11,fast top - sport t-shirt,nike,dri-fit (nike),None,technologie:
+NS4210019-B12,tee logo - t-shirt print - light bone,nike,katoen,100.0,materiaal buitenlaag:
+NS4210019-B12,tee logo - t-shirt print - light bone,nike,jersey,None,materiaalverwerking:
+NI121J0QP-Q12,sweater - black,nike,katoen,53.0,materiaal buitenlaag:
+NI121J0QP-Q12,sweater - black,nike,polyester,47.0,materiaal buitenlaag:
+NI121J0QP-Q12,sweater - black,nike,katoen,53.0,materiaal buitenlaag achterkant:
+NI121J0QP-Q12,sweater - black,nike,polyester,47.0,materiaal buitenlaag achterkant:
+NI121J0QP-Q12,sweater - black,nike,katoen,53.0,voering:
+NI121J0QP-Q12,sweater - black,nike,polyester,47.0,voering:
+NI121J0QP-Q12,sweater - black,nike,niet gevoerd,None,voeringdikte:
+NI121J0QP-Q12,sweater - black,nike,sweatstof,None,materiaalverwerking:
+NI121G09F-G11,street - jas,nike,polyester,100.0,materiaal buitenlaag:
+NI121G09F-G11,street - jas,nike,polyester,100.0,materiaal vulling:
+NI121G09F-G11,street - jas,nike,nylon,100.0,voering:
+NI121G09F-G11,street - jas,nike,licht gevoerd,None,voeringdikte:
+N1241E1XZ-O12,short - legging,nike,polyester,78.0,materiaal buitenlaag:
+N1241E1XZ-O12,short - legging,nike,elastaan,22.0,materiaal buitenlaag:
+N1241E1XZ-O12,short - legging,nike,jersey,None,materiaalverwerking:
+NI121A0R1-O11,trainingsbroek - brown black white,nike,nylon,96.0,materiaal buitenlaag:
+NI121A0R1-O11,trainingsbroek - brown black white,nike,elastaan,4.0,materiaal buitenlaag:
+NI121A0R1-O11,trainingsbroek - brown black white,nike,nylon,96.0,materiaal buitenlaag achterkant:
+NI121A0R1-O11,trainingsbroek - brown black white,nike,elastaan,4.0,materiaal buitenlaag achterkant:
+NI121A0R1-O11,trainingsbroek - brown black white,nike,nylon,96.0,materiaal buitenlaag inzetstuk:
+NI121A0R1-O11,trainingsbroek - brown black white,nike,elastaan,4.0,materiaal buitenlaag inzetstuk:
+NI121D0WP-A11,longsleeve - white,nike,katoen,61.0,materiaal buitenlaag:
+NI121D0WP-A11,longsleeve - white,nike,polyester,33.0,materiaal buitenlaag:
+NI121D0WP-A11,longsleeve - white,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0WP-A11,longsleeve - white,nike,jersey,None,materiaalverwerking:
+N1244D06S-Q11,elite crew - sportsokken,nike,polyester,61.0,materiaal buitenlaag:
+N1244D06S-Q11,elite crew - sportsokken,nike,nylon,20.0,materiaal buitenlaag:
+N1244D06S-Q11,elite crew - sportsokken,nike,katoen,17.0,materiaal buitenlaag:
+N1244D06S-Q11,elite crew - sportsokken,nike,elastaan,2.0,materiaal buitenlaag:
+N1244D06S-Q11,elite crew - sportsokken,nike,breiwerk,None,materiaalverwerking:
+NI121J0RM-J12,long crew - sweater,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0RM-J12,long crew - sweater,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0RM-J12,long crew - sweater,nike,sweatstof,None,materiaalverwerking:
+N1241E206-K11,one - tights - light armory blue,nike,polyester,80.0,materiaal buitenlaag:
+N1241E206-K11,one - tights - light armory blue,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E206-K11,one - tights - light armory blue,nike,jersey,None,materiaalverwerking:
+N1241E20G-K11,psg pant - fanartikel,nike,polyester,91.0,materiaal buitenlaag:
+N1241E20G-K11,psg pant - fanartikel,nike,elastaan,9.0,materiaal buitenlaag:
+N1241E20G-K11,psg pant - fanartikel,nike,jersey,None,materiaalverwerking:
+NI121D0VW-A11,slim crp oc - longsleeve - white,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0WV-G11,longsleeve - red,nike,katoen,61.0,materiaal buitenlaag:
+NI121D0WV-G11,longsleeve - red,nike,polyester,33.0,materiaal buitenlaag:
+NI121D0WV-G11,longsleeve - red,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0WV-G11,longsleeve - red,nike,jersey,None,materiaalverwerking:
+N1241D2HF-I11,tempo tank - top,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2HF-I11,tempo tank - top,nike,polyester,80.0,materiaal buitenlaag achterkant:
+N1241D2HF-I11,tempo tank - top,nike,elastaan,20.0,materiaal buitenlaag achterkant:
+N1241D2HF-I11,tempo tank - top,nike,jersey,None,materiaalverwerking:
+N1241D2HF-I11,tempo tank - top,nike,mesh,None,materiaalverwerking:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,materiaal buitenlaag:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,materiaal buitenlaag bovenste deel:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,materiaal buitenlaag middelste deel:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polypropeen,100.0,materiaal buitenlaag inzetstuk:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,materiaal vulling:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,polyester,100.0,voering:
+N1274O000-K11,fussball - team- park - trainingsbroek - blaublauweiss,nike,niet gevoerd,None,voeringdikte:
+NI121J0S5-A11,club - hoodie - orewood brown,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0S5-A11,club - hoodie - orewood brown,nike,polyester,20.0,materiaal buitenlaag:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,katoen,80.0,materiaal buitenlaag:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,polyester,20.0,materiaal buitenlaag:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,katoen,80.0,materiaal buitenlaag achterkant:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,polyester,20.0,materiaal buitenlaag achterkant:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,katoen,80.0,materiaal buitenlaag voorkant:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,polyester,20.0,materiaal buitenlaag voorkant:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,katoen,80.0,materiaal buitenlaag bovenste deel:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,polyester,20.0,materiaal buitenlaag bovenste deel:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,katoen,80.0,materiaal buitenlaag inzetstuk:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,polyester,20.0,materiaal buitenlaag inzetstuk:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,katoen,80.0,voering:
+NI122S0RP-C11,club sega - sweater - birch heather,nike,polyester,20.0,voering:
+N1241D2GH-K11,top - longsleeve,nike,polyester,83.0,materiaal buitenlaag:
+N1241D2GH-K11,top - longsleeve,nike,elastaan,17.0,materiaal buitenlaag:
+N1241D2GH-K11,top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EZ-A11,crew top - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2EZ-A11,crew top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EZ-A11,crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241F0EC-Q11,trail jacket - windjack,nike,nylon,100.0,materiaal buitenlaag:
+N1241F0EC-Q11,trail jacket - windjack,nike,niet gevoerd,None,voeringdikte:
+N1241F0BC-K11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0BC-K11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241F0BC-K11,academy track - trainingsvest,nike,niet gevoerd,None,voeringdikte:
+N1241F0BC-K11,academy track - trainingsvest,nike,dri-fit (nike),None,technologie:
+N1244D0CP-T12,everyday cush crew unisex 2 pack - sportsokken,nike,katoen,59.0,materiaal buitenlaag:
+N1244D0CP-T12,everyday cush crew unisex 2 pack - sportsokken,nike,polyester,36.0,materiaal buitenlaag:
+N1244D0CP-T12,everyday cush crew unisex 2 pack - sportsokken,nike,elastaan,4.0,materiaal buitenlaag:
+N1244D0CP-T12,everyday cush crew unisex 2 pack - sportsokken,nike,nylon,1.0,materiaal buitenlaag:
+N1244D0CP-T12,everyday cush crew unisex 2 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1221S00B-G11,team basketball stock - shorts - university red white,nike,polyester,100.0,materiaal buitenlaag:
+N1221S00B-G11,team basketball stock - shorts - university red white,nike,mesh,None,materiaalverwerking:
+N1221S00B-G11,team basketball stock - shorts - university red white,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1244D06T-Q12,unisex 2 pack - sportsokken,nike,polyester,52.0,materiaal buitenlaag:
+N1244D06T-Q12,unisex 2 pack - sportsokken,nike,nylon,42.0,materiaal buitenlaag:
+N1244D06T-Q12,unisex 2 pack - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D06T-Q12,unisex 2 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1241E1YT-Q11,fc barcelona nike stadium short away - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1YT-Q11,fc barcelona nike stadium short away - fanartikel,nike,jersey,None,materiaalverwerking:
+N1241F0CN-M11,aeroloft vest - bodywarmer - jade horizon,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0CN-M11,aeroloft vest - bodywarmer - jade horizon,nike,dons,85.0,materiaal vulling:
+N1241F0CN-M11,aeroloft vest - bodywarmer - jade horizon,nike,veren,15.0,materiaal vulling:
+N1241F0CN-M11,aeroloft vest - bodywarmer - jade horizon,nike,polyester,100.0,voering:
+N1241F0CN-M11,aeroloft vest - bodywarmer - jade horizon,nike,warm gevoerd,None,voeringdikte:
+N1241E1YV-Q11,paris st germain nike strike short third - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1YV-Q11,paris st germain nike strike short third - fanartikel,nike,jersey,None,materiaalverwerking:
+N1241D24Y-K11,academy 23 drill trainings - longsleeve - obsidian royal blue white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24Y-K11,academy 23 drill trainings - longsleeve - obsidian royal blue white,nike,dri-fit (nike),None,technologie:
+N1241D24Y-C11,academy 23 drill trainings - longsleeve - wolf grey black white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24Y-C11,academy 23 drill trainings - longsleeve - wolf grey black white,nike,jersey,None,materiaalverwerking:
+N1241D24Y-C11,academy 23 drill trainings - longsleeve - wolf grey black white,nike,dri-fit (nike),None,technologie:
+N1241E1UI-Q11,attack plus - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1UI-Q11,attack plus - korte broeken,nike,jersey,None,materiaalverwerking:
+N1241J003-Q11,everyday foot new 3 pack - enkelsokken,nike,katoen,70.0,materiaal buitenlaag:
+N1241J003-Q11,everyday foot new 3 pack - enkelsokken,nike,nylon,27.0,materiaal buitenlaag:
+N1241J003-Q11,everyday foot new 3 pack - enkelsokken,nike,elastaan,3.0,materiaal buitenlaag:
+N1241F0C7-J11,fast jacket - windjack,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0C7-J11,fast jacket - windjack,nike,niet gevoerd,None,voeringdikte:
+N1241I14M-J12,tie string - bikinibroekje - hyper pink,nike,polyester,83.0,materiaal buitenlaag:
+N1241I14M-J12,tie string - bikinibroekje - hyper pink,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I14M-J12,tie string - bikinibroekje - hyper pink,nike,polyester,100.0,voering:
+N1241F0BC-M11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0BC-M11,academy track - trainingsvest,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241F0BC-M11,academy track - trainingsvest,nike,niet gevoerd,None,voeringdikte:
+N1241F0BC-M11,academy track - trainingsvest,nike,jersey,None,materiaalverwerking:
+N1241F0BC-M11,academy track - trainingsvest,nike,dri-fit (nike),None,technologie:
+NI121J0TD-I11,fleece trui - lilac ice,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0TD-I11,fleece trui - lilac ice,nike,polyester,20.0,materiaal buitenlaag:
+NI121S06V-Q11,trainingsbroek - black,nike,katoen,80.0,materiaal buitenlaag:
+NI121S06V-Q11,trainingsbroek - black,nike,polyester,20.0,materiaal buitenlaag:
+NI121S06V-Q11,trainingsbroek - black,nike,sweatstof,None,materiaalverwerking:
+NI121J0O7-N11,hoodie - sweater,nike,katoen,41.0,materiaal buitenlaag:
+NI121J0O7-N11,hoodie - sweater,nike,viscose,39.0,materiaal buitenlaag:
+NI121J0O7-N11,hoodie - sweater,nike,polyester,20.0,materiaal buitenlaag:
+N1241E1V1-Q12,strike - trainingsbroek,nike,polyester,91.0,materiaal buitenlaag:
+N1241E1V1-Q12,strike - trainingsbroek,nike,elastaan,9.0,materiaal buitenlaag:
+N1241E1V1-Q12,strike - trainingsbroek,nike,jersey,None,materiaalverwerking:
+N1244D0CK-A11,u nike strike crew wc22 - sportsokken,nike,polyester,84.0,materiaal buitenlaag:
+N1244D0CK-A11,u nike strike crew wc22 - sportsokken,nike,katoen,10.0,materiaal buitenlaag:
+N1244D0CK-A11,u nike strike crew wc22 - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D0CK-A11,u nike strike crew wc22 - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241E23Z-Q11,running - korte broeken - schwarz,nike,polyester,100.0,materiaal buitenlaag:
+N1241E23Z-Q11,running - korte broeken - schwarz,nike,polyester,100.0,voering:
+N1241G0JR-Q11,aja wilson signature hoody - hoodie,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0JR-Q11,aja wilson signature hoody - hoodie,nike,polyester,20.0,materiaal buitenlaag:
+N1241I13A-Q11,sling bottom - bikinibroekje - black,nike,polyester,83.0,materiaal buitenlaag:
+N1241I13A-Q11,sling bottom - bikinibroekje - black,nike,elastaan,17.0,materiaal buitenlaag:
+NI121D0WJ-K18,slim tee - t-shirt print - liquid lime,nike,modal,48.0,materiaal buitenlaag:
+NI121D0WJ-K18,slim tee - t-shirt print - liquid lime,nike,katoen,47.0,materiaal buitenlaag:
+NI121D0WJ-K18,slim tee - t-shirt print - liquid lime,nike,elastaan,5.0,materiaal buitenlaag:
+NI121D0WJ-K18,slim tee - t-shirt print - liquid lime,nike,jersey,None,materiaalverwerking:
+NI181000X-Q11,everyday essential unisex 3 pack - sokken,nike,polyester,98.0,materiaal buitenlaag:
+NI181000X-Q11,everyday essential unisex 3 pack - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000X-Q11,everyday essential unisex 3 pack - sokken,nike,breiwerk,None,materiaalverwerking:
+NI121B01N-A11,skirt - maxirok - sail,nike,katoen,58.0,materiaal buitenlaag:
+NI121B01N-A11,skirt - maxirok - sail,nike,polyester,40.0,materiaal buitenlaag:
+NI121B01N-A11,skirt - maxirok - sail,nike,elastaan,2.0,materiaal buitenlaag:
+N1241E20U-Q11,aja wilson signature short - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241D283-Q12,strike crew top - longsleeve,nike,polyester,91.0,materiaal buitenlaag:
+N1241D283-Q12,strike crew top - longsleeve,nike,elastaan,9.0,materiaal buitenlaag:
+N1241D283-Q12,strike crew top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D283-Q12,strike crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241G0JI-G12,mid - longsleeve - dark team red,nike,polyester,100.0,materiaal buitenlaag:
+N1241G0JI-G12,mid - longsleeve - dark team red,nike,jersey,None,materiaalverwerking:
+N1241E1ZW-H11,universa - legging,nike,polyester,77.0,materiaal buitenlaag:
+N1241E1ZW-H11,universa - legging,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1ZW-H11,universa - legging,nike,jersey,None,materiaalverwerking:
+N1241E1ZW-H11,universa - legging,nike,dri-fit (nike),None,technologie:
+NI121002B-A11,frog track pant unisex - trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+NI121002B-A11,frog track pant unisex - trainingsbroek,nike,nylon,100.0,materiaal buitenlaag inzetstuk:
+NI121002B-A11,frog track pant unisex - trainingsbroek,nike,polyester,100.0,voering:
+N1241E20A-C11,short - korte broeken,nike,polyester,100.0,materiaal buitenlaag:
+N1241E20A-C11,short - korte broeken,nike,jersey,None,materiaalverwerking:
+N1241G0JG-B11,trail midlayer - longsleeve,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0JG-B11,trail midlayer - longsleeve,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0JG-B11,trail midlayer - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241G0JH-J11,swift top - longsleeve - atmosphere heather,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0JH-J11,swift top - longsleeve - atmosphere heather,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0JH-J11,swift top - longsleeve - atmosphere heather,nike,jersey,None,materiaalverwerking:
+N1241D2EK-I11,trail top - sport t-shirt,nike,polyester,85.0,materiaal buitenlaag:
+N1241D2EK-I11,trail top - sport t-shirt,nike,katoen,15.0,materiaal buitenlaag:
+N1241D2EK-I11,trail top - sport t-shirt,nike,jersey,None,materiaalverwerking:
+NI181000O-A11,u nk ed csh crew 2pack embrdy - sokken - beigeschwarz,nike,katoen,37.0,materiaal buitenlaag:
+NI181000O-A11,u nk ed csh crew 2pack embrdy - sokken - beigeschwarz,nike,acryl,36.0,materiaal buitenlaag:
+NI181000O-A11,u nk ed csh crew 2pack embrdy - sokken - beigeschwarz,nike,polyamide,17.0,materiaal buitenlaag:
+NI181000O-A11,u nk ed csh crew 2pack embrdy - sokken - beigeschwarz,nike,polyester,6.0,materiaal buitenlaag:
+NI181000O-A11,u nk ed csh crew 2pack embrdy - sokken - beigeschwarz,nike,elastodieen,4.0,materiaal buitenlaag:
+NI181000O-A11,u nk ed csh crew 2pack embrdy - sokken - beigeschwarz,nike,breiwerk,None,materiaalverwerking:
+NI181000W-Q11,everyday essential crew stripes unisex 3 pack - sokken - black white,nike,polyester,97.0,materiaal buitenlaag:
+NI181000W-Q11,everyday essential crew stripes unisex 3 pack - sokken - black white,nike,elastaan,3.0,materiaal buitenlaag:
+NI181000W-Q11,everyday essential crew stripes unisex 3 pack - sokken - black white,nike,breiwerk,None,materiaalverwerking:
+NI181000W-Q11,everyday essential crew stripes unisex 3 pack - sokken - black white,nike,rib,None,materiaalverwerking:
+N1241G0JG-C11,trail midlayer - longsleeve,nike,polyester,88.0,materiaal buitenlaag:
+N1241G0JG-C11,trail midlayer - longsleeve,nike,elastaan,12.0,materiaal buitenlaag:
+N1241G0JG-C11,trail midlayer - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D1X4-K11,sport t-shirt - blauweiss,nike,polyester,100.0,materiaal buitenlaag:
+N1241D1X4-K11,sport t-shirt - blauweiss,nike,polyester,100.0,materiaal vulling:
+N1241D1X4-K11,sport t-shirt - blauweiss,nike,polyester,100.0,voering:
+N1241D1X4-K11,sport t-shirt - blauweiss,nike,jersey,None,materiaalverwerking:
+NI121G09G-B11,trenchcoat - parachute beige,nike,nylon,80.0,materiaal buitenlaag:
+NI121G09G-B11,trenchcoat - parachute beige,nike,elastaan,20.0,materiaal buitenlaag:
+NI121G09G-B11,trenchcoat - parachute beige,nike,niet gevoerd,None,voeringdikte:
+NI181000Z-A11,cortez unisex - sokken,nike,katoen,69.0,materiaal buitenlaag:
+NI181000Z-A11,cortez unisex - sokken,nike,polyester,28.0,materiaal buitenlaag:
+NI181000Z-A11,cortez unisex - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000Z-A11,cortez unisex - sokken,nike,nylon,1.0,materiaal buitenlaag:
+N1241D1IO-Q11,fc - sport t-shirt,nike,polyester,84.0,materiaal buitenlaag:
+N1241D1IO-Q11,fc - sport t-shirt,nike,elastaan,16.0,materiaal buitenlaag:
+N1241D1IO-Q11,fc - sport t-shirt,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241D1IO-Q11,fc - sport t-shirt,nike,dri-fit (nike),None,technologie:
+N1241I14M-A11,tie string - bikinibroekje - white,nike,polyester,83.0,materiaal buitenlaag:
+N1241I14M-A11,tie string - bikinibroekje - white,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I14M-A11,tie string - bikinibroekje - white,nike,polyester,100.0,voering:
+NI181F006-A12,unisex 6er pack cushioned crew einfarbig - sokken - schwarz weiß,nike,katoen,68.0,materiaal buitenlaag:
+NI181F006-A12,unisex 6er pack cushioned crew einfarbig - sokken - schwarz weiß,nike,polyester,29.0,materiaal buitenlaag:
+NI181F006-A12,unisex 6er pack cushioned crew einfarbig - sokken - schwarz weiß,nike,elastaan,3.0,materiaal buitenlaag:
+NI181F006-A12,unisex 6er pack cushioned crew einfarbig - sokken - schwarz weiß,nike,breiwerk,None,materiaalverwerking:
+N1244D0CK-Q11,u nike strike crew wc22 - sportsokken,nike,polyester,84.0,materiaal buitenlaag:
+N1244D0CK-Q11,u nike strike crew wc22 - sportsokken,nike,katoen,10.0,materiaal buitenlaag:
+N1244D0CK-Q11,u nike strike crew wc22 - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D0CK-Q11,u nike strike crew wc22 - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1244D0AU-Q11,spark unisex - sportsokken,nike,nylon,86.0,materiaal buitenlaag:
+N1244D0AU-Q11,spark unisex - sportsokken,nike,elastaan,13.0,materiaal buitenlaag:
+N1244D0AU-Q11,spark unisex - sportsokken,nike,polyester,1.0,materiaal buitenlaag:
+N1244D0AU-Q11,spark unisex - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241D2G3-Q11,aja wilson signature tee - t-shirt print - black,nike,katoen,100.0,materiaal buitenlaag:
+N1242D3D6-I11,nfl baltimore ravens lamar jackson game team - fanartikel - new orchid,nike,polyester,100.0,materiaal buitenlaag:
+N1242D3D6-I11,nfl baltimore ravens lamar jackson game team - fanartikel - new orchid,nike,jersey,None,materiaalverwerking:
+N1241D2GF-L11,crop tank - top,nike,polyester,78.0,materiaal buitenlaag:
+N1241D2GF-L11,crop tank - top,nike,elastaan,22.0,materiaal buitenlaag:
+N1241D2GF-L11,crop tank - top,nike,jersey,None,materiaalverwerking:
+N1241D2EW-H11,advantage - sport t-shirt - apricot agate,nike,polyester,71.0,materiaal buitenlaag:
+N1241D2EW-H11,advantage - sport t-shirt - apricot agate,nike,elastaan,29.0,materiaal buitenlaag:
+N1241D2EW-H11,advantage - sport t-shirt - apricot agate,nike,rib,None,materiaalverwerking:
+N1241D2EW-H11,advantage - sport t-shirt - apricot agate,nike,dri-fit (nike),None,technologie:
+N1241D2HG-Q11,trail tank - top - black,nike,katoen,87.0,materiaal buitenlaag:
+N1241D2HG-Q11,trail tank - top - black,nike,elastaan,13.0,materiaal buitenlaag:
+N1241D2HG-Q11,trail tank - top - black,nike,jersey,None,materiaalverwerking:
+N1241I0HO-Q11,bra - sport-bh met light support - black,nike,polyester,80.0,materiaal buitenlaag:
+N1241I0HO-Q11,bra - sport-bh met light support - black,nike,elastaan,20.0,materiaal buitenlaag:
+NI121U01X-Q11,w tf city jkt - gewatteerde jas,nike,polyester,100.0,materiaal buitenlaag:
+NI121U01X-Q11,w tf city jkt - gewatteerde jas,nike,dons,75.0,materiaal vulling:
+NI121U01X-Q11,w tf city jkt - gewatteerde jas,nike,veren,25.0,materiaal vulling:
+NI121U01X-Q11,w tf city jkt - gewatteerde jas,nike,polyester,100.0,voering:
+NI121U01X-Q11,w tf city jkt - gewatteerde jas,nike,warm gevoerd,None,voeringdikte:
+NI121U01X-Q11,w tf city jkt - gewatteerde jas,nike,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+NI121D0X5-A11,club tee moto - t-shirt print - white,nike,katoen,100.0,materiaal buitenlaag:
+NI121D0X5-A11,club tee moto - t-shirt print - white,nike,jersey,None,materiaalverwerking:
+NI121J0LR-Q11,hoodie - hoodie,nike,katoen,69.0,materiaal buitenlaag:
+NI121J0LR-Q11,hoodie - hoodie,nike,polyester,31.0,materiaal buitenlaag:
+NI121J0LR-Q11,hoodie - hoodie,nike,sweatstof,None,materiaalverwerking:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,materiaal buitenlaag:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,materiaal buitenlaag achterkant:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,materiaal buitenlaag voorkant:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,materiaal buitenlaag bovenste deel:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,materiaal vulling:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,polyester,100.0,voering:
+NI121U03O-K11,bodywarmer - armoury navy white,nike,warm gevoerd,None,voeringdikte:
+N1244D0AU-A11,spark unisex - sportsokken,nike,nylon,83.0,materiaal buitenlaag:
+N1244D0AU-A11,spark unisex - sportsokken,nike,elastaan,16.0,materiaal buitenlaag:
+N1244D0AU-A11,spark unisex - sportsokken,nike,polyester,1.0,materiaal buitenlaag:
+N1244D0AU-A11,spark unisex - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241J012-T11,plus ankle 3 pack - sportsokken,nike,polyester,93.0,materiaal buitenlaag:
+N1241J012-T11,plus ankle 3 pack - sportsokken,nike,elastaan,7.0,materiaal buitenlaag:
+N1241J012-T11,plus ankle 3 pack - sportsokken,nike,rib,None,materiaalverwerking:
+N1241J012-T11,plus ankle 3 pack - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241D24U-G11,academy 23 - poloshirt - university red gym red white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24U-G11,academy 23 - poloshirt - university red gym red white,nike,jersey,None,materiaalverwerking:
+N1241D24U-G11,academy 23 - poloshirt - university red gym red white,nike,dri-fit (nike),None,technologie:
+NI121D0WK-G11,street crop - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+NI121D0WK-G11,street crop - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241F0DK-A11,paris st germain strike anthem jacket - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1241F0DK-A11,paris st germain strike anthem jacket - fanartikel,nike,polyester,100.0,voering:
+NI121J0M1-Q11,phoenix hoodie loose fit - sweater,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0M1-Q11,phoenix hoodie loose fit - sweater,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0M1-Q11,phoenix hoodie loose fit - sweater,nike,sweatstof,None,materiaalverwerking:
+NI441D04L-A11,victory - poloshirt,nike,polyester,94.0,materiaal buitenlaag:
+NI441D04L-A11,victory - poloshirt,nike,elastaan,6.0,materiaal buitenlaag:
+NI441D04L-A11,victory - poloshirt,nike,jersey,None,materiaalverwerking:
+N1241I13A-J23,sling bottom - bikinibroekje - hyper pink,nike,polyester,83.0,materiaal buitenlaag:
+N1241I13A-J23,sling bottom - bikinibroekje - hyper pink,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I13A-J23,sling bottom - bikinibroekje - hyper pink,nike,polyester,100.0,voering:
+N1241F0DW-K11,trainingsvest - old royal lime blast,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2F6-H11,chelsea fc w nk dfstrk crew top k se - fanartikel,nike,polyester,91.0,materiaal buitenlaag:
+N1241D2F6-H11,chelsea fc w nk dfstrk crew top k se - fanartikel,nike,elastaan,9.0,materiaal buitenlaag:
+N1241D2F6-H11,chelsea fc w nk dfstrk crew top k se - fanartikel,nike,jersey,None,materiaalverwerking:
+NI121J0R5-Q11,sweater met rits - black sail,nike,polyester,73.0,materiaal buitenlaag:
+NI121J0R5-Q11,sweater met rits - black sail,nike,viscose,27.0,materiaal buitenlaag:
+NI121J0SD-Q11,hoodie - black,nike,katoen,80.0,materiaal buitenlaag:
+NI121J0SD-Q11,hoodie - black,nike,polyester,20.0,materiaal buitenlaag:
+NI121J0SD-Q11,hoodie - black,nike,katoen,80.0,materiaal buitenlaag voorkant:
+NI121J0SD-Q11,hoodie - black,nike,polyester,20.0,materiaal buitenlaag voorkant:
+NI121J0SD-Q11,hoodie - black,nike,katoen,100.0,voering:
+NI121D0XN-J11,crop tee - t-shirt print,nike,katoen,61.0,materiaal buitenlaag:
+NI121D0XN-J11,crop tee - t-shirt print,nike,polyester,33.0,materiaal buitenlaag:
+NI121D0XN-J11,crop tee - t-shirt print,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0XN-J11,crop tee - t-shirt print,nike,jersey,None,materiaalverwerking:
+NI121D0XM-L11,goat rocks tank - top - multicolor,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1ZK-C11,pant - trainingsbroek,nike,polyester,100.0,materiaal buitenlaag:
+N1241E1ZK-C11,pant - trainingsbroek,nike,jersey,None,materiaalverwerking:
+N1241D2FE-G11,psg crew top - fanartikel - wings red/phantom,nike,polyester,89.0,materiaal buitenlaag:
+N1241D2FE-G11,psg crew top - fanartikel - wings red/phantom,nike,elastaan,11.0,materiaal buitenlaag:
+N1241D2FE-G11,psg crew top - fanartikel - wings red/phantom,nike,jersey,None,materiaalverwerking:
+N1221S00B-M11,team basketball stock - shorts - pine green white,nike,polyester,100.0,materiaal buitenlaag:
+N1221S00B-M11,team basketball stock - shorts - pine green white,nike,mesh,None,materiaalverwerking:
+N1221S00B-M11,team basketball stock - shorts - pine green white,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241E1XW-H11,zenvy 7/8 - legging,nike,nylon,77.0,materiaal buitenlaag:
+N1241E1XW-H11,zenvy 7/8 - legging,nike,elastaan,23.0,materiaal buitenlaag:
+N1241E1XW-H11,zenvy 7/8 - legging,nike,rib,None,materiaalverwerking:
+N1241E1XW-H11,zenvy 7/8 - legging,nike,dri-fit (nike),None,technologie:
+NI121D0WK-Q11,street crop - longsleeve - black,nike,polyester,100.0,materiaal buitenlaag:
+NI121D0WK-Q11,street crop - longsleeve - black,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+NI121D0WK-Q11,street crop - longsleeve - black,nike,jersey,None,materiaalverwerking:
+N1241D1Y2-A12,fussball teamsport textil division - t-shirt print - white royal blue black,nike,polyester,100.0,materiaal buitenlaag:
+N1241D1Y2-A12,fussball teamsport textil division - t-shirt print - white royal blue black,nike,jersey,None,materiaalverwerking:
+N1241E1XV-K13,sculpt short - tights,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1XV-K13,sculpt short - tights,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1XV-K13,sculpt short - tights,nike,jersey,None,materiaalverwerking:
+N1244D0D2-K12,dri-fit strike unisex - sportsokken,nike,polyester,84.0,materiaal buitenlaag:
+N1244D0D2-K12,dri-fit strike unisex - sportsokken,nike,katoen,10.0,materiaal buitenlaag:
+N1244D0D2-K12,dri-fit strike unisex - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D0D2-K12,dri-fit strike unisex - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1244D0AM-Q11,spark ankle unisex - sportsokken,nike,nylon,84.0,materiaal buitenlaag:
+N1244D0AM-Q11,spark ankle unisex - sportsokken,nike,elastaan,14.0,materiaal buitenlaag:
+N1244D0AM-Q11,spark ankle unisex - sportsokken,nike,polyester,2.0,materiaal buitenlaag:
+N1244D0AM-Q11,spark ankle unisex - sportsokken,nike,breiwerk,None,materiaalverwerking:
+N1241I0SU-K11,indy bra - sport-bh met light support - smokey blue,nike,polyester,77.0,materiaal buitenlaag:
+N1241I0SU-K11,indy bra - sport-bh met light support - smokey blue,nike,elastaan,23.0,materiaal buitenlaag:
+N1241I0SU-K11,indy bra - sport-bh met light support - smokey blue,nike,polyester,84.0,voering:
+N1241I0SU-K11,indy bra - sport-bh met light support - smokey blue,nike,elastaan,16.0,voering:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal buitenlaag bovenste deel:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal buitenlaag middelste deel:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal buitenlaag mouwen:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polypropeen,100.0,materiaal buitenlaag inzetstuk:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,materiaal vulling:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,polyester,100.0,voering:
+N1241D2M2-A11,fussball -team court - sport t-shirt - weiss,nike,jersey,None,materiaalverwerking:
+N1242D5HE-K11,nfl los angeles chargers justin herbert 10 home game unisex - fanartikel - italy blue,nike,polyester,100.0,materiaal buitenlaag:
+N1242D5HE-K11,nfl los angeles chargers justin herbert 10 home game unisex - fanartikel - italy blue,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1242D5HE-K11,nfl los angeles chargers justin herbert 10 home game unisex - fanartikel - italy blue,nike,jersey,None,materiaalverwerking:
+N1241D255-A11,dri-fit park trainings - longsleeve - white cool grey,nike,polyester,100.0,materiaal buitenlaag:
+N1241D255-A11,dri-fit park trainings - longsleeve - white cool grey,nike,jersey,None,materiaalverwerking:
+N1241D255-A11,dri-fit park trainings - longsleeve - white cool grey,nike,dri-fit (nike),None,technologie:
+NI181000Z-Q11,cortez unisex - sokken,nike,katoen,69.0,materiaal buitenlaag:
+NI181000Z-Q11,cortez unisex - sokken,nike,polyester,28.0,materiaal buitenlaag:
+NI181000Z-Q11,cortez unisex - sokken,nike,elastaan,2.0,materiaal buitenlaag:
+NI181000Z-Q11,cortez unisex - sokken,nike,nylon,1.0,materiaal buitenlaag:
+NI1810011-Q11,unisex - sokken - black,nike,katoen,68.0,materiaal buitenlaag:
+NI1810011-Q11,unisex - sokken - black,nike,polyester,29.0,materiaal buitenlaag:
+NI1810011-Q11,unisex - sokken - black,nike,elastaan,2.0,materiaal buitenlaag:
+NI1810011-Q11,unisex - sokken - black,nike,nylon,1.0,materiaal buitenlaag:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,91.0,materiaal buitenlaag:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,elastodieen,9.0,materiaal buitenlaag:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,100.0,materiaal buitenlaag voorkant:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,100.0,materiaal buitenlaag bovenste deel:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,100.0,materiaal buitenlaag middelste deel:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polypropeen,100.0,materiaal buitenlaag inzetstuk:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,100.0,materiaal vulling:
+N1241E24O-Q11,trainingsbroek - schwarzweiss,nike,polyester,100.0,voering:
+N1241D1Y2-A11,fussball teamsport textil division - t-shirt print - white university blue black,nike,polyester,100.0,materiaal buitenlaag:
+N1241D1Y2-A11,fussball teamsport textil division - t-shirt print - white university blue black,nike,jersey,None,materiaalverwerking:
+NI121G095-M11,sweater met rits,nike,polyester,90.0,materiaal buitenlaag:
+NI121G095-M11,sweater met rits,nike,elastaan,10.0,materiaal buitenlaag:
+N1241I0H4-A11,indy freestyle bra - sport-bh met light support,nike,polyester,74.0,materiaal buitenlaag:
+N1241I0H4-A11,indy freestyle bra - sport-bh met light support,nike,elastaan,26.0,materiaal buitenlaag:
+NI121002L-T11,acg crew flc pill - sweater - red,nike,katoen,80.0,materiaal buitenlaag:
+NI121002L-T11,acg crew flc pill - sweater - red,nike,polyester,20.0,materiaal buitenlaag:
+NI121002L-T11,acg crew flc pill - sweater - red,nike,katoen,100.0,voering:
+NI122E0KU-A11,trainingsbroek - white pearl,nike,polyester,100.0,materiaal buitenlaag:
+NI122E0KU-A11,trainingsbroek - white pearl,nike,polyester,100.0,materiaal buitenlaag achterkant:
+NI122E0KU-A11,trainingsbroek - white pearl,nike,polyester,100.0,materiaal buitenlaag onderste deel:
+NI122E0KU-A11,trainingsbroek - white pearl,nike,polyester,100.0,materiaal vulling:
+N1241I14E-E18,v neck midkini - bikinitop - barely volt,nike,polyester,83.0,materiaal buitenlaag:
+N1241I14E-E18,v neck midkini - bikinitop - barely volt,nike,elastaan,17.0,materiaal buitenlaag:
+N1241I14E-E18,v neck midkini - bikinitop - barely volt,nike,polyester,100.0,voering:
+N1241D24U-E11,academy 23 - poloshirt - obsidian volt white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24U-E11,academy 23 - poloshirt - obsidian volt white,nike,dri-fit (nike),None,technologie:
+N1242D4UP-K11,nfl seattle seahawks d metcalf 14 game team colour unisex - fanartikel - college navy,nike,polyester,100.0,materiaal buitenlaag:
+N1242D4UP-K11,nfl seattle seahawks d metcalf 14 game team colour unisex - fanartikel - college navy,nike,jersey,None,materiaalverwerking:
+NI121D0XE-K11,slim crop tee street - t-shirt print - lime,nike,modal,48.0,materiaal buitenlaag:
+NI121D0XE-K11,slim crop tee street - t-shirt print - lime,nike,katoen,46.0,materiaal buitenlaag:
+NI121D0XE-K11,slim crop tee street - t-shirt print - lime,nike,elastaan,6.0,materiaal buitenlaag:
+NI121D0P2-M11,crop - top - atomic green,nike,katoen,97.0,materiaal buitenlaag:
+NI121D0P2-M11,crop - top - atomic green,nike,elastaan,3.0,materiaal buitenlaag:
+NI121D0P2-M11,crop - top - atomic green,nike,rib,None,materiaalverwerking:
+N1241D24Y-K12,academy 23 drill trainings - longsleeve - obsidian volt white,nike,polyester,100.0,materiaal buitenlaag:
+N1241D24Y-K12,academy 23 drill trainings - longsleeve - obsidian volt white,nike,dri-fit (nike),None,technologie:
+N1241D2EZ-C11,crew top - longsleeve,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2EZ-C11,crew top - longsleeve,nike,jersey,None,materiaalverwerking:
+N1241D2EZ-C11,crew top - longsleeve,nike,dri-fit (nike),None,technologie:
+N1241D2HG-I11,trail tank - top,nike,polyester,84.0,materiaal buitenlaag:
+N1241D2HG-I11,trail tank - top,nike,elastaan,16.0,materiaal buitenlaag:
+N1241D2HG-I11,trail tank - top,nike,jersey,None,materiaalverwerking:
+N1241E1Y2-M11,fast 7/8 - legging,nike,polyester,80.0,materiaal buitenlaag:
+N1241E1Y2-M11,fast 7/8 - legging,nike,elastaan,20.0,materiaal buitenlaag:
+N1241E1Y2-M11,fast 7/8 - legging,nike,jersey,None,materiaalverwerking:
+N1241E1Y2-M11,fast 7/8 - legging,nike,dri-fit (nike),None,technologie:
+N1241D2J3-A11,replicas - nationalteams usa reissue - voetbalshirt - land - weissblau,nike,polyester,100.0,materiaal buitenlaag:
+N1241D2J3-A11,replicas - nationalteams usa reissue - voetbalshirt - land - weissblau,nike,polyester,100.0,materiaal vulling:
+N1241D2J3-A11,replicas - nationalteams usa reissue - voetbalshirt - land - weissblau,nike,polyester,100.0,voering:
+N1244D0D2-Q11,dri-fit strike unisex - sportsokken,nike,polyester,84.0,materiaal buitenlaag:
+N1244D0D2-Q11,dri-fit strike unisex - sportsokken,nike,katoen,10.0,materiaal buitenlaag:
+N1244D0D2-Q11,dri-fit strike unisex - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D0D2-Q11,dri-fit strike unisex - sportsokken,nike,breiwerk,None,materiaalverwerking:
+NI121002A-T11,acg - bodywarmer - multicolor,nike,nylon,100.0,materiaal buitenlaag:
+NI121002A-T11,acg - bodywarmer - multicolor,nike,nylon,100.0,materiaal buitenlaag achterkant:
+NI121002A-T11,acg - bodywarmer - multicolor,nike,nylon,100.0,materiaal vulling:
+N1241G0BE-G11,park - hoodie,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BE-G11,park - hoodie,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BE-G11,park - hoodie,nike,katoen,100.0,voering:
+N1241G0BE-G11,park - hoodie,nike,fleece,None,materiaalverwerking:
+N1241G0BE-G11,park - hoodie,nike,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+N1241E1WQ-Q11,fc barcelona strike short - fanartikel,nike,polyester,100.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,polyester,75.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,katoen,13.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,viscose,12.0,materiaal buitenlaag:
+N1221E004-A11,poloshirt - weissschwarzschwarz,nike,dri-fit (nike),None,technologie:
+NS421J002-O11,hoodie - sweater met rits - brown,nike,katoen,70.0,materiaal buitenlaag:
+NS421J002-O11,hoodie - sweater met rits - brown,nike,polyester,30.0,materiaal buitenlaag:
+N1241G0BE-C11,park - hoodie,nike,katoen,80.0,materiaal buitenlaag:
+N1241G0BE-C11,park - hoodie,nike,polyester,20.0,materiaal buitenlaag:
+N1241G0BE-C11,park - hoodie,nike,katoen,100.0,voering:
+N1241G0BE-C11,park - hoodie,nike,fleece,None,materiaalverwerking:
+N1242D5Q9-K11,nfl los angeles rams cooper kupp 10 home game unisex - fanartikel - hyper royal,nike,polyester,100.0,materiaal buitenlaag:
+N1242D5Q9-K11,nfl los angeles rams cooper kupp 10 home game unisex - fanartikel - hyper royal,nike,polyester,100.0,materiaal buitenlaag inzetstuk:
+N1241E1Z8-I11,sculpt 7/8 - legging - hot fuchsia,nike,polyester,75.0,materiaal buitenlaag:
+N1241E1Z8-I11,sculpt 7/8 - legging - hot fuchsia,nike,elastaan,25.0,materiaal buitenlaag:
+N1241E1Z8-I11,sculpt 7/8 - legging - hot fuchsia,nike,jersey,None,materiaalverwerking:
+N1244D0CJ-A11,u nike strike wc22 - sportsokken,nike,polyester,88.0,materiaal buitenlaag:
+N1244D0CJ-A11,u nike strike wc22 - sportsokken,nike,elastaan,6.0,materiaal buitenlaag:
+N1244D0CJ-A11,u nike strike wc22 - sportsokken,nike,katoen,6.0,materiaal buitenlaag:
+N1244D0CJ-A11,u nike strike wc22 - sportsokken,nike,rib,None,materiaalverwerking:

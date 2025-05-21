@@ -15,7 +15,6 @@ def find_item_name(driver, website):
     print(item_name)
     return item_name
 
-
 def find_item_webid(driver, website):
     try:
         WebDriverWait(driver, 10).until(
@@ -85,18 +84,23 @@ def find_materials(driver, website):
             materials_list = [mat.strip() for mat in material_string.split(',')]
             print("material list found")
 
-            # CHeck all materials and match percentages. 
+            # Check all materials and match percentages. 
             for mat in materials_list:
                 match = re.match(r'(\d+)%\s*(.+)', mat)
                 if match:
                     percentage = float(match.group(1))
                     material = match.group(2).strip()
 
-                    materials_found.append((material, percentage, material_term))
-                    print(materials_found)
+                else:
+                    # In case there's no percentage data
+                    percentage = None  # or 0.0 if preferred
+                    material = mat.strip()
+                
+                materials_found.append((material, percentage, material_term))
+                print(materials_found)
         except:
             print("Error extracting materials")
-
+    # sla dit ook apart op
 
     return materials_found
     
@@ -113,28 +117,42 @@ def open_brand_links(brand, driver):
 
     urls = get_brand_urls(brand)
 
+    # Safety file
+    safety_filename = f"safety_{brand}.txt"
+    with open(safety_filename, "w", encoding="utf-8") as safety_file:
+        safety_file.write("item_id,item_name,brand,material,percentage,term\n")
+
     for url in urls:
-        driver.get(url)
-        handle_popups(driver, url)
+        try:
+            driver.get(url)
+            handle_popups(driver, url)
 
-        item_name = find_item_name(driver, url)
-        materials = find_materials(driver, url)  # This returns list of (material, percentage, term)
-        item_id = find_item_webid(driver, url)
+            item_name = find_item_name(driver, url)
+            materials = find_materials(driver, url)  # This returns list of (material, percentage, term)
+            item_id = find_item_webid(driver, url)
 
-        item_data.append((item_id, item_name, brand))
+            item_data.append((item_id, item_name, brand))
 
-        for material_name, percentage, term in materials:
-            unique_materials.add(material_name)
-            item_material_data.append((item_id, material_name, percentage, term))
+            for material_name, percentage, term in materials:
+                unique_materials.add(material_name)
+                item_material_data.append((item_id, material_name, percentage, term))
+
+                # Append to safety file
+                with open(safety_filename, "a", encoding="utf-8") as safety_file:
+                    safety_file.write(f"{item_id},{item_name},{brand},{material_name},{percentage},{term}\n")
+        # In case of error with a URL
+        except:
+            continue
 
     return item_data, item_material_data, unique_materials
+    # hier ook 
 
 def brand_data():
     """
     Accumulates overall datasets and saves data to database
     """
     # brands = get_brands()
-    brands = ["mango"]
+    brands = get_brands()
     all_item_data = []
     all_item_material_data = []
     all_unique_materials = set()
@@ -142,7 +160,7 @@ def brand_data():
     driver = initialize_driver()
 
     for brand in brands:
-        filename = f"{brand}.txt"
+        filename = f"urls_{brand}.txt"
         with open(filename, "r", encoding="utf-8") as brand_file:
                 # Execute the scraping functions over all links
                 item_data, item_material_data, unique_materials = open_brand_links(brand, driver)
@@ -192,4 +210,3 @@ if __name__ == "__main__":
     handle_popups(driver, website)
     find_materials(driver, website)
 """
-

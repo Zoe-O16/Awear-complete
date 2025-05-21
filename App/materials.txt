@@ -1,5 +1,61 @@
 material_name
+
+acetaat
 acryl
+andere vezels
+breiwerk
+canvas
+chiffon
+denim
+dons
+dri-fit (nike)
+dryvent (north face)
+duurzaam waterafstotend (dwr)
+dwr
+elastaan
+elastodieen
+elastomultiester
+flanel
+fleece
+fluweel(achtig)
+futurelight ™
+gehaakt
+gevlochten
+h2no (patagonia)
+hardshell
+ja
+jersey
+kant
+kapok
+kasjmier
 katoen
+leer
+licht gevoerd
+linnen
+lyocell
+mesh
+metaal
+modal
+nee
+niet gevoerd
+nylon
+polartec
+polyamide
 polyester
+polypropeen
+polyurethaan
+primaloft
+ramee
+rib
+ribfluweel
+ripstop
+satijn
+softshell
+sweatstof
+textiel
+trivinyl
+veren
+viscose
+warm gevoerd
 wol
+zijde

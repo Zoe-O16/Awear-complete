@@ -1,0 +1,1653 @@
+item_id,item_name,brand,material,percentage,term
+GS121D0ZW-I11,eyben slim - t-shirt basic - purple,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0ZW-I11,eyben slim - t-shirt basic - purple,g-star,jersey,None,materiaalverwerking:
+GS121D12F-Q11,eyben slim 2 pack - t-shirt basic,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12F-Q11,eyben slim 2 pack - t-shirt basic,g-star,jersey,None,materiaalverwerking:
+GS121D12B-A11,eyben slim - t-shirt basic - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D11Y-K11,vintage wash slim - longsleeve - ballpen blue vintage denim wash,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D11Y-K11,vintage wash slim - longsleeve - ballpen blue vintage denim wash,g-star,jersey,None,materiaalverwerking:
+GS121D15N-K11,t-shirt basic - mid blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0LD-Q11,lash fem loose fit - t-shirt basic - schwarz,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0LD-Q11,lash fem loose fit - t-shirt basic - schwarz,g-star,jersey,None,materiaalverwerking:
+GS121N0EN-K11,kate boyfriend - relaxed fit jeans - light indigo aged,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0EN-K11,kate boyfriend - relaxed fit jeans - light indigo aged,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EN-K11,kate boyfriend - relaxed fit jeans - light indigo aged,g-star,denim,None,materiaalverwerking:
+GS121S044-C11,regular fit - shorts - petrol,g-star,katoen,97.0,materiaal buitenlaag:
+GS121S044-C11,regular fit - shorts - petrol,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121S044-C11,regular fit - shorts - petrol,g-star,polyester,50.0,voering:
+GS121S044-C11,regular fit - shorts - petrol,g-star,katoen,50.0,voering:
+GS121S044-C11,regular fit - shorts - petrol,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0EN-K12,kate boyfriend - relaxed fit jeans - vintage azure,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0EN-K12,kate boyfriend - relaxed fit jeans - vintage azure,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EN-K12,kate boyfriend - relaxed fit jeans - vintage azure,g-star,denim,None,materiaalverwerking:
+GS121N0E7-C11,lynn mid skinny - jeans skinny fit - faded industrial grey,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0E7-C11,lynn mid skinny - jeans skinny fit - faded industrial grey,g-star,polyester,6.0,materiaal buitenlaag:
+GS121N0E7-C11,lynn mid skinny - jeans skinny fit - faded industrial grey,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0E7-C11,lynn mid skinny - jeans skinny fit - faded industrial grey,g-star,denim,None,materiaalverwerking:
+GS121E0G5-A11,macro balloon - overhemdblouse - white,g-star,katoen,69.0,materiaal buitenlaag:
+GS121E0G5-A11,macro balloon - overhemdblouse - white,g-star,polyester,31.0,materiaal buitenlaag:
+GS121E0G5-A11,macro balloon - overhemdblouse - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0I9-Q11,jurk - dk black,g-star,katoen,65.0,materiaal buitenlaag:
+GS121C0I9-Q11,jurk - dk black,g-star,polyester,35.0,materiaal buitenlaag:
+GS121C0I9-Q11,jurk - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0EE-Q11,wide leg - jumpsuit - black,g-star,katoen,80.0,materiaal buitenlaag:
+GS121T0EE-Q11,wide leg - jumpsuit - black,g-star,polyester,18.0,materiaal buitenlaag:
+GS121T0EE-Q11,wide leg - jumpsuit - black,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121T0EE-Q11,wide leg - jumpsuit - black,g-star,fluweel(achtig),None,materiaalverwerking:
+GS121C0I5-N11,asymmetric zip - etui-jurk - light toggee,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0I5-N11,asymmetric zip - etui-jurk - light toggee,g-star,jersey,None,materiaalverwerking:
+GS121C0I5-N11,asymmetric zip - etui-jurk - light toggee,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15M-C11,sweet heart slim - t-shirt basic - petrol,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15M-C11,sweet heart slim - t-shirt basic - petrol,g-star,jersey,None,materiaalverwerking:
+GS121D15M-C11,sweet heart slim - t-shirt basic - petrol,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0BQ-K12,midge mid waist - bootcut jeans - faded blue,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0BQ-K12,midge mid waist - bootcut jeans - faded blue,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N0BQ-K12,midge mid waist - bootcut jeans - faded blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0BQ-K12,midge mid waist - bootcut jeans - faded blue,g-star,denim,None,materiaalverwerking:
+GS121N0BQ-K12,midge mid waist - bootcut jeans - faded blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SC-K12,skater high rise loose - relaxed fit jeans - faded blue torrent,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SC-K12,skater high rise loose - relaxed fit jeans - faded blue torrent,g-star,denim,None,materiaalverwerking:
+GS121N0EX-K12,3301 mid skinny - jeans skinny fit - light blue denim,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0EX-K12,3301 mid skinny - jeans skinny fit - light blue denim,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0EX-K12,3301 mid skinny - jeans skinny fit - light blue denim,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0EX-K12,3301 mid skinny - jeans skinny fit - light blue denim,g-star,denim,None,materiaalverwerking:
+GS121N0EX-K12,3301 mid skinny - jeans skinny fit - light blue denim,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121B070-K11,viktoria - jeansrok - worn in indigo gear,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EW-Q11,lynn type 30 - jumpsuit - jet black,g-star,katoen,97.0,materiaal buitenlaag:
+GS121T0EW-Q11,lynn type 30 - jumpsuit - jet black,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121T0EW-Q11,lynn type 30 - jumpsuit - jet black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0I1-K11,overdyed asymmetric - etui-jurk - mid blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0F1-Q11,high waist - jumpsuit - dk black,g-star,acetaat,74.0,materiaal buitenlaag:
+GS121T0F1-Q11,high waist - jumpsuit - dk black,g-star,elastomultiester,26.0,materiaal buitenlaag:
+GS121T0F1-Q11,high waist - jumpsuit - dk black,g-star,polyester,100.0,voering:
+GS121T0F1-Q11,high waist - jumpsuit - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AY-K11,washed lightweight zip - bodywarmer - osaka blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0AY-K11,washed lightweight zip - bodywarmer - osaka blue gd,g-star,breiwerk,None,materiaalverwerking:
+GS121N0PP-K18,judee loose - relaxed fit jeans - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-K18,judee loose - relaxed fit jeans - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121A0UD-C11,judee trainer - cargobroek - petrol gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0UD-C11,judee trainer - cargobroek - petrol gd,g-star,polyester,50.0,voering:
+GS121A0UD-C11,judee trainer - cargobroek - petrol gd,g-star,katoen,50.0,voering:
+GS121T0EL-K11,core - jumpsuit - osaka blue,g-star,katoen,97.0,materiaal buitenlaag:
+GS121T0EL-K11,core - jumpsuit - osaka blue,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121E0GM-N11,open back loose sleeveless - top - ensis green,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GM-N11,open back loose sleeveless - top - ensis green,g-star,jersey,None,materiaalverwerking:
+GS121E0GM-N11,open back loose sleeveless - top - ensis green,g-star,breiwerk,None,materiaalverwerking:
+GS121E0GM-N11,open back loose sleeveless - top - ensis green,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0B0-C11,sleeveless - bodywarmer - petrol gd,g-star,katoen,97.0,materiaal buitenlaag:
+GS121I0B0-C11,sleeveless - bodywarmer - petrol gd,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121I0B0-C11,sleeveless - bodywarmer - petrol gd,g-star,denim,None,materiaalverwerking:
+GS121T0EK-Q11,riveted - jumpsuit - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EK-Q11,riveted - jumpsuit - dk black,g-star,jersey,None,materiaalverwerking:
+GS121T0EK-Q11,riveted - jumpsuit - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15O-C11,washed - t-shirt print - petrol double dye,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15O-C11,washed - t-shirt print - petrol double dye,g-star,jersey,None,materiaalverwerking:
+GS121D15O-C11,washed - t-shirt print - petrol double dye,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0I4-K11,overdyed - jerseyjurk - mid blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0I4-K11,overdyed - jerseyjurk - mid blue gd,g-star,jersey,None,materiaalverwerking:
+GS121C0I4-K11,overdyed - jerseyjurk - mid blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0DQ-Q11,shirt short sleeve - blousejurk - jet black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0CL-A11,base - t-shirt basic - white,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D0CL-A11,base - t-shirt basic - white,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D0CL-A11,base - t-shirt basic - white,g-star,jersey,None,materiaalverwerking:
+GS121N0EM-K11,3301 mid skinny wmn - jeans skinny fit - sun faded blue,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0EM-K11,3301 mid skinny wmn - jeans skinny fit - sun faded blue,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N0EM-K11,3301 mid skinny wmn - jeans skinny fit - sun faded blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EM-K11,3301 mid skinny wmn - jeans skinny fit - sun faded blue,g-star,denim,None,materiaalverwerking:
+GS121N0EM-K11,3301 mid skinny wmn - jeans skinny fit - sun faded blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0AB-K13,lynn mid skinny rp ankle wmn - jeans skinny fit - sun faded azurite,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0AB-K13,lynn mid skinny rp ankle wmn - jeans skinny fit - sun faded azurite,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0AB-K13,lynn mid skinny rp ankle wmn - jeans skinny fit - sun faded azurite,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0AB-K13,lynn mid skinny rp ankle wmn - jeans skinny fit - sun faded azurite,g-star,denim,None,materiaalverwerking:
+GS121N0AB-K13,lynn mid skinny rp ankle wmn - jeans skinny fit - sun faded azurite,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0CW-K16,3301 skinny - jeans skinny fit - medium aged,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0CW-K16,3301 skinny - jeans skinny fit - medium aged,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0CW-K16,3301 skinny - jeans skinny fit - medium aged,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0CW-K16,3301 skinny - jeans skinny fit - medium aged,g-star,denim,None,materiaalverwerking:
+GS121J0DQ-C11,constructed - longsleeve - petrol,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DQ-C11,constructed - longsleeve - petrol,g-star,jersey,None,materiaalverwerking:
+GS121J0DQ-C11,constructed - longsleeve - petrol,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0UF-K11,cargobroek - faded indigo ripstop,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0UF-K11,cargobroek - faded indigo ripstop,g-star,polyester,65.0,voering:
+GS121A0UF-K11,cargobroek - faded indigo ripstop,g-star,katoen,35.0,voering:
+GS121A0UF-K11,cargobroek - faded indigo ripstop,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0LE-K17,lhana skinny - jeans skinny fit - sun faded niagara,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0LE-K17,lhana skinny - jeans skinny fit - sun faded niagara,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121N0LE-K17,lhana skinny - jeans skinny fit - sun faded niagara,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0LE-K17,lhana skinny - jeans skinny fit - sun faded niagara,g-star,denim,None,materiaalverwerking:
+GS121N0PP-K21,judee loose - relaxed fit jeans - beached faded clifton blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-K21,judee loose - relaxed fit jeans - beached faded clifton blue,g-star,denim,None,materiaalverwerking:
+GS121J0DG-M11,sweater - bright pistache gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DG-M11,sweater - bright pistache gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DG-M11,sweater - bright pistache gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0EU-K11,30yr apre - jumpsuit - raw denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EU-K11,30yr apre - jumpsuit - raw denim,g-star,denim,None,materiaalverwerking:
+GS121T0EU-K11,30yr apre - jumpsuit - raw denim,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TG-C11,kate boyfriend - relaxed fit jeans - sun faded gunmetal,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0TG-C11,kate boyfriend - relaxed fit jeans - sun faded gunmetal,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0TG-C11,kate boyfriend - relaxed fit jeans - sun faded gunmetal,g-star,denim,None,materiaalverwerking:
+GS121N0TG-C11,kate boyfriend - relaxed fit jeans - sun faded gunmetal,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0E0-K11,straight leg - tuinbroek - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15G-Q11,overdyed constructed - t-shirt basic - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15G-Q11,overdyed constructed - t-shirt basic - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AM-Q11,holiday loose - vest - dk black,g-star,wol,60.0,materiaal buitenlaag:
+GS121I0AM-Q11,holiday loose - vest - dk black,g-star,polyamide,40.0,materiaal buitenlaag:
+GS121I0AM-Q11,holiday loose - vest - dk black,g-star,breiwerk,None,materiaalverwerking:
+GS121I0AM-Q11,holiday loose - vest - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D145-K11,slim - longsleeve - osaka blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D145-K11,slim - longsleeve - osaka blue,g-star,jersey,None,materiaalverwerking:
+GS121D145-K11,slim - longsleeve - osaka blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N043-K11,midge saddle mid straight - straight leg jeans - denim,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N043-K11,midge saddle mid straight - straight leg jeans - denim,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N043-K11,midge saddle mid straight - straight leg jeans - denim,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N043-K11,midge saddle mid straight - straight leg jeans - denim,g-star,denim,None,materiaalverwerking:
+GS121N043-K11,midge saddle mid straight - straight leg jeans - denim,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0GC-A11,script - t-shirt basic - lt chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GC-A11,script - t-shirt basic - lt chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D153-Q11,horizontal seam loose - t-shirt basic - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15H-Q11,asymmetrical zip - top - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15H-Q11,asymmetrical zip - top - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D15H-Q11,asymmetrical zip - top - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0PP-K17,judee loose - relaxed fit jeans - sun faded air force blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-K17,judee loose - relaxed fit jeans - sun faded air force blue,g-star,denim,None,materiaalverwerking:
+GS121N0SV-K12,midge slim straight - slim fit jeans - faded alloy blue,g-star,katoen,98.0,materiaal buitenlaag:
+GS121N0SV-K12,midge slim straight - slim fit jeans - faded alloy blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0SV-K12,midge slim straight - slim fit jeans - faded alloy blue,g-star,denim,None,materiaalverwerking:
+GS121D12G-Q11,eyben slim 2 pack - t-shirt basic,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12G-Q11,eyben slim 2 pack - t-shirt basic,g-star,jersey,None,materiaalverwerking:
+GS121N0G5-C11,kate boyfriend - mom jeans - vintage basalt,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0G5-C11,kate boyfriend - mom jeans - vintage basalt,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0G5-C11,kate boyfriend - mom jeans - vintage basalt,g-star,denim,None,materiaalverwerking:
+GS121E0GJ-T11,macro - overhemdblouse - deep wave micro stripe,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GJ-T11,macro - overhemdblouse - deep wave micro stripe,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0U9-C11,kate boyfriend - chino - petrol,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0U9-C11,kate boyfriend - chino - petrol,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121T0EM-K11,wide leg - jumpsuit - osaka blue,g-star,katoen,80.0,materiaal buitenlaag:
+GS121T0EM-K11,wide leg - jumpsuit - osaka blue,g-star,polyester,18.0,materiaal buitenlaag:
+GS121T0EM-K11,wide leg - jumpsuit - osaka blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121T0EM-K11,wide leg - jumpsuit - osaka blue,g-star,fluweel(achtig),None,materiaalverwerking:
+GS121C0IA-T11,jurk - petrol raw lines,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0IA-T11,jurk - petrol raw lines,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SR-Q11,skinny cargo 2.0 - cargobroek - dk black,g-star,katoen,97.0,materiaal buitenlaag:
+GS121N0SR-Q11,skinny cargo 2.0 - cargobroek - dk black,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121N0SR-Q11,skinny cargo 2.0 - cargobroek - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0HL-C11,g-star dress - jerseyjurk - asfalt gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HL-C11,g-star dress - jerseyjurk - asfalt gd,g-star,jersey,None,materiaalverwerking:
+GS121C0HL-C11,g-star dress - jerseyjurk - asfalt gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0I1-Q11,overdyed asymmetric - etui-jurk - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-K12,eyben slim - t-shirt basic - osaka blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-K12,eyben slim - t-shirt basic - osaka blue,g-star,jersey,None,materiaalverwerking:
+GS121A0TL-M11,kate boyfriend - broek - ensis green,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0TL-M11,kate boyfriend - broek - ensis green,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121D0LD-A11,lash fem loose fit - t-shirt basic - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0LD-A11,lash fem loose fit - t-shirt basic - white,g-star,jersey,None,materiaalverwerking:
+GS121D14B-Q11,slim - longsleeve - petrol,g-star,katoen,98.0,materiaal buitenlaag:
+GS121D14B-Q11,slim - longsleeve - petrol,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121D14B-Q11,slim - longsleeve - petrol,g-star,rib,None,materiaalverwerking:
+GS121D140-A11,multi loose - t-shirt print - lt chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D140-A11,multi loose - t-shirt print - lt chalk,g-star,jersey,None,materiaalverwerking:
+GS121D140-A11,multi loose - t-shirt print - lt chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0I6-K11,3d - spijkerjurk - faded indigo patched,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0I6-K11,3d - spijkerjurk - faded indigo patched,g-star,katoen,100.0,materiaal buitenlaag inzetstuk:
+GS121C0I6-K11,3d - spijkerjurk - faded indigo patched,g-star,denim,None,materiaalverwerking:
+GS121C0I6-K11,3d - spijkerjurk - faded indigo patched,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06L-K11,chisel belted field - lichte jas - salute,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U06L-K11,chisel belted field - lichte jas - salute,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SY-K12,deck high loose - relaxed fit jeans - vintage steel blue,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0SY-K12,deck high loose - relaxed fit jeans - vintage steel blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0SY-K12,deck high loose - relaxed fit jeans - vintage steel blue,g-star,denim,None,materiaalverwerking:
+GS121N0FI-Q12,3301 skinny - jeans skinny fit - faded black magnet,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0FI-Q12,3301 skinny - jeans skinny fit - faded black magnet,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0FI-Q12,3301 skinny - jeans skinny fit - faded black magnet,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0FI-Q12,3301 skinny - jeans skinny fit - faded black magnet,g-star,denim,None,materiaalverwerking:
+GS121N0OA-Q11,lhana skinny - jeans skinny fit - pitch black,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0OA-Q11,lhana skinny - jeans skinny fit - pitch black,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0OA-Q11,lhana skinny - jeans skinny fit - pitch black,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0OA-Q11,lhana skinny - jeans skinny fit - pitch black,g-star,denim,None,materiaalverwerking:
+GS121T0ES-K12,high overall - jumpsuit - dk aged,g-star,katoen,92.0,materiaal buitenlaag:
+GS121T0ES-K12,high overall - jumpsuit - dk aged,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121T0ES-K12,high overall - jumpsuit - dk aged,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121T0ES-K12,high overall - jumpsuit - dk aged,g-star,denim,None,materiaalverwerking:
+GS121T0ES-K12,high overall - jumpsuit - dk aged,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TX-Q11,cargo 3d boyfriend - cargobroek - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0TX-Q11,cargo 3d boyfriend - cargobroek - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0BQ-K14,midge mid waist - bootcut jeans,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0BQ-K14,midge mid waist - bootcut jeans,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0BQ-K14,midge mid waist - bootcut jeans,g-star,denim,None,materiaalverwerking:
+GS121J0DQ-A11,constructed - longsleeve - lt chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DQ-A11,constructed - longsleeve - lt chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0GL-K11,macro - overhemdblouse - deep wave micro stripe,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-C14,judee loose - relaxed fit jeans - faded eolith grey,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DL-M11,embossed - sweater - ensis green marble gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DL-M11,embossed - sweater - ensis green marble gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DL-M11,embossed - sweater - ensis green marble gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0F5-C11,wrap - jumpsuit - petrol gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0F5-C11,wrap - jumpsuit - petrol gd,g-star,denim,None,materiaalverwerking:
+GS121T0F5-C11,wrap - jumpsuit - petrol gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0ST-O11,3d fatigue boyfriend new - broek - chipmunk,g-star,katoen,65.0,materiaal buitenlaag:
+GS121A0ST-O11,3d fatigue boyfriend new - broek - chipmunk,g-star,polyester,35.0,materiaal buitenlaag:
+GS121N0SL-K11,barrel high loose - relaxed fit jeans - sentry blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SL-K11,barrel high loose - relaxed fit jeans - sentry blue,g-star,denim,None,materiaalverwerking:
+GS121N0LE-K14,lhana skinny - jeans skinny fit - faded cascade,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0LE-K14,lhana skinny - jeans skinny fit - faded cascade,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0LE-K14,lhana skinny - jeans skinny fit - faded cascade,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0LE-K14,lhana skinny - jeans skinny fit - faded cascade,g-star,denim,None,materiaalverwerking:
+GS121N0LE-K14,lhana skinny - jeans skinny fit - faded cascade,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0PP-C12,judee loose - relaxed fit jeans - faded brilliant blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-C12,judee loose - relaxed fit jeans - faded brilliant blue,g-star,denim,None,materiaalverwerking:
+GS121N09K-K11,arc 3d - jeans skinny fit - blue denim,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N09K-K11,arc 3d - jeans skinny fit - blue denim,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N09K-K11,arc 3d - jeans skinny fit - blue denim,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N09K-K11,arc 3d - jeans skinny fit - blue denim,g-star,denim,None,materiaalverwerking:
+GS121N08Y-K12,midge saddle mid straight - straight leg jeans - medium indigo aged,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N08Y-K12,midge saddle mid straight - straight leg jeans - medium indigo aged,g-star,elastomultiester,8.0,materiaal buitenlaag:
+GS121N08Y-K12,midge saddle mid straight - straight leg jeans - medium indigo aged,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N08Y-K12,midge saddle mid straight - straight leg jeans - medium indigo aged,g-star,denim,None,materiaalverwerking:
+GS121N08Y-K12,midge saddle mid straight - straight leg jeans - medium indigo aged,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0GN-K11,blouse - faded isles blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GN-K11,blouse - faded isles blue,g-star,polyester,50.0,voering:
+GS121E0GN-K11,blouse - faded isles blue,g-star,katoen,50.0,voering:
+GS121T0E6-Q11,modular - jumpsuit - dk black,g-star,viscose,90.0,materiaal buitenlaag:
+GS121T0E6-Q11,modular - jumpsuit - dk black,g-star,polyester,10.0,materiaal buitenlaag:
+GS121T0E6-Q11,modular - jumpsuit - dk black,g-star,satijn,None,materiaalverwerking:
+GS121T0EG-Q11,shirt long sleeve - jumpsuit - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EG-Q11,shirt long sleeve - jumpsuit - dk black,g-star,jersey,None,materiaalverwerking:
+GS121T0EG-Q11,shirt long sleeve - jumpsuit - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0UB-B11,tone on tone - cargobroek - light toggee,g-star,lyocell,100.0,materiaal buitenlaag:
+GS121A0UB-B11,tone on tone - cargobroek - light toggee,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D135-Q11,eyben slim v - t-shirt basic - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0CL-Q11,base - t-shirt basic - black,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D0CL-Q11,base - t-shirt basic - black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D0CL-Q11,base - t-shirt basic - black,g-star,jersey,None,materiaalverwerking:
+GS121T0EY-K11,balloon - jumpsuit - faded seasalt,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EY-K11,balloon - jumpsuit - faded seasalt,g-star,denim,None,materiaalverwerking:
+GS121T0EY-K11,balloon - jumpsuit - faded seasalt,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AZ-K11,washed - t-shirt basic - mid blue double dye,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S044-B11,regular fit - shorts - dk brick,g-star,katoen,97.0,materiaal buitenlaag:
+GS121S044-B11,regular fit - shorts - dk brick,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121S044-B11,regular fit - shorts - dk brick,g-star,polyester,50.0,voering:
+GS121S044-B11,regular fit - shorts - dk brick,g-star,katoen,50.0,voering:
+GS121S044-B11,regular fit - shorts - dk brick,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0PP-C13,judee loose - relaxed fit jeans - vintage peached,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-C13,judee loose - relaxed fit jeans - vintage peached,g-star,denim,None,materiaalverwerking:
+GS121N0PP-C13,judee loose - relaxed fit jeans - vintage peached,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N01X-K12,lynn mid skinny - jeans skinny fit - frakto supertretch,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N01X-K12,lynn mid skinny - jeans skinny fit - frakto supertretch,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121N01X-K12,lynn mid skinny - jeans skinny fit - frakto supertretch,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N01X-K12,lynn mid skinny - jeans skinny fit - frakto supertretch,g-star,denim,None,materiaalverwerking:
+GS121N01X-K12,lynn mid skinny - jeans skinny fit - frakto supertretch,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0EN-A11,kate boyfriend - relaxed fit jeans - paper white,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0EN-A11,kate boyfriend - relaxed fit jeans - paper white,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EN-A11,kate boyfriend - relaxed fit jeans - paper white,g-star,denim,None,materiaalverwerking:
+GS121N0EN-A11,kate boyfriend - relaxed fit jeans - paper white,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0FT-A11,slim pocket - overhemdblouse - brilliant white,g-star,modal,100.0,materiaal buitenlaag:
+GS121N0EY-K11,arc 3d low boyfriend - mom jeans - azure stretch denim authentic faded blue,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0EY-K11,arc 3d low boyfriend - mom jeans - azure stretch denim authentic faded blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EY-K11,arc 3d low boyfriend - mom jeans - azure stretch denim authentic faded blue,g-star,denim,None,materiaalverwerking:
+GS121D12B-K11,eyben slim - t-shirt basic - osaka blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-K11,eyben slim - t-shirt basic - osaka blue,g-star,jersey,None,materiaalverwerking:
+GS121D12B-Q11,eyben slim - t-shirt basic - black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-Q11,eyben slim - t-shirt basic - black,g-star,jersey,None,materiaalverwerking:
+GS121A0U9-B11,kate boyfriend - chino - dk brick,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0U9-B11,kate boyfriend - chino - dk brick,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121A0U9-B11,kate boyfriend - chino - dk brick,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0PP-K12,judee loose - relaxed fit jeans - faded harbor,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-K12,judee loose - relaxed fit jeans - faded harbor,g-star,denim,None,materiaalverwerking:
+GS121D15I-J11,raglan - t-shirt basic - liquid pink,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15I-J11,raglan - t-shirt basic - liquid pink,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0I2-C11,belted short sleeve - jurk - petrol,g-star,viscose,100.0,materiaal buitenlaag:
+GS121C0I2-C11,belted short sleeve - jurk - petrol,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TZ-K11,low - straight leg jeans - vintage blue vapour,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0TZ-K11,low - straight leg jeans - vintage blue vapour,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121C0HI-Q11,sprayed letter loose - jerseyjurk - lt chalk sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HI-Q11,sprayed letter loose - jerseyjurk - lt chalk sprayed letters,g-star,jersey,None,materiaalverwerking:
+GS121C0HI-Q11,sprayed letter loose - jerseyjurk - lt chalk sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14S-A11,constructed loose mock - longsleeve - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14S-A11,constructed loose mock - longsleeve - white,g-star,jersey,None,materiaalverwerking:
+GS121D14S-A11,constructed loose mock - longsleeve - white,g-star,breiwerk,None,materiaalverwerking:
+GS121D14S-A11,constructed loose mock - longsleeve - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14H-K11,nifous - t-shirt basic - mid blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14H-K11,nifous - t-shirt basic - mid blue,g-star,jersey,None,materiaalverwerking:
+GS121D14H-K11,nifous - t-shirt basic - mid blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0BT-C11,lynn mid skinny wmn - jeans skinny fit - dusty grey,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0BT-C11,lynn mid skinny wmn - jeans skinny fit - dusty grey,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0BT-C11,lynn mid skinny wmn - jeans skinny fit - dusty grey,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0BT-C11,lynn mid skinny wmn - jeans skinny fit - dusty grey,g-star,denim,None,materiaalverwerking:
+GS121N0BT-C11,lynn mid skinny wmn - jeans skinny fit - dusty grey,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14K-A11,side buttons relaxed - t-shirt print - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14K-A11,side buttons relaxed - t-shirt print - white,g-star,jersey,None,materiaalverwerking:
+GS121D14K-A11,side buttons relaxed - t-shirt print - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0T9-O11,cropped drawcord - cargobroek - dk fawn,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0T9-O11,cropped drawcord - cargobroek - dk fawn,g-star,canvas,None,materiaalverwerking:
+GS121B077-B11,3d - minirok - dk brick,g-star,katoen,97.0,materiaal buitenlaag:
+GS121B077-B11,3d - minirok - dk brick,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121B077-B11,3d - minirok - dk brick,g-star,denim,None,materiaalverwerking:
+GS121B077-B11,3d - minirok - dk brick,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0U0-K11,3301 flare - bootcut jeans - sun faded summer sky,g-star,katoen,98.0,materiaal buitenlaag:
+GS121N0U0-K11,3301 flare - bootcut jeans - sun faded summer sky,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N042-K11,midge mid bootcut - bootcut jeans - neutro stretch denim,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N042-K11,midge mid bootcut - bootcut jeans - neutro stretch denim,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N042-K11,midge mid bootcut - bootcut jeans - neutro stretch denim,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N042-K11,midge mid bootcut - bootcut jeans - neutro stretch denim,g-star,denim,None,materiaalverwerking:
+GS121N042-K11,midge mid bootcut - bootcut jeans - neutro stretch denim,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D143-N11,nifous - t-shirt basic - wild olive,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D143-N11,nifous - t-shirt basic - wild olive,g-star,jersey,None,materiaalverwerking:
+GS121T0EH-K11,bowey loose shorttall - tuinbroek - waterspouts,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EH-K11,bowey loose shorttall - tuinbroek - waterspouts,g-star,denim,None,materiaalverwerking:
+GS121D143-K11,nifous - t-shirt basic - plein air,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D143-K11,nifous - t-shirt basic - plein air,g-star,jersey,None,materiaalverwerking:
+GS121G0AD-K11,arc jacket short sleeve - spijkerjas - vintage electric blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D131-Q11,slim - poloshirt - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D131-Q11,slim - poloshirt - dk black,g-star,rib,None,materiaalverwerking:
+GS121D131-Q11,slim - poloshirt - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0EJ-K11,bowey carpenter loose overall - tuinbroek - faded indigo,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EJ-K11,bowey carpenter loose overall - tuinbroek - faded indigo,g-star,denim,None,materiaalverwerking:
+GS121D12B-J12,eyben slim - t-shirt basic - pink peacock,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-J12,eyben slim - t-shirt basic - pink peacock,g-star,jersey,None,materiaalverwerking:
+GS121D12B-J12,eyben slim - t-shirt basic - pink peacock,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06H-B11,biker - spijkerjas - vintage khaki,g-star,katoen,95.0,materiaal buitenlaag:
+GS121U06H-B11,biker - spijkerjas - vintage khaki,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121U06H-B11,biker - spijkerjas - vintage khaki,g-star,polyester,96.0,voering:
+GS121U06H-B11,biker - spijkerjas - vintage khaki,g-star,elastaan,4.0,voering:
+GS121U06H-B11,biker - spijkerjas - vintage khaki,g-star,denim,None,materiaalverwerking:
+GS121U05Q-O11,packable light weight - jas - turf,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U05Q-O11,packable light weight - jas - turf,g-star,polyester,100.0,materiaal vulling:
+GS121U05Q-O11,packable light weight - jas - turf,g-star,polyester,100.0,voering:
+GS121U05Q-O11,packable light weight - jas - turf,g-star,licht gevoerd,None,voeringdikte:
+GS121U05Q-O11,packable light weight - jas - turf,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0OW-K14,3301 - jeans skinny fit - sun faded bluejay,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0OW-K14,3301 - jeans skinny fit - sun faded bluejay,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121N0OW-K14,3301 - jeans skinny fit - sun faded bluejay,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0OW-K14,3301 - jeans skinny fit - sun faded bluejay,g-star,denim,None,materiaalverwerking:
+GS121C0HF-K11,soft - spijkerjurk - faded whirlpool,g-star,lyocell,100.0,materiaal buitenlaag:
+GS121C0HF-K11,soft - spijkerjurk - faded whirlpool,g-star,denim,None,materiaalverwerking:
+GS121C0HF-K11,soft - spijkerjurk - faded whirlpool,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0EN-Q11,fluid strap - jumpsuit - black,g-star,viscose,90.0,materiaal buitenlaag:
+GS121T0EN-Q11,fluid strap - jumpsuit - black,g-star,polyester,10.0,materiaal buitenlaag:
+GS121T0EN-Q11,fluid strap - jumpsuit - black,g-star,polyester,100.0,materiaal buitenlaag onderste deel:
+GS121T0EN-Q11,fluid strap - jumpsuit - black,g-star,polyester,100.0,voering:
+GS121T0EN-Q11,fluid strap - jumpsuit - black,g-star,denim,None,materiaalverwerking:
+GS121T0EN-Q11,fluid strap - jumpsuit - black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121S03Z-K11,viktoria bermuda - jeansshort - sun faded blue cape,g-star,katoen,73.0,materiaal buitenlaag:
+GS121S03Z-K11,viktoria bermuda - jeansshort - sun faded blue cape,g-star,acetaat,15.0,materiaal buitenlaag:
+GS121S03Z-K11,viktoria bermuda - jeansshort - sun faded blue cape,g-star,lyocell,12.0,materiaal buitenlaag:
+GS121D14P-A11,seam detail stripe loose - t-shirt print - lt chalk osaka blue stripe,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14P-A11,seam detail stripe loose - t-shirt print - lt chalk osaka blue stripe,g-star,jersey,None,materiaalverwerking:
+GS121D14P-A11,seam detail stripe loose - t-shirt print - lt chalk osaka blue stripe,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13T-O11,slim - longsleeve - dark port red lace wave,g-star,katoen,60.0,materiaal buitenlaag:
+GS121D13T-O11,slim - longsleeve - dark port red lace wave,g-star,polyester,40.0,materiaal buitenlaag:
+GS121D13T-O11,slim - longsleeve - dark port red lace wave,g-star,jersey,None,materiaalverwerking:
+GS121N0G5-K15,kate boyfriend - mom jeans - stratos,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0G5-K15,kate boyfriend - mom jeans - stratos,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0G5-K15,kate boyfriend - mom jeans - stratos,g-star,denim,None,materiaalverwerking:
+GS121S03V-M11,loose - jeansshort - lt rock gd,g-star,katoen,97.0,materiaal buitenlaag:
+GS121S03V-M11,loose - jeansshort - lt rock gd,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121S03V-M11,loose - jeansshort - lt rock gd,g-star,denim,None,materiaalverwerking:
+GS121D12B-G11,eyben slim - t-shirt basic - baron,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-G11,eyben slim - t-shirt basic - baron,g-star,jersey,None,materiaalverwerking:
+GS121B06N-Q11,viktoria long - maxirok - worn in black obsidian,g-star,katoen,100.0,materiaal buitenlaag:
+GS121B06N-Q11,viktoria long - maxirok - worn in black obsidian,g-star,denim,None,materiaalverwerking:
+GS121D15H-K11,asymmetrical zip - top - plein air,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15H-K11,asymmetrical zip - top - plein air,g-star,jersey,None,materiaalverwerking:
+GS121D15H-K11,asymmetrical zip - top - plein air,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15F-K11,rolled up sleeve boyfriend - t-shirt basic - plein air,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15F-K11,rolled up sleeve boyfriend - t-shirt basic - plein air,g-star,jersey,None,materiaalverwerking:
+GS121D15F-K11,rolled up sleeve boyfriend - t-shirt basic - plein air,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13V-A11,slim rib keyhole - trui - chalk,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D13V-A11,slim rib keyhole - trui - chalk,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121D13V-A11,slim rib keyhole - trui - chalk,g-star,rib,None,materiaalverwerking:
+GS121D13V-A11,slim rib keyhole - trui - chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0FD-K12,slim western - overhemdblouse - beached faded seasalt,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0FD-K12,slim western - overhemdblouse - beached faded seasalt,g-star,denim,None,materiaalverwerking:
+GS121E0FD-K12,slim western - overhemdblouse - beached faded seasalt,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06E-Q11,biker - sweater met rits - dk black,g-star,katoen,83.0,materiaal buitenlaag:
+GS121U06E-Q11,biker - sweater met rits - dk black,g-star,polyester,17.0,materiaal buitenlaag:
+GS121U06E-Q11,biker - sweater met rits - dk black,g-star,sweatstof,None,materiaalverwerking:
+GS121N0TH-K12,3301 flare - bootcut jeans - faded icy blue,g-star,katoen,89.0,materiaal buitenlaag:
+GS121N0TH-K12,3301 flare - bootcut jeans - faded icy blue,g-star,polyester,9.0,materiaal buitenlaag:
+GS121N0TH-K12,3301 flare - bootcut jeans - faded icy blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0TH-K12,3301 flare - bootcut jeans - faded icy blue,g-star,denim,None,materiaalverwerking:
+GS121N0TH-K12,3301 flare - bootcut jeans - faded icy blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D12B-K13,eyben slim - t-shirt basic - racing blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-K13,eyben slim - t-shirt basic - racing blue,g-star,jersey,None,materiaalverwerking:
+GS121D12B-K13,eyben slim - t-shirt basic - racing blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0RX-K11,judee - relaxed fit jeans - sun faded piscina blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0RX-K11,judee - relaxed fit jeans - sun faded piscina blue,g-star,denim,None,materiaalverwerking:
+GS121N0RX-K11,judee - relaxed fit jeans - sun faded piscina blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0UA-M11,pocket - cargobroek - ensis green,g-star,polyester,61.0,materiaal buitenlaag:
+GS121A0UA-M11,pocket - cargobroek - ensis green,g-star,elastomultiester,39.0,materiaal buitenlaag:
+GS121D14H-A11,nifous - t-shirt basic - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14H-A11,nifous - t-shirt basic - white,g-star,jersey,None,materiaalverwerking:
+GS121G0CQ-K11,short - blazer - salute,g-star,viscose,92.0,materiaal buitenlaag:
+GS121G0CQ-K11,short - blazer - salute,g-star,polyester,8.0,materiaal buitenlaag:
+GS121G0CQ-K11,short - blazer - salute,g-star,polyester,100.0,voering:
+GS121E0FD-K11,slim western - overhemdblouse - sun faded blue mist,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0FD-K11,slim western - overhemdblouse - sun faded blue mist,g-star,denim,None,materiaalverwerking:
+GS121N0QY-K12,strace straight - straight leg jeans - sun faded niagara,g-star,katoen,98.0,materiaal buitenlaag:
+GS121N0QY-K12,strace straight - straight leg jeans - sun faded niagara,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0QY-K12,strace straight - straight leg jeans - sun faded niagara,g-star,denim,None,materiaalverwerking:
+GS121D15H-A11,asymmetrical zip - top - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15H-A11,asymmetrical zip - top - white,g-star,jersey,None,materiaalverwerking:
+GS121D15I-A11,raglan - t-shirt basic - milk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15I-A11,raglan - t-shirt basic - milk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TH-K11,3301 flare - bootcut jeans - worn in icy blue,g-star,katoen,89.0,materiaal buitenlaag:
+GS121N0TH-K11,3301 flare - bootcut jeans - worn in icy blue,g-star,polyester,9.0,materiaal buitenlaag:
+GS121N0TH-K11,3301 flare - bootcut jeans - worn in icy blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0TH-K11,3301 flare - bootcut jeans - worn in icy blue,g-star,denim,None,materiaalverwerking:
+GS121N0TH-K11,3301 flare - bootcut jeans - worn in icy blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15F-C11,rolled up sleeve boyfriend - t-shirt basic - asfalt,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15F-C11,rolled up sleeve boyfriend - t-shirt basic - asfalt,g-star,jersey,None,materiaalverwerking:
+GS121D15F-C11,rolled up sleeve boyfriend - t-shirt basic - asfalt,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121B076-K11,viktoria - jeansrok - sun faded blue cape,g-star,katoen,73.0,materiaal buitenlaag:
+GS121B076-K11,viktoria - jeansrok - sun faded blue cape,g-star,acetaat,15.0,materiaal buitenlaag:
+GS121B076-K11,viktoria - jeansrok - sun faded blue cape,g-star,lyocell,12.0,materiaal buitenlaag:
+GS121B076-K11,viktoria - jeansrok - sun faded blue cape,g-star,denim,None,materiaalverwerking:
+GS121B076-K11,viktoria - jeansrok - sun faded blue cape,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0CW-K15,3301 skinny - jeans skinny fit - dark aged,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0CW-K15,3301 skinny - jeans skinny fit - dark aged,g-star,elastaan,8.0,materiaal buitenlaag:
+GS121N0CW-K15,3301 skinny - jeans skinny fit - dark aged,g-star,denim,None,materiaalverwerking:
+GS121E0FE-K11,slim western long sleeve - overhemdblouse - faded noosa blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0FE-K11,slim western long sleeve - overhemdblouse - faded noosa blue,g-star,denim,None,materiaalverwerking:
+GS121A0TM-M11,dungaree - jurk - shamrock,g-star,viscose,90.0,materiaal buitenlaag:
+GS121A0TM-M11,dungaree - jurk - shamrock,g-star,polyester,10.0,materiaal buitenlaag:
+GS121A0TM-M11,dungaree - jurk - shamrock,g-star,viscose,90.0,voering:
+GS121A0TM-M11,dungaree - jurk - shamrock,g-star,polyester,10.0,voering:
+GS121E0GK-K11,pj - overhemdblouse - faded indigo ripstop,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GK-K11,pj - overhemdblouse - faded indigo ripstop,g-star,denim,None,materiaalverwerking:
+GS121E0GK-K11,pj - overhemdblouse - faded indigo ripstop,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15N-C11,t-shirt basic - petrol gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S041-C11,raw edge - jeansshort - worn in eolith grey,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S041-C11,raw edge - jeansshort - worn in eolith grey,g-star,denim,None,materiaalverwerking:
+GS121E0GB-K11,relaxed staq - overhemdblouse - faded seasalt,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GB-K11,relaxed staq - overhemdblouse - faded seasalt,g-star,denim,None,materiaalverwerking:
+GS121E0GB-K11,relaxed staq - overhemdblouse - faded seasalt,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0FI-Q11,3301 skinny - jeans skinny fit - worn in coal,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0FI-Q11,3301 skinny - jeans skinny fit - worn in coal,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0FI-Q11,3301 skinny - jeans skinny fit - worn in coal,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0FI-Q11,3301 skinny - jeans skinny fit - worn in coal,g-star,denim,None,materiaalverwerking:
+GS121N0FI-Q11,3301 skinny - jeans skinny fit - worn in coal,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D12B-I11,eyben slim - t-shirt basic - amann,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-I11,eyben slim - t-shirt basic - amann,g-star,jersey,None,materiaalverwerking:
+GS121D12B-I11,eyben slim - t-shirt basic - amann,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14M-K11,overdyed front seam - t-shirt basic - amann gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14M-K11,overdyed front seam - t-shirt basic - amann gd,g-star,jersey,None,materiaalverwerking:
+GS121U073-C11,officer 3.0 - lichte jas - petrol,g-star,viscose,90.0,materiaal buitenlaag:
+GS121U073-C11,officer 3.0 - lichte jas - petrol,g-star,polyester,10.0,materiaal buitenlaag:
+GS121N0RJ-Q11,judee loose - relaxed fit jeans - pitch black,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0RJ-Q11,judee loose - relaxed fit jeans - pitch black,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0RJ-Q11,judee loose - relaxed fit jeans - pitch black,g-star,denim,None,materiaalverwerking:
+GS121D150-M11,keyhole slim - longsleeve - wild olive,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D150-M11,keyhole slim - longsleeve - wild olive,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D150-M11,keyhole slim - longsleeve - wild olive,g-star,jersey,None,materiaalverwerking:
+GS121D150-M11,keyhole slim - longsleeve - wild olive,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121G0CK-K11,relaxed jacket - spijkerjas - dark blue denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121G0CK-K11,relaxed jacket - spijkerjas - dark blue denim,g-star,niet gevoerd,None,voeringdikte:
+GS121G0CK-K11,relaxed jacket - spijkerjas - dark blue denim,g-star,denim,None,materiaalverwerking:
+GS121J0CW-K12,premium core 20 hooded - hoodie - plein air,g-star,katoen,55.0,materiaal buitenlaag:
+GS121J0CW-K12,premium core 20 hooded - hoodie - plein air,g-star,polyester,45.0,materiaal buitenlaag:
+GS121J0CW-K12,premium core 20 hooded - hoodie - plein air,g-star,sweatstof,None,materiaalverwerking:
+GS121J0CW-K12,premium core 20 hooded - hoodie - plein air,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0ST-K11,strace cropped - straight leg jeans - sun faded poolside blue,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0ST-K11,strace cropped - straight leg jeans - sun faded poolside blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0ST-K11,strace cropped - straight leg jeans - sun faded poolside blue,g-star,katoen,99.0,materiaal buitenlaag achterkant:
+GS121N0ST-K11,strace cropped - straight leg jeans - sun faded poolside blue,g-star,elastaan,1.0,materiaal buitenlaag achterkant:
+GS121N0ST-K11,strace cropped - straight leg jeans - sun faded poolside blue,g-star,denim,None,materiaalverwerking:
+GS121N0TD-K12,lhana - jeans skinny fit - sun faded summer sky,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0TD-K12,lhana - jeans skinny fit - sun faded summer sky,g-star,elastomultiester,4.0,materiaal buitenlaag:
+GS121N0TD-K12,lhana - jeans skinny fit - sun faded summer sky,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0TD-K12,lhana - jeans skinny fit - sun faded summer sky,g-star,denim,None,materiaalverwerking:
+GS121N0TD-K12,lhana - jeans skinny fit - sun faded summer sky,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DJ-A11,nifous - sweater - lt chalk,g-star,katoen,58.0,materiaal buitenlaag:
+GS121J0DJ-A11,nifous - sweater - lt chalk,g-star,polyester,42.0,materiaal buitenlaag:
+GS121J0DJ-A11,nifous - sweater - lt chalk,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DJ-A11,nifous - sweater - lt chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15E-A11,back snap slim cropped - top - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15E-A11,back snap slim cropped - top - white,g-star,jersey,None,materiaalverwerking:
+GS121D15E-A11,back snap slim cropped - top - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14M-B11,overdyed front seam - t-shirt basic - dk brick gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14M-B11,overdyed front seam - t-shirt basic - dk brick gd,g-star,jersey,None,materiaalverwerking:
+GS121D14M-B11,overdyed front seam - t-shirt basic - dk brick gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D155-B11,micro placket slim - t-shirt basic - dk brick,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D155-B11,micro placket slim - t-shirt basic - dk brick,g-star,jersey,None,materiaalverwerking:
+GS121D155-B11,micro placket slim - t-shirt basic - dk brick,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0NS-Q11,3301 flare - bootcut jeans - worn in black vortex,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0NS-Q11,3301 flare - bootcut jeans - worn in black vortex,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0NS-Q11,3301 flare - bootcut jeans - worn in black vortex,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0NS-Q11,3301 flare - bootcut jeans - worn in black vortex,g-star,denim,None,materiaalverwerking:
+GS121C0H8-C11,mechanics dress - spijkerjurk - worn in nighttime sky,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0H8-C11,mechanics dress - spijkerjurk - worn in nighttime sky,g-star,denim,None,materiaalverwerking:
+GS121T0EX-B11,army short sleeve - jumpsuit - vintage khaki,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EX-B11,army short sleeve - jumpsuit - vintage khaki,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14B-O11,slim - longsleeve - brick,g-star,katoen,98.0,materiaal buitenlaag:
+GS121D14B-O11,slim - longsleeve - brick,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121D14B-O11,slim - longsleeve - brick,g-star,rib,None,materiaalverwerking:
+GS121D153-A11,horizontal seam loose - t-shirt basic - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13J-J11,old skool logo - t-shirt print - mushroom,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13J-J11,old skool logo - t-shirt print - mushroom,g-star,jersey,None,materiaalverwerking:
+GS121D13J-J11,old skool logo - t-shirt print - mushroom,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121S047-B11,shorts - light toggee gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S047-B11,shorts - light toggee gd,g-star,polyester,65.0,voering:
+GS121S047-B11,shorts - light toggee gd,g-star,katoen,35.0,voering:
+GS121S047-B11,shorts - light toggee gd,g-star,rib,None,materiaalverwerking:
+GS121S047-B11,shorts - light toggee gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TX-M11,cargo 3d boyfriend - cargobroek - ensis green,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0TX-M11,cargo 3d boyfriend - cargobroek - ensis green,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121S043-K11,raw edge - jeansshort - beached faded clifton blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S043-K11,raw edge - jeansshort - beached faded clifton blue,g-star,denim,None,materiaalverwerking:
+GS121D14F-A11,g-script baby brother - t-shirt basic - chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14F-A11,g-script baby brother - t-shirt basic - chalk,g-star,jersey,None,materiaalverwerking:
+GS121D14F-A11,g-script baby brother - t-shirt basic - chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0F5-B11,wrap - jumpsuit - dk brick gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0F5-B11,wrap - jumpsuit - dk brick gd,g-star,denim,None,materiaalverwerking:
+GS121T0F5-B11,wrap - jumpsuit - dk brick gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0G7-A11,oversized boyfrrtiend - overhemdblouse - white,g-star,katoen,69.0,materiaal buitenlaag:
+GS121E0G7-A11,oversized boyfrrtiend - overhemdblouse - white,g-star,polyester,31.0,materiaal buitenlaag:
+GS121E0G7-A11,oversized boyfrrtiend - overhemdblouse - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0H1-K11,modular shirt dress long sleeve - spijkerjurk - faded everglade,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0H1-K11,modular shirt dress long sleeve - spijkerjurk - faded everglade,g-star,denim,None,materiaalverwerking:
+GS121D142-A11,cropped mini slim - t-shirt basic - white,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D142-A11,cropped mini slim - t-shirt basic - white,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D142-A11,cropped mini slim - t-shirt basic - white,g-star,jersey,None,materiaalverwerking:
+GS121D13U-A11,faux embro loose regular - t-shirt print - lt chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13U-A11,faux embro loose regular - t-shirt print - lt chalk,g-star,jersey,None,materiaalverwerking:
+GS121D148-Q11,script shiny - t-shirt print - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D148-Q11,script shiny - t-shirt print - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D148-Q11,script shiny - t-shirt print - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0FC-C11,long shirt long sleeve - blousejurk - cloack gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0FC-C11,long shirt long sleeve - blousejurk - cloack gd,g-star,ribfluweel,None,materiaalverwerking:
+GS121N0S6-K11,strace straight - straight leg jeans - blue clay,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0S6-K11,strace straight - straight leg jeans - blue clay,g-star,elastomultiester,4.0,materiaal buitenlaag:
+GS121N0S6-K11,strace straight - straight leg jeans - blue clay,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0S6-K11,strace straight - straight leg jeans - blue clay,g-star,denim,None,materiaalverwerking:
+GS121E0FS-K11,cropped pocket - overhemdblouse - osaka blue,g-star,modal,100.0,materiaal buitenlaag:
+GS121E0FS-K11,cropped pocket - overhemdblouse - osaka blue,g-star,modal,100.0,voering:
+GS121E0FS-K11,cropped pocket - overhemdblouse - osaka blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D12B-C12,eyben slim - t-shirt basic - asfalt,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12B-C12,eyben slim - t-shirt basic - asfalt,g-star,jersey,None,materiaalverwerking:
+GS121D12B-C12,eyben slim - t-shirt basic - asfalt,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SD-K11,ace 2.0 biker - slim fit jeans - worn in blizzard,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0SD-K11,ace 2.0 biker - slim fit jeans - worn in blizzard,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0SD-K11,ace 2.0 biker - slim fit jeans - worn in blizzard,g-star,denim,None,materiaalverwerking:
+GS121N0TN-K11,viktoria high - straight leg jeans - beached faded clifton blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DG-B11,sweater - dk brick gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HJ-K11,relaxed drawcord - spijkerjurk - faded thames,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HJ-K11,relaxed drawcord - spijkerjurk - faded thames,g-star,denim,None,materiaalverwerking:
+GS121C0HJ-K11,relaxed drawcord - spijkerjurk - faded thames,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0U9-K11,skater loose - relaxed fit jeans - sun faded blue cape,g-star,katoen,73.0,materiaal buitenlaag:
+GS121N0U9-K11,skater loose - relaxed fit jeans - sun faded blue cape,g-star,acetaat,15.0,materiaal buitenlaag:
+GS121N0U9-K11,skater loose - relaxed fit jeans - sun faded blue cape,g-star,lyocell,12.0,materiaal buitenlaag:
+GS121N0U9-K11,skater loose - relaxed fit jeans - sun faded blue cape,g-star,denim,None,materiaalverwerking:
+GS121N0U9-K11,skater loose - relaxed fit jeans - sun faded blue cape,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0GC-Q11,script - t-shirt basic - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GC-Q11,script - t-shirt basic - dk black,g-star,jersey,None,materiaalverwerking:
+GS121E0GC-Q11,script - t-shirt basic - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U066-T11,slim - lichte jas - shadow htr,g-star,katoen,99.0,materiaal buitenlaag:
+GS121U066-T11,slim - lichte jas - shadow htr,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121U066-T11,slim - lichte jas - shadow htr,g-star,polyester,100.0,voering:
+GS121U066-T11,slim - lichte jas - shadow htr,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14M-Q11,overdyed front seam - t-shirt basic - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14M-Q11,overdyed front seam - t-shirt basic - dk black gd,g-star,jersey,None,materiaalverwerking:
+GS121C0F6-K11,boxy - spijkerjurk - faded harbor,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0F6-K11,boxy - spijkerjurk - faded harbor,g-star,denim,None,materiaalverwerking:
+GS121C0F6-K11,boxy - spijkerjurk - faded harbor,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13Z-A11,slim long sleeve - longsleeve - chalk,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D13Z-A11,slim long sleeve - longsleeve - chalk,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121D13Z-A11,slim long sleeve - longsleeve - chalk,g-star,rib,None,materiaalverwerking:
+GS121D13Z-A11,slim long sleeve - longsleeve - chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06M-Q11,chisel a-line field - lichte jas - dk black,g-star,polyester,50.0,materiaal buitenlaag:
+GS121U06M-Q11,chisel a-line field - lichte jas - dk black,g-star,wol,50.0,materiaal buitenlaag:
+GS121U06M-Q11,chisel a-line field - lichte jas - dk black,g-star,polyester,100.0,voering:
+GS121U06M-Q11,chisel a-line field - lichte jas - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0QK-Q12,judee - relaxed fit jeans - worn in black smoke ripped,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0QK-Q12,judee - relaxed fit jeans - worn in black smoke ripped,g-star,denim,None,materiaalverwerking:
+GS121A0U3-T11,3d boyfriend - cargobroek - asfalt carbon ao,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0U3-T11,3d boyfriend - cargobroek - asfalt carbon ao,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121A0U3-T11,3d boyfriend - cargobroek - asfalt carbon ao,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121S03W-O11,paperbag - shorts - coriander,g-star,viscose,90.0,materiaal buitenlaag:
+GS121S03W-O11,paperbag - shorts - coriander,g-star,polyester,10.0,materiaal buitenlaag:
+GS121I0AW-B11,moto slim - trui - sandstorm,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0AW-B11,moto slim - trui - sandstorm,g-star,breiwerk,None,materiaalverwerking:
+GS121I0AW-B11,moto slim - trui - sandstorm,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0F0-J11,straight - tuinbroek - linen gd,g-star,katoen,97.0,materiaal buitenlaag:
+GS121T0F0-J11,straight - tuinbroek - linen gd,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121T0F0-J11,straight - tuinbroek - linen gd,g-star,denim,None,materiaalverwerking:
+GS121T0F0-J11,straight - tuinbroek - linen gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0HS-K11,balloon loose - jurk - amann marble gd,g-star,katoen,96.0,materiaal buitenlaag:
+GS121C0HS-K11,balloon loose - jurk - amann marble gd,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121C0HS-K11,balloon loose - jurk - amann marble gd,g-star,sweatstof,None,materiaalverwerking:
+GS121C0HS-K11,balloon loose - jurk - amann marble gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0ES-K11,high overall - jumpsuit - faded neptune blue,g-star,katoen,92.0,materiaal buitenlaag:
+GS121T0ES-K11,high overall - jumpsuit - faded neptune blue,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121T0ES-K11,high overall - jumpsuit - faded neptune blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121T0ES-K11,high overall - jumpsuit - faded neptune blue,g-star,denim,None,materiaalverwerking:
+GS121T0ES-K11,high overall - jumpsuit - faded neptune blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0G1-A11,boxy - overhemdblouse - white,g-star,katoen,69.0,materiaal buitenlaag:
+GS121E0G1-A11,boxy - overhemdblouse - white,g-star,polyester,31.0,materiaal buitenlaag:
+GS121E0G1-A11,boxy - overhemdblouse - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0GI-K11,pocket boyfriend - overhemdblouse - faze blue,g-star,katoen,69.0,materiaal buitenlaag:
+GS121E0GI-K11,pocket boyfriend - overhemdblouse - faze blue,g-star,polyester,31.0,materiaal buitenlaag:
+GS121E0GI-K11,pocket boyfriend - overhemdblouse - faze blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TV-Q11,dungaree - tuinbroek - dk black,g-star,katoen,95.0,materiaal buitenlaag:
+GS121A0TV-Q11,dungaree - tuinbroek - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS181R001-Q11,raw 3er pack stretch einfarbig - slip - schwarz,g-star,katoen,95.0,materiaal buitenlaag:
+GS181R001-Q11,raw 3er pack stretch einfarbig - slip - schwarz,g-star,elastaan,5.0,materiaal buitenlaag:
+GS181R001-Q11,raw 3er pack stretch einfarbig - slip - schwarz,g-star,jersey,None,materiaalverwerking:
+GS122O1M8-A11,boombox cartoon loose - t-shirt print - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS122O1M8-A11,boombox cartoon loose - t-shirt print - white,g-star,jersey,None,materiaalverwerking:
+GS121001T-Q11,regular elwood unisex - relaxed fit jeans - worn in nitrous cobler,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001T-Q11,regular elwood unisex - relaxed fit jeans - worn in nitrous cobler,g-star,denim,None,materiaalverwerking:
+GS121J0CW-J14,premium core 20 hooded - hoodie - linen,g-star,katoen,55.0,materiaal buitenlaag:
+GS121J0CW-J14,premium core 20 hooded - hoodie - linen,g-star,polyester,45.0,materiaal buitenlaag:
+GS121J0CW-J14,premium core 20 hooded - hoodie - linen,g-star,sweatstof,None,materiaalverwerking:
+GS121E0GO-C11,washed - top - petrol double dye,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TW-A11,bowey 3d carpenter - relaxed fit jeans - faded chalkstone gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TW-A11,bowey 3d carpenter - relaxed fit jeans - faded chalkstone gd,g-star,denim,None,materiaalverwerking:
+GS121N0TW-A11,bowey 3d carpenter - relaxed fit jeans - faded chalkstone gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0RN-T11,viktoria - straight leg jeans - westpoint khaki sandstorm gd,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0RN-T11,viktoria - straight leg jeans - westpoint khaki sandstorm gd,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0RN-T11,viktoria - straight leg jeans - westpoint khaki sandstorm gd,g-star,denim,None,materiaalverwerking:
+GS121N0RN-T11,viktoria - straight leg jeans - westpoint khaki sandstorm gd,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13V-Q11,slim rib keyhole - trui - dk black,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D13V-Q11,slim rib keyhole - trui - dk black,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121D13V-Q11,slim rib keyhole - trui - dk black,g-star,rib,None,materiaalverwerking:
+GS121D13V-Q11,slim rib keyhole - trui - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AK-B11,heavy knitted loose polo - trui - sandstorm,g-star,wol,55.0,materiaal buitenlaag:
+GS121I0AK-B11,heavy knitted loose polo - trui - sandstorm,g-star,polyester,20.0,materiaal buitenlaag:
+GS121I0AK-B11,heavy knitted loose polo - trui - sandstorm,g-star,katoen,20.0,materiaal buitenlaag:
+GS121I0AK-B11,heavy knitted loose polo - trui - sandstorm,g-star,andere vezels,5.0,materiaal buitenlaag:
+GS121I0AK-B11,heavy knitted loose polo - trui - sandstorm,g-star,breiwerk,None,materiaalverwerking:
+GS121D14M-J11,overdyed front seam - t-shirt basic - liquid pink gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14M-J11,overdyed front seam - t-shirt basic - liquid pink gd,g-star,jersey,None,materiaalverwerking:
+GS121D14D-A11,center logo - t-shirt print - chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14D-A11,center logo - t-shirt print - chalk,g-star,jersey,None,materiaalverwerking:
+GS121D14D-A11,center logo - t-shirt print - chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TY-K11,g-low - straight leg jeans - antique faded pioneer,g-star,katoen,100.0,materiaal buitenlaag:
+GS122E0P2-M11,cropped drawcord - cargobroek - shadow olive,g-star,katoen,100.0,materiaal buitenlaag:
+GS122E0P2-M11,cropped drawcord - cargobroek - shadow olive,g-star,canvas,None,materiaalverwerking:
+GS122E0P2-M11,cropped drawcord - cargobroek - shadow olive,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SE-Q11,bowey boyfriend - relaxed fit jeans - black obsidian,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SE-Q11,bowey boyfriend - relaxed fit jeans - black obsidian,g-star,denim,None,materiaalverwerking:
+GS121D14J-T11,t-shirt print - light toggee sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14J-T11,t-shirt print - light toggee sprayed letters,g-star,jersey,None,materiaalverwerking:
+GS121D14J-T11,t-shirt print - light toggee sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0F1-I11,boyfriend - overhemdblouse - dk grape,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0AR-K11,core turtle - trui - osaka blue,g-star,wol,100.0,materiaal buitenlaag:
+GS121I0AR-K11,core turtle - trui - osaka blue,g-star,breiwerk,None,materiaalverwerking:
+GS121C0HU-K11,macro balloon - spijkerjurk - antique faded thames,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HU-K11,macro balloon - spijkerjurk - antique faded thames,g-star,denim,None,materiaalverwerking:
+GS121C0HU-K11,macro balloon - spijkerjurk - antique faded thames,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D12B-N11,eyben slim - t-shirt basic - shamrock,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15C-K11,slim - top - mid blue,g-star,katoen,94.0,materiaal buitenlaag:
+GS121D15C-K11,slim - top - mid blue,g-star,elastaan,6.0,materiaal buitenlaag:
+GS121D15C-K11,slim - top - mid blue,g-star,rib,None,materiaalverwerking:
+GS121D15C-K11,slim - top - mid blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TT-K11,skinny cargo 2.0 - cargobroek - osaka blue,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0TT-K11,skinny cargo 2.0 - cargobroek - osaka blue,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121A0TT-K11,skinny cargo 2.0 - cargobroek - osaka blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0U6-M11,balloon cargo - cargobroek - wild olive gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0U6-M11,balloon cargo - cargobroek - wild olive gd,g-star,rib,None,materiaalverwerking:
+GS121A0U6-M11,balloon cargo - cargobroek - wild olive gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AJ-T11,boxy mock - trui - shadow htr,g-star,katoen,95.0,materiaal buitenlaag:
+GS121I0AJ-T11,boxy mock - trui - shadow htr,g-star,kasjmier,5.0,materiaal buitenlaag:
+GS121I0AJ-T11,boxy mock - trui - shadow htr,g-star,breiwerk,None,materiaalverwerking:
+GS121N0R0-K13,viktoria high straight - straight leg jeans - vintage olympic blue,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0R0-K13,viktoria high straight - straight leg jeans - vintage olympic blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0TX-K11,judee - relaxed fit jeans - faded false bay destroyed,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TX-K11,judee - relaxed fit jeans - faded false bay destroyed,g-star,denim,None,materiaalverwerking:
+GS121N0TX-K11,judee - relaxed fit jeans - faded false bay destroyed,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06O-Q11,quilted loose sleeve - bomberjacks - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06O-Q11,quilted loose sleeve - bomberjacks - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U06O-Q11,quilted loose sleeve - bomberjacks - dk black,g-star,polyester,100.0,voering:
+GS121U06O-Q11,quilted loose sleeve - bomberjacks - dk black,g-star,rib,None,materiaalverwerking:
+GS121U06O-Q11,quilted loose sleeve - bomberjacks - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0D9-Q11,g-script oversized hooded - hoodie - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0D9-Q11,g-script oversized hooded - hoodie - dk black,g-star,sweatstof,None,materiaalverwerking:
+GS121J0D9-Q11,g-script oversized hooded - hoodie - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121S042-C11,type 96 loose - jeansshort - faded scoria grey,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S042-C11,type 96 loose - jeansshort - faded scoria grey,g-star,denim,None,materiaalverwerking:
+GS121U071-N11,padded - bomberjacks - vintage khaki,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U071-N11,padded - bomberjacks - vintage khaki,g-star,polyester,100.0,materiaal vulling:
+GS121U071-N11,padded - bomberjacks - vintage khaki,g-star,polyester,100.0,voering:
+GS121U05Q-Q11,packable light weight - jas - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U05Q-Q11,packable light weight - jas - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U05Q-Q11,packable light weight - jas - dk black,g-star,polyester,100.0,voering:
+GS121U05Q-Q11,packable light weight - jas - dk black,g-star,licht gevoerd,None,voeringdikte:
+GS121U05Q-Q11,packable light weight - jas - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D12V-Q11,front seam - t-shirt basic - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12V-Q11,front seam - t-shirt basic - dk black,g-star,jersey,None,materiaalverwerking:
+GS121N0PP-K16,judee loose - relaxed fit jeans - antique faded ripped fjord,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-K16,judee loose - relaxed fit jeans - antique faded ripped fjord,g-star,denim,None,materiaalverwerking:
+GS121N0PP-K16,judee loose - relaxed fit jeans - antique faded ripped fjord,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0T6-O11,judee biker low waist - relaxed fit jeans - worn in ignition destroyed,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0T6-O11,judee biker low waist - relaxed fit jeans - worn in ignition destroyed,g-star,denim,None,materiaalverwerking:
+GS121N0UB-A11,lhana - jeans skinny fit - paper white gd,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0UB-A11,lhana - jeans skinny fit - paper white gd,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0UB-A11,lhana - jeans skinny fit - paper white gd,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0UB-A11,lhana - jeans skinny fit - paper white gd,g-star,polyester,65.0,voering:
+GS121N0UB-A11,lhana - jeans skinny fit - paper white gd,g-star,katoen,35.0,voering:
+GS121N0UB-A11,lhana - jeans skinny fit - paper white gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15A-Q11,v neck - longsleeve - dk black,g-star,katoen,94.0,materiaal buitenlaag:
+GS121D15A-Q11,v neck - longsleeve - dk black,g-star,elastaan,6.0,materiaal buitenlaag:
+GS121D13Y-B11,saddle sleeve boxy - t-shirt basic - sandstorm,g-star,viscose,48.0,materiaal buitenlaag:
+GS121D13Y-B11,saddle sleeve boxy - t-shirt basic - sandstorm,g-star,lyocell,30.0,materiaal buitenlaag:
+GS121D13Y-B11,saddle sleeve boxy - t-shirt basic - sandstorm,g-star,wol,14.0,materiaal buitenlaag:
+GS121D13Y-B11,saddle sleeve boxy - t-shirt basic - sandstorm,g-star,elastaan,8.0,materiaal buitenlaag:
+GS121D13Y-B11,saddle sleeve boxy - t-shirt basic - sandstorm,g-star,jersey,None,materiaalverwerking:
+GS121G0CJ-C11,utility biker jacket - spijkerjas - worn in ignition,g-star,katoen,100.0,materiaal buitenlaag:
+GS121G0CJ-C11,utility biker jacket - spijkerjas - worn in ignition,g-star,polyester,100.0,voering:
+GS121G0CJ-C11,utility biker jacket - spijkerjas - worn in ignition,g-star,denim,None,materiaalverwerking:
+GS121D14K-Q11,side buttons relaxed - t-shirt print - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14K-Q11,side buttons relaxed - t-shirt print - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14K-Q11,side buttons relaxed - t-shirt print - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0ER-M11,modular army - jumpsuit - ensis green,g-star,viscose,90.0,materiaal buitenlaag:
+GS121T0ER-M11,modular army - jumpsuit - ensis green,g-star,polyester,10.0,materiaal buitenlaag:
+GS121J0D9-G11,g-script oversized hooded - hoodie - baron,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0D9-G11,g-script oversized hooded - hoodie - baron,g-star,sweatstof,None,materiaalverwerking:
+GS121J0D9-G11,g-script oversized hooded - hoodie - baron,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SS-K11,judee - relaxed fit jeans - frozen liquid layers,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SS-K11,judee - relaxed fit jeans - frozen liquid layers,g-star,denim,None,materiaalverwerking:
+GS181V002-A11,brief wmn 3 pack - slip - white,g-star,katoen,95.0,materiaal buitenlaag:
+GS181V002-A11,brief wmn 3 pack - slip - white,g-star,elastaan,5.0,materiaal buitenlaag:
+GS181V002-A11,brief wmn 3 pack - slip - white,g-star,jersey,None,materiaalverwerking:
+GS121D13D-K11,overdyed eyben 2.0 - t-shirt basic - plein air gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13D-K11,overdyed eyben 2.0 - t-shirt basic - plein air gd,g-star,jersey,None,materiaalverwerking:
+GS121D13D-K11,overdyed eyben 2.0 - t-shirt basic - plein air gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DH-Q11,loose - sweater - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0R0-C11,viktoria high straight - straight leg jeans - faded frozen rock bottom,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0R0-C11,viktoria high straight - straight leg jeans - faded frozen rock bottom,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0R0-C11,viktoria high straight - straight leg jeans - faded frozen rock bottom,g-star,denim,None,materiaalverwerking:
+GS121N0R0-C11,viktoria high straight - straight leg jeans - faded frozen rock bottom,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0H3-K12,long tab - spijkerjurk - faded cricket blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0H3-K12,long tab - spijkerjurk - faded cricket blue,g-star,polyester,50.0,voering:
+GS121C0H3-K12,long tab - spijkerjurk - faded cricket blue,g-star,katoen,50.0,voering:
+GS121C0H3-K12,long tab - spijkerjurk - faded cricket blue,g-star,denim,None,materiaalverwerking:
+GS121B06T-K13,viktoria short edge - minirok - worn in midnight,g-star,katoen,100.0,materiaal buitenlaag:
+GS121B06T-K13,viktoria short edge - minirok - worn in midnight,g-star,denim,None,materiaalverwerking:
+GS121C0I2-M11,belted short sleeve - jurk - ensis green,g-star,viscose,100.0,materiaal buitenlaag:
+GS121C0I2-M11,belted short sleeve - jurk - ensis green,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06H-Q11,biker - spijkerjas - dk black,g-star,katoen,95.0,materiaal buitenlaag:
+GS121U06H-Q11,biker - spijkerjas - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121U06H-Q11,biker - spijkerjas - dk black,g-star,polyester,96.0,voering:
+GS121U06H-Q11,biker - spijkerjas - dk black,g-star,elastaan,4.0,voering:
+GS121U06H-Q11,biker - spijkerjas - dk black,g-star,denim,None,materiaalverwerking:
+GS121U06H-Q11,biker - spijkerjas - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14W-Q11,slim - longsleeve - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14W-Q11,slim - longsleeve - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14W-Q11,slim - longsleeve - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121S046-K11,high waist - shorts - faded watercourse,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S046-K11,high waist - shorts - faded watercourse,g-star,polyester,65.0,voering:
+GS121S046-K11,high waist - shorts - faded watercourse,g-star,katoen,35.0,voering:
+GS121S046-K11,high waist - shorts - faded watercourse,g-star,denim,None,materiaalverwerking:
+GS121S046-K11,high waist - shorts - faded watercourse,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121001S-K13,loose elwood unisex - wijde jeans - dusty mountains,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001S-K13,loose elwood unisex - wijde jeans - dusty mountains,g-star,denim,None,materiaalverwerking:
+GS121D13S-Q11,front seam - longsleeve - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13S-Q11,front seam - longsleeve - dk black,g-star,jersey,None,materiaalverwerking:
+GS121E0GF-J11,detachable straps - top - peach puree gd coated,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0GF-J11,detachable straps - top - peach puree gd coated,g-star,denim,None,materiaalverwerking:
+GS121B073-K11,viktoria long - maxirok - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121B073-K11,viktoria long - maxirok - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag achterkant:
+GS121B073-K11,viktoria long - maxirok - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121S03V-B11,loose - jeansshort - dk brick gd,g-star,katoen,97.0,materiaal buitenlaag:
+GS121S03V-B11,loose - jeansshort - dk brick gd,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121S03V-B11,loose - jeansshort - dk brick gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D158-B11,deep long sleeve - longsleeve - linen gd,g-star,katoen,98.0,materiaal buitenlaag:
+GS121D158-B11,deep long sleeve - longsleeve - linen gd,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121D158-B11,deep long sleeve - longsleeve - linen gd,g-star,jersey,None,materiaalverwerking:
+GS121D15D-B11,overdyed seam details - t-shirt print - dk brick gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15D-B11,overdyed seam details - t-shirt print - dk brick gd,g-star,sweatstof,None,materiaalverwerking:
+GS121D15D-B11,overdyed seam details - t-shirt print - dk brick gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DK-Q11,embossed oversized hooded - hoodie - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DK-Q11,embossed oversized hooded - hoodie - dk black,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DK-Q11,embossed oversized hooded - hoodie - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0UA-K11,bootcut jeans - beached faded clifton blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0UA-K11,bootcut jeans - beached faded clifton blue,g-star,denim,None,materiaalverwerking:
+GS121N0UA-K11,bootcut jeans - beached faded clifton blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121001T-K11,regular elwood unisex - relaxed fit jeans - faded brilliant blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001T-K11,regular elwood unisex - relaxed fit jeans - faded brilliant blue,g-star,denim,None,materiaalverwerking:
+GS121N0U1-K11,bowey 3d boyfriend - straight leg jeans - vintage ripped mine dust,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0U1-K11,bowey 3d boyfriend - straight leg jeans - vintage ripped mine dust,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0UE-K11,kate boyfriend - straight leg jeans - vintage violane,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0UE-K11,kate boyfriend - straight leg jeans - vintage violane,g-star,polyester,65.0,voering:
+GS121N0UE-K11,kate boyfriend - straight leg jeans - vintage violane,g-star,katoen,35.0,voering:
+GS121N0UE-K11,kate boyfriend - straight leg jeans - vintage violane,g-star,denim,None,materiaalverwerking:
+GS121N0UE-K11,kate boyfriend - straight leg jeans - vintage violane,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N064-K11,jeans skinny fit - elto superstretch,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N064-K11,jeans skinny fit - elto superstretch,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N064-K11,jeans skinny fit - elto superstretch,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N064-K11,jeans skinny fit - elto superstretch,g-star,denim,None,materiaalverwerking:
+GS121N064-K11,jeans skinny fit - elto superstretch,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TK-K11,cargo 3d boyfriend - relaxed fit jeans - raw denim,g-star,katoen,82.0,materiaal buitenlaag:
+GS121N0TK-K11,cargo 3d boyfriend - relaxed fit jeans - raw denim,g-star,polyester,18.0,materiaal buitenlaag:
+GS121N0TK-K11,cargo 3d boyfriend - relaxed fit jeans - raw denim,g-star,denim,None,materiaalverwerking:
+GS121N0TK-K11,cargo 3d boyfriend - relaxed fit jeans - raw denim,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TN-Q11,3d boyfriend - cargobroek - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0TN-Q11,3d boyfriend - cargobroek - dk black,g-star,ribfluweel,None,materiaalverwerking:
+GS121E0GG-C11,overhemdblouse - osaka blue bold stripe,g-star,modal,100.0,materiaal buitenlaag:
+GS121E0GG-C11,overhemdblouse - osaka blue bold stripe,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14U-Q11,heavy weight regular - t-shirt basic - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14U-Q11,heavy weight regular - t-shirt basic - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14U-Q11,heavy weight regular - t-shirt basic - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0S3-C11,viktoria utility high - straight leg jeans - faded grey neblina,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0S3-C11,viktoria utility high - straight leg jeans - faded grey neblina,g-star,denim,None,materiaalverwerking:
+GS121E0G9-A11,clean boyfriend long sleeve - blouse - white,g-star,katoen,97.0,materiaal buitenlaag:
+GS121E0G9-A11,clean boyfriend long sleeve - blouse - white,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121E0G9-A11,clean boyfriend long sleeve - blouse - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TV-B11,dungaree - tuinbroek - dk mustard,g-star,katoen,95.0,materiaal buitenlaag:
+GS121A0TV-B11,dungaree - tuinbroek - dk mustard,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121A0TV-B11,dungaree - tuinbroek - dk mustard,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0EP-K11,mechanics coverall - jumpsuit - worn in dusky clouds,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EP-K11,mechanics coverall - jumpsuit - worn in dusky clouds,g-star,polyester,100.0,materiaal buitenlaag achterkant:
+GS121T0EP-K11,mechanics coverall - jumpsuit - worn in dusky clouds,g-star,denim,None,materiaalverwerking:
+GS121T0EP-K11,mechanics coverall - jumpsuit - worn in dusky clouds,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0U5-K11,judee - flared jeans - vintage powder blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0U5-K11,judee - flared jeans - vintage powder blue,g-star,denim,None,materiaalverwerking:
+GS121A0TJ-B11,cropped drawcord - cargobroek - dk fall,g-star,viscose,93.0,materiaal buitenlaag:
+GS121A0TJ-B11,cropped drawcord - cargobroek - dk fall,g-star,polyester,7.0,materiaal buitenlaag:
+GS121A0TJ-B11,cropped drawcord - cargobroek - dk fall,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D153-J11,horizontal seam loose - t-shirt basic - linen,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14I-Q11,pocket - t-shirt basic - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14I-Q11,pocket - t-shirt basic - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14I-Q11,pocket - t-shirt basic - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0T8-M11,high paperbag - cargobroek - smoke olive,g-star,katoen,88.0,materiaal buitenlaag:
+GS121A0T8-M11,high paperbag - cargobroek - smoke olive,g-star,kapok,12.0,materiaal buitenlaag:
+GS121B06X-B11,viktoria long cargo - jeansrok - sun faded sand gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121B06X-B11,viktoria long cargo - jeansrok - sun faded sand gd,g-star,denim,None,materiaalverwerking:
+GS121N0SH-K11,cocoon - relaxed fit jeans - faded indigo shield,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SH-K11,cocoon - relaxed fit jeans - faded indigo shield,g-star,denim,None,materiaalverwerking:
+GS121I0AX-B11,chunky knit - trui - lion htr,g-star,wol,80.0,materiaal buitenlaag:
+GS121I0AX-B11,chunky knit - trui - lion htr,g-star,polyamide,20.0,materiaal buitenlaag:
+GS121I0AX-B11,chunky knit - trui - lion htr,g-star,rib,None,materiaalverwerking:
+GS121I0AX-B11,chunky knit - trui - lion htr,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I09L-Q11,core roll neck - trui - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I09L-Q11,core roll neck - trui - dk black,g-star,breiwerk,None,materiaalverwerking:
+GS121I09L-Q11,core roll neck - trui - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121B079-K11,viktoria long - maxirok - beached faded clifton blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121B079-K11,viktoria long - maxirok - beached faded clifton blue,g-star,denim,None,materiaalverwerking:
+GS121T0E6-K11,modular - jumpsuit - osaka blue,g-star,viscose,90.0,materiaal buitenlaag:
+GS121T0E6-K11,modular - jumpsuit - osaka blue,g-star,polyester,10.0,materiaal buitenlaag:
+GS121T0E6-K11,modular - jumpsuit - osaka blue,g-star,polyester,65.0,voering:
+GS121T0E6-K11,modular - jumpsuit - osaka blue,g-star,katoen,35.0,voering:
+GS121D14Z-Q11,logo - t-shirt print - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14Z-Q11,logo - t-shirt print - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14Z-Q11,logo - t-shirt print - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06S-B11,boyfriend - halflange jas - vintage khaki,g-star,viscose,93.0,materiaal buitenlaag:
+GS121U06S-B11,boyfriend - halflange jas - vintage khaki,g-star,polyester,7.0,materiaal buitenlaag:
+GS121U06S-B11,boyfriend - halflange jas - vintage khaki,g-star,polyester,100.0,voering:
+GS121I0AX-G11,chunky knit - trui - port red,g-star,wol,80.0,materiaal buitenlaag:
+GS121I0AX-G11,chunky knit - trui - port red,g-star,polyamide,20.0,materiaal buitenlaag:
+GS121I0AX-G11,chunky knit - trui - port red,g-star,rib,None,materiaalverwerking:
+GS121I0AX-G11,chunky knit - trui - port red,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TM-K11,viktoria - straight leg jeans - antique faded steel blue,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0TM-K11,viktoria - straight leg jeans - antique faded steel blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0TM-K11,viktoria - straight leg jeans - antique faded steel blue,g-star,denim,None,materiaalverwerking:
+GS121N0TM-K11,viktoria - straight leg jeans - antique faded steel blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0CR-J11,premium core 2.1 - sweater met rits - linen,g-star,katoen,55.0,materiaal buitenlaag:
+GS121J0CR-J11,premium core 2.1 - sweater met rits - linen,g-star,polyester,45.0,materiaal buitenlaag:
+GS121J0CR-J11,premium core 2.1 - sweater met rits - linen,g-star,sweatstof,None,materiaalverwerking:
+GS121J0CR-J11,premium core 2.1 - sweater met rits - linen,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0U7-J11,bowey boyfriend - relaxed fit jeans - shiny peach metal coating,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0U7-J11,bowey boyfriend - relaxed fit jeans - shiny peach metal coating,g-star,denim,None,materiaalverwerking:
+GS121E0G0-Q11,half placket - blouse - dk black,g-star,viscose,100.0,materiaal buitenlaag:
+GS121E0G0-Q11,half placket - blouse - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0UC-K11,straight - straight leg jeans - vintage mine dust,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0UC-K11,straight - straight leg jeans - vintage mine dust,g-star,polyester,65.0,voering:
+GS121N0UC-K11,straight - straight leg jeans - vintage mine dust,g-star,katoen,35.0,voering:
+GS121N0UC-K11,straight - straight leg jeans - vintage mine dust,g-star,denim,None,materiaalverwerking:
+GS121N0UC-K11,straight - straight leg jeans - vintage mine dust,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0FX-T11,boyfriend overshirt - lichte jas - osaka blue pinstripe,g-star,polyester,65.0,materiaal buitenlaag:
+GS121E0FX-T11,boyfriend overshirt - lichte jas - osaka blue pinstripe,g-star,viscose,20.0,materiaal buitenlaag:
+GS121E0FX-T11,boyfriend overshirt - lichte jas - osaka blue pinstripe,g-star,wol,15.0,materiaal buitenlaag:
+GS121U049-Q11,bomber - bomberjacks - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U049-Q11,bomber - bomberjacks - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121D14N-C11,racerback - top - grey asphalt,g-star,polyamide,63.0,materiaal buitenlaag:
+GS121D14N-C11,racerback - top - grey asphalt,g-star,polyester,32.0,materiaal buitenlaag:
+GS121D14N-C11,racerback - top - grey asphalt,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D14N-C11,racerback - top - grey asphalt,g-star,jersey,None,materiaalverwerking:
+GS121S03P-K12,true raw edge - jeansshort - faded sea point blue destroyed,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S03P-K12,true raw edge - jeansshort - faded sea point blue destroyed,g-star,polyester,65.0,voering:
+GS121S03P-K12,true raw edge - jeansshort - faded sea point blue destroyed,g-star,katoen,35.0,voering:
+GS121S03P-K12,true raw edge - jeansshort - faded sea point blue destroyed,g-star,denim,None,materiaalverwerking:
+GS121S03P-K12,true raw edge - jeansshort - faded sea point blue destroyed,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U069-C11,cocoon - mantel - shadow,g-star,wol,70.0,materiaal buitenlaag:
+GS121U069-C11,cocoon - mantel - shadow,g-star,polyamide,30.0,materiaal buitenlaag:
+GS121U069-C11,cocoon - mantel - shadow,g-star,polyester,100.0,materiaal vulling:
+GS121U069-C11,cocoon - mantel - shadow,g-star,polyester,100.0,voering:
+GS121U069-C11,cocoon - mantel - shadow,g-star,licht gevoerd,None,voeringdikte:
+GS121U069-C11,cocoon - mantel - shadow,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DO-K11,washed biker - trui - osaka blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DO-K11,washed biker - trui - osaka blue gd,g-star,breiwerk,None,materiaalverwerking:
+GS121J0DO-K11,washed biker - trui - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0F9-Q11,jumpsuit - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0F9-Q11,jumpsuit - dk black gd,g-star,jersey,None,materiaalverwerking:
+GS121U06G-B11,short - trenchcoat - taupe gray,g-star,katoen,97.0,materiaal buitenlaag:
+GS121U06G-B11,short - trenchcoat - taupe gray,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121U06G-B11,short - trenchcoat - taupe gray,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DO-B11,washed biker - trui - dk brick gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DO-B11,washed biker - trui - dk brick gd,g-star,breiwerk,None,materiaalverwerking:
+GS121J0DO-B11,washed biker - trui - dk brick gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121G0CP-B11,pocket blazer - trenchcoat - vintage khaki,g-star,katoen,95.0,materiaal buitenlaag:
+GS121G0CP-B11,pocket blazer - trenchcoat - vintage khaki,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121G0CP-B11,pocket blazer - trenchcoat - vintage khaki,g-star,polyester,100.0,voering:
+GS121N0TF-C11,viktoria high - straight leg jeans - faded grey foothills,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TF-C11,viktoria high - straight leg jeans - faded grey foothills,g-star,denim,None,materiaalverwerking:
+GS121N0TF-C11,viktoria high - straight leg jeans - faded grey foothills,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0FR-K11,relaxed overshirt - overhemdblouse - faded coastal waters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121G0CO-Q11,jacket belt - blazer - dk black,g-star,viscose,93.0,materiaal buitenlaag:
+GS121G0CO-Q11,jacket belt - blazer - dk black,g-star,polyester,7.0,materiaal buitenlaag:
+GS121G0CO-Q11,jacket belt - blazer - dk black,g-star,polyester,100.0,voering:
+GS121D15C-J11,slim - top - liquid pink,g-star,katoen,94.0,materiaal buitenlaag:
+GS121D15C-J11,slim - top - liquid pink,g-star,elastaan,6.0,materiaal buitenlaag:
+GS121D15C-J11,slim - top - liquid pink,g-star,rib,None,materiaalverwerking:
+GS121D15C-J11,slim - top - liquid pink,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14N-Q11,racerback - top - dk black,g-star,polyamide,63.0,materiaal buitenlaag:
+GS121D14N-Q11,racerback - top - dk black,g-star,polyester,32.0,materiaal buitenlaag:
+GS121D14N-Q11,racerback - top - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D14N-Q11,racerback - top - dk black,g-star,breiwerk,None,materiaalverwerking:
+GS121N0SZ-Q11,hana skinny - jeans skinny fit - magma cobler,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0SZ-Q11,hana skinny - jeans skinny fit - magma cobler,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0SZ-Q11,hana skinny - jeans skinny fit - magma cobler,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0SZ-Q11,hana skinny - jeans skinny fit - magma cobler,g-star,denim,None,materiaalverwerking:
+GS121C0HA-Q11,scene graphic - jurk - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HA-Q11,scene graphic - jurk - dk black,g-star,sweatstof,None,materiaalverwerking:
+GS121C0HA-Q11,scene graphic - jurk - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0U1-M11,cargo 3d boyfriend - cargobroek - shamrock,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0U1-M11,cargo 3d boyfriend - cargobroek - shamrock,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U068-Q11,coated - lichte jas - dk black cobler,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U068-Q11,coated - lichte jas - dk black cobler,g-star,niet gevoerd,None,voeringdikte:
+GS121U068-Q11,coated - lichte jas - dk black cobler,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D154-B11,overdyed micro boxy - t-shirt basic - dk brick gd,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D154-B11,overdyed micro boxy - t-shirt basic - dk brick gd,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D154-B11,overdyed micro boxy - t-shirt basic - dk brick gd,g-star,jersey,None,materiaalverwerking:
+GS121D154-B11,overdyed micro boxy - t-shirt basic - dk brick gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0BY-Q11,adjustable sleeve cropped sw - trui - black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0G6-K11,detachable - blouse - raw denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0G6-K11,detachable - blouse - raw denim,g-star,denim,None,materiaalverwerking:
+GS121A0U2-Q11,mega - cargobroek - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0U2-Q11,mega - cargobroek - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0HS-Q11,balloon loose - jurk - dk black marble gd,g-star,katoen,96.0,materiaal buitenlaag:
+GS121C0HS-Q11,balloon loose - jurk - dk black marble gd,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121C0HS-Q11,balloon loose - jurk - dk black marble gd,g-star,sweatstof,None,materiaalverwerking:
+GS121C0HS-Q11,balloon loose - jurk - dk black marble gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14X-K11,army ringer slim - t-shirt print - osaka blue gd,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D14X-K11,army ringer slim - t-shirt print - osaka blue gd,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121D14X-K11,army ringer slim - t-shirt print - osaka blue gd,g-star,jersey,None,materiaalverwerking:
+GS121D14X-K11,army ringer slim - t-shirt print - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D15C-A11,slim - top - white,g-star,katoen,94.0,materiaal buitenlaag:
+GS121D15C-A11,slim - top - white,g-star,elastaan,6.0,materiaal buitenlaag:
+GS121D15C-A11,slim - top - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+ZZO2F5B16-H11,judee loose - relaxed fit jeans - burnt orange,g-star,katoen,100.0,materiaal buitenlaag:
+ZZO2F5B16-H11,judee loose - relaxed fit jeans - burnt orange,g-star,denim,None,materiaalverwerking:
+GS121D14J-A11,t-shirt print - lt chalk sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14J-A11,t-shirt print - lt chalk sprayed letters,g-star,jersey,None,materiaalverwerking:
+GS121D14J-A11,t-shirt print - lt chalk sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0HP-Q11,loose overdyed - jurk - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HP-Q11,loose overdyed - jurk - dk black gd,g-star,sweatstof,None,materiaalverwerking:
+GS121A0TY-K11,mega - cargobroek - raw denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0TY-K11,mega - cargobroek - raw denim,g-star,denim,None,materiaalverwerking:
+GS121A0TY-K11,mega - cargobroek - raw denim,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13J-Q11,old skool logo - t-shirt print - black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13J-Q11,old skool logo - t-shirt print - black,g-star,jersey,None,materiaalverwerking:
+GS121T0F8-K11,bowey short - tuinbroek - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0F8-K11,bowey short - tuinbroek - sun faded cloudburst,g-star,polyester,65.0,voering:
+GS121T0F8-K11,bowey short - tuinbroek - sun faded cloudburst,g-star,katoen,35.0,voering:
+GS121T0F8-K11,bowey short - tuinbroek - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121T0EX-A11,army short sleeve - jumpsuit - whitebait,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EX-A11,army short sleeve - jumpsuit - whitebait,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121G0B1-K11,mysterious overshirt - spijkerjas - antique faded space blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121G0B1-K11,mysterious overshirt - spijkerjas - antique faded space blue,g-star,niet gevoerd,None,voeringdikte:
+GS121G0B1-K11,mysterious overshirt - spijkerjas - antique faded space blue,g-star,denim,None,materiaalverwerking:
+GS121D14Y-Q11,cropped mock slim - longsleeve - dk black,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D14Y-Q11,cropped mock slim - longsleeve - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121C0I0-K11,relaxed short sleeve - spijkerjurk - faded isles blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DM-Q11,overdyed loose - sweater - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DM-Q11,overdyed loose - sweater - dk black gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DM-Q11,overdyed loose - sweater - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AX-C11,chunky knit - trui - whitebait htr,g-star,wol,80.0,materiaal buitenlaag:
+GS121I0AX-C11,chunky knit - trui - whitebait htr,g-star,polyamide,20.0,materiaal buitenlaag:
+GS121I0AX-C11,chunky knit - trui - whitebait htr,g-star,rib,None,materiaalverwerking:
+GS121I0AX-C11,chunky knit - trui - whitebait htr,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14D-Q11,center logo - t-shirt print - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14D-Q11,center logo - t-shirt print - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14D-Q11,center logo - t-shirt print - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AV-B11,oristel - vest - eggnog,g-star,acryl,70.0,materiaal buitenlaag:
+GS121I0AV-B11,oristel - vest - eggnog,g-star,wol,30.0,materiaal buitenlaag:
+GS121I0AV-B11,oristel - vest - eggnog,g-star,breiwerk,None,materiaalverwerking:
+GS121I0AV-B11,oristel - vest - eggnog,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0D4-K11,old skool logo loose - hoodie - osaka blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0D4-K11,old skool logo loose - hoodie - osaka blue,g-star,sweatstof,None,materiaalverwerking:
+GS121U06P-T11,regular boyfriend - overhemdblouse - rank blue dash check,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06P-T11,regular boyfriend - overhemdblouse - rank blue dash check,g-star,flanel,None,materiaalverwerking:
+GS121U06P-T11,regular boyfriend - overhemdblouse - rank blue dash check,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0AY-B11,washed lightweight zip - bodywarmer - dk brick gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0AY-B11,washed lightweight zip - bodywarmer - dk brick gd,g-star,breiwerk,None,materiaalverwerking:
+GS121C0H7-K11,biker long sleeve - spijkerjurk - worn in sentry blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0H7-K11,biker long sleeve - spijkerjurk - worn in sentry blue,g-star,denim,None,materiaalverwerking:
+GS121C0HP-K11,loose overdyed - jurk - osaka blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HP-K11,loose overdyed - jurk - osaka blue gd,g-star,sweatstof,None,materiaalverwerking:
+GS121C0HP-K11,loose overdyed - jurk - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14O-C11,seamless - longsleeve - grey asphalt,g-star,polyamide,63.0,materiaal buitenlaag:
+GS121D14O-C11,seamless - longsleeve - grey asphalt,g-star,polyester,32.0,materiaal buitenlaag:
+GS121D14O-C11,seamless - longsleeve - grey asphalt,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D14O-C11,seamless - longsleeve - grey asphalt,g-star,jersey,None,materiaalverwerking:
+GS121U06R-T11,rovic - halflange jas - asfalt carbon ao,g-star,katoen,97.0,materiaal buitenlaag:
+GS121U06R-T11,rovic - halflange jas - asfalt carbon ao,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121U06R-T11,rovic - halflange jas - asfalt carbon ao,g-star,katoen,97.0,voering:
+GS121U06R-T11,rovic - halflange jas - asfalt carbon ao,g-star,elastaan,3.0,voering:
+GS121U06R-T11,rovic - halflange jas - asfalt carbon ao,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0GA-K12,oversized denim dress - spijkerjurk - faded waterfront,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0GA-K12,oversized denim dress - spijkerjurk - faded waterfront,g-star,denim,None,materiaalverwerking:
+GS121D14J-T12,t-shirt print - liquid pink sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14J-T12,t-shirt print - liquid pink sprayed letters,g-star,jersey,None,materiaalverwerking:
+GS121D14J-T12,t-shirt print - liquid pink sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D142-Q11,cropped mini slim - t-shirt basic - black,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D142-Q11,cropped mini slim - t-shirt basic - black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D142-Q11,cropped mini slim - t-shirt basic - black,g-star,jersey,None,materiaalverwerking:
+GS121C0HM-Q11,macro balloon - jurk - dk black,g-star,katoen,65.0,materiaal buitenlaag:
+GS121C0HM-Q11,macro balloon - jurk - dk black,g-star,polyester,35.0,materiaal buitenlaag:
+GS121J0DM-K11,overdyed loose - sweater - osaka blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DM-K11,overdyed loose - sweater - osaka blue gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DM-K11,overdyed loose - sweater - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0F4-Q11,loose pocket - overhemdblouse - dk black,g-star,viscose,70.0,materiaal buitenlaag:
+GS121E0F4-Q11,loose pocket - overhemdblouse - dk black,g-star,lyocell,30.0,materiaal buitenlaag:
+GS121N0PU-Q11,arc 3d boyfriend - relaxed fit jeans - pitch black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PU-Q11,arc 3d boyfriend - relaxed fit jeans - pitch black,g-star,denim,None,materiaalverwerking:
+GS121N0PU-Q11,arc 3d boyfriend - relaxed fit jeans - pitch black,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0A5-B11,vintage cropped logo loose - sweater - eggnog,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0A5-B11,vintage cropped logo loose - sweater - eggnog,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DN-K11,logo loose - sweater - osaka blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DN-K11,logo loose - sweater - osaka blue gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DN-K11,logo loose - sweater - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0OK-J13,premium core - trainingsbroek - linen,g-star,katoen,55.0,materiaal buitenlaag:
+GS121A0OK-J13,premium core - trainingsbroek - linen,g-star,polyester,45.0,materiaal buitenlaag:
+GS121A0OK-J13,premium core - trainingsbroek - linen,g-star,sweatstof,None,materiaalverwerking:
+GS121A0OK-J13,premium core - trainingsbroek - linen,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SO-K11,lhana - jeans skinny fit - faded blue agate,g-star,katoen,98.0,materiaal buitenlaag:
+GS121N0SO-K11,lhana - jeans skinny fit - faded blue agate,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0SO-K11,lhana - jeans skinny fit - faded blue agate,g-star,denim,None,materiaalverwerking:
+GS121C0IB-A11,spijkerjurk - lt chalk gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0IB-A11,spijkerjurk - lt chalk gd,g-star,polyester,50.0,voering:
+GS121C0IB-A11,spijkerjurk - lt chalk gd,g-star,katoen,50.0,voering:
+GS121C0IB-A11,spijkerjurk - lt chalk gd,g-star,denim,None,materiaalverwerking:
+GS121C0IB-A11,spijkerjurk - lt chalk gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14I-A11,pocket - t-shirt basic - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14I-A11,pocket - t-shirt basic - white,g-star,jersey,None,materiaalverwerking:
+GS121J0DL-Q11,embossed - sweater - dk black marble gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DL-Q11,embossed - sweater - dk black marble gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DL-Q11,embossed - sweater - dk black marble gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121T0EC-K11,tailored wrap - jumpsuit - worn in adrift cobler,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EC-K11,tailored wrap - jumpsuit - worn in adrift cobler,g-star,denim,None,materiaalverwerking:
+GS121I0AQ-K11,core - trui - osaka blue,g-star,wol,100.0,materiaal buitenlaag:
+GS121I0AQ-K11,core - trui - osaka blue,g-star,breiwerk,None,materiaalverwerking:
+GS121D14O-Q11,seamless - longsleeve - dk black,g-star,polyamide,63.0,materiaal buitenlaag:
+GS121D14O-Q11,seamless - longsleeve - dk black,g-star,polyester,32.0,materiaal buitenlaag:
+GS121D14O-Q11,seamless - longsleeve - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D14O-Q11,seamless - longsleeve - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D14O-Q11,seamless - longsleeve - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DN-Q11,logo loose - sweater - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DN-Q11,logo loose - sweater - dk black gd,g-star,sweatstof,None,materiaalverwerking:
+GS121J0DN-Q11,logo loose - sweater - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0DI-K11,sprayed letters loose hooded - trui - osaka blue sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DI-K11,sprayed letters loose hooded - trui - osaka blue sprayed letters,g-star,breiwerk,None,materiaalverwerking:
+GS121J0DI-K11,sprayed letters loose hooded - trui - osaka blue sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0H5-K11,plated slim - gebreide jurk - racing blue osaka blue rib,g-star,viscose,50.0,materiaal buitenlaag:
+GS121C0H5-K11,plated slim - gebreide jurk - racing blue osaka blue rib,g-star,katoen,50.0,materiaal buitenlaag:
+GS181R000-Q11,raw hipster 3er pack stretch logo einfarbig - slip - schwarz,g-star,katoen,95.0,materiaal buitenlaag:
+GS181R000-Q11,raw hipster 3er pack stretch logo einfarbig - slip - schwarz,g-star,elastaan,5.0,materiaal buitenlaag:
+GS181R000-Q11,raw hipster 3er pack stretch logo einfarbig - slip - schwarz,g-star,jersey,None,materiaalverwerking:
+GS121D14Q-Q11,overdyed - poloshirt - dk black marble gd,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D14Q-Q11,overdyed - poloshirt - dk black marble gd,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121C0HQ-K11,chunky skipper - gebreide jurk - osaka blue,g-star,wol,60.0,materiaal buitenlaag:
+GS121C0HQ-K11,chunky skipper - gebreide jurk - osaka blue,g-star,polyamide,40.0,materiaal buitenlaag:
+GS121C0HQ-K11,chunky skipper - gebreide jurk - osaka blue,g-star,breiwerk,None,materiaalverwerking:
+GS121C0HQ-K11,chunky skipper - gebreide jurk - osaka blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U05T-Q11,biker - blazer - dk black,g-star,leer,100.0,materiaal buitenlaag:
+GS121U05T-Q11,biker - blazer - dk black,g-star,polyester,100.0,voering:
+GS121N0G4-K13,kafey ultra high skinny - jeans skinny fit - faded neptune blue,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0G4-K13,kafey ultra high skinny - jeans skinny fit - faded neptune blue,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121N0G4-K13,kafey ultra high skinny - jeans skinny fit - faded neptune blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0G4-K13,kafey ultra high skinny - jeans skinny fit - faded neptune blue,g-star,denim,None,materiaalverwerking:
+GS121N0G4-K13,kafey ultra high skinny - jeans skinny fit - faded neptune blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0G8-Q11,tacoma - overhemd - dk black,g-star,viscose,100.0,materiaal buitenlaag:
+GS121E0G8-Q11,tacoma - overhemd - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TA-K11,judee biker loose - relaxed fit jeans - sun faded blue donau,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TA-K11,judee biker loose - relaxed fit jeans - sun faded blue donau,g-star,denim,None,materiaalverwerking:
+GS121N0TA-K11,judee biker loose - relaxed fit jeans - sun faded blue donau,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121B07C-A11,mini button through - jeansrok - lt chalk gd,g-star,katoen,97.0,materiaal buitenlaag:
+GS121B07C-A11,mini button through - jeansrok - lt chalk gd,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121B07C-A11,mini button through - jeansrok - lt chalk gd,g-star,polyester,50.0,voering:
+GS121B07C-A11,mini button through - jeansrok - lt chalk gd,g-star,katoen,50.0,voering:
+GS121B07C-A11,mini button through - jeansrok - lt chalk gd,g-star,denim,None,materiaalverwerking:
+GS121T0ED-K11,cocoon - jumpsuit - faded bora wind,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0ED-K11,cocoon - jumpsuit - faded bora wind,g-star,katoen,100.0,voering:
+GS121T0ED-K11,cocoon - jumpsuit - faded bora wind,g-star,denim,None,materiaalverwerking:
+GS121C0GC-K11,slim mock - etui-jurk - salute,g-star,katoen,95.0,materiaal buitenlaag:
+GS121C0GC-K11,slim mock - etui-jurk - salute,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121C0GC-K11,slim mock - etui-jurk - salute,g-star,rib,None,materiaalverwerking:
+GS121C0GC-K11,slim mock - etui-jurk - salute,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14A-N11,open v relaxed - t-shirt basic - chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14A-N11,open v relaxed - t-shirt basic - chalk,g-star,jersey,None,materiaalverwerking:
+GS121C0HQ-M11,chunky skipper - gebreide jurk - dark olive,g-star,wol,60.0,materiaal buitenlaag:
+GS121C0HQ-M11,chunky skipper - gebreide jurk - dark olive,g-star,polyamide,40.0,materiaal buitenlaag:
+GS121C0HQ-M11,chunky skipper - gebreide jurk - dark olive,g-star,breiwerk,None,materiaalverwerking:
+GS121C0HQ-M11,chunky skipper - gebreide jurk - dark olive,g-star,rib,None,materiaalverwerking:
+GS121G0CM-B11,transitional - bomberjacks - desert sand,g-star,polyester,100.0,materiaal buitenlaag:
+GS121G0CM-B11,transitional - bomberjacks - desert sand,g-star,polyester,100.0,materiaal vulling:
+GS121G0CM-B11,transitional - bomberjacks - desert sand,g-star,polyester,100.0,voering:
+GS121G0CM-B11,transitional - bomberjacks - desert sand,g-star,licht gevoerd,None,voeringdikte:
+GS121G0CM-B11,transitional - bomberjacks - desert sand,g-star,softshell,None,materiaalverwerking:
+GS121G0CM-B11,transitional - bomberjacks - desert sand,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D14Z-A11,logo - t-shirt print - white,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D14Z-A11,logo - t-shirt print - white,g-star,jersey,None,materiaalverwerking:
+GS121D14Z-A11,logo - t-shirt print - white,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0B0-Q11,premium core - sweater - black,g-star,katoen,55.0,materiaal buitenlaag:
+GS121J0B0-Q11,premium core - sweater - black,g-star,polyester,45.0,materiaal buitenlaag:
+GS121J0B0-Q11,premium core - sweater - black,g-star,sweatstof,None,materiaalverwerking:
+GS121A0TS-Q11,judee - cargobroek - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0TS-Q11,judee - cargobroek - dk black gd,g-star,canvas,None,materiaalverwerking:
+GS121A0TS-Q11,judee - cargobroek - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U074-K11,hyper cropped - spijkerjas - vintage platinum blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U074-K11,hyper cropped - spijkerjas - vintage platinum blue,g-star,niet gevoerd,None,voeringdikte:
+GS121U074-K11,hyper cropped - spijkerjas - vintage platinum blue,g-star,denim,None,materiaalverwerking:
+GS121U074-K11,hyper cropped - spijkerjas - vintage platinum blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0UH-B11,3d - cargobroek - vintage khaki,g-star,viscose,93.0,materiaal buitenlaag:
+GS121A0UH-B11,3d - cargobroek - vintage khaki,g-star,polyester,7.0,materiaal buitenlaag:
+GS121A0UH-B11,3d - cargobroek - vintage khaki,g-star,polyester,50.0,voering:
+GS121A0UH-B11,3d - cargobroek - vintage khaki,g-star,katoen,50.0,voering:
+GS121A0UH-B11,3d - cargobroek - vintage khaki,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U07B-C11,bomberjacks - grey,g-star,viscose,100.0,materiaal buitenlaag:
+GS121U07B-C11,bomberjacks - grey,g-star,polyester,50.0,voering:
+GS121U07B-C11,bomberjacks - grey,g-star,katoen,50.0,voering:
+GS121U07B-C11,bomberjacks - grey,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121I0A5-C11,vintage cropped logo loose - sweater - shadow,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0A5-C11,vintage cropped logo loose - sweater - shadow,g-star,sweatstof,None,materiaalverwerking:
+GS121U067-M11,whistler - wintermantel - antic green,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U067-M11,whistler - wintermantel - antic green,g-star,polyester,100.0,materiaal vulling:
+GS121U067-M11,whistler - wintermantel - antic green,g-star,polyester,100.0,voering:
+GS121U067-M11,whistler - wintermantel - antic green,g-star,warm gevoerd,None,voeringdikte:
+GS121D15B-T11,t-shirt basic - lt chalk liquid pink stripe,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D15B-T11,t-shirt basic - lt chalk liquid pink stripe,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0D1-J11,overdyed merch loose - sweater - deep berry shake gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0D1-J11,overdyed merch loose - sweater - deep berry shake gd,g-star,sweatstof,None,materiaalverwerking:
+GS121G0CR-K11,shrunken - bodywarmer - sun faded cloudburst,g-star,,None,
+GS121G0CR-K11,shrunken - bodywarmer - sun faded cloudburst,g-star,polyester,50.0,voering:
+GS121G0CR-K11,shrunken - bodywarmer - sun faded cloudburst,g-star,katoen,50.0,voering:
+GS121G0CR-K11,shrunken - bodywarmer - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121J0DI-Q11,sprayed letters loose hooded - trui - lt chalk sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0DI-Q11,sprayed letters loose hooded - trui - lt chalk sprayed letters,g-star,breiwerk,None,materiaalverwerking:
+GS121J0DI-Q11,sprayed letters loose hooded - trui - lt chalk sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0UG-K11,mega - cargobroek - antique cosmic blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0UG-K11,mega - cargobroek - antique cosmic blue,g-star,polyester,65.0,voering:
+GS121A0UG-K11,mega - cargobroek - antique cosmic blue,g-star,katoen,35.0,voering:
+GS121A0UG-K11,mega - cargobroek - antique cosmic blue,g-star,denim,None,materiaalverwerking:
+GS121A0UG-K11,mega - cargobroek - antique cosmic blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121E0FU-K11,relaxed overshirt - spijkerjas - frozen liquid layers,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0FU-K11,relaxed overshirt - spijkerjas - frozen liquid layers,g-star,denim,None,materiaalverwerking:
+GS121S048-K11,loose - jeansshort - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121S048-K11,loose - jeansshort - sun faded cloudburst,g-star,polyester,50.0,voering:
+GS121S048-K11,loose - jeansshort - sun faded cloudburst,g-star,katoen,50.0,voering:
+GS121S048-K11,loose - jeansshort - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121S048-K11,loose - jeansshort - sun faded cloudburst,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D150-Q11,keyhole slim - longsleeve - dk black,g-star,katoen,95.0,materiaal buitenlaag:
+GS121D150-Q11,keyhole slim - longsleeve - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121D150-Q11,keyhole slim - longsleeve - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D150-Q11,keyhole slim - longsleeve - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0H2-K11,slim dress - jerseyjurk - white liquid,g-star,polyester,74.0,materiaal buitenlaag:
+GS121C0H2-K11,slim dress - jerseyjurk - white liquid,g-star,elastaan,26.0,materiaal buitenlaag:
+GS121C0H2-K11,slim dress - jerseyjurk - white liquid,g-star,jersey,None,materiaalverwerking:
+GS121G0CI-M11,short moto jacket - spijkerjas - hydraulics cobler,g-star,katoen,100.0,materiaal buitenlaag:
+GS121G0CI-M11,short moto jacket - spijkerjas - hydraulics cobler,g-star,polyester,100.0,materiaal vulling:
+GS121G0CI-M11,short moto jacket - spijkerjas - hydraulics cobler,g-star,polyester,100.0,voering:
+GS121G0CI-M11,short moto jacket - spijkerjas - hydraulics cobler,g-star,licht gevoerd,None,voeringdikte:
+GS121G0CI-M11,short moto jacket - spijkerjas - hydraulics cobler,g-star,denim,None,materiaalverwerking:
+GS121N0UD-K11,jeans skinny fit - vintage blue stream destroyed,g-star,katoen,79.0,materiaal buitenlaag:
+GS121N0UD-K11,jeans skinny fit - vintage blue stream destroyed,g-star,lyocell,19.0,materiaal buitenlaag:
+GS121N0UD-K11,jeans skinny fit - vintage blue stream destroyed,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0UD-K11,jeans skinny fit - vintage blue stream destroyed,g-star,polyester,65.0,voering:
+GS121N0UD-K11,jeans skinny fit - vintage blue stream destroyed,g-star,katoen,35.0,voering:
+GS121N0UD-K11,jeans skinny fit - vintage blue stream destroyed,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D149-Q11,batwing velvet loose - sweater - dk black,g-star,katoen,80.0,materiaal buitenlaag:
+GS121D149-Q11,batwing velvet loose - sweater - dk black,g-star,polyester,18.0,materiaal buitenlaag:
+GS121D149-Q11,batwing velvet loose - sweater - dk black,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121D149-Q11,batwing velvet loose - sweater - dk black,g-star,fluweel(achtig),None,materiaalverwerking:
+GS121D149-Q11,batwing velvet loose - sweater - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0H3-K11,long tab - spijkerjurk - worn in windward,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0H3-K11,long tab - spijkerjurk - worn in windward,g-star,denim,None,materiaalverwerking:
+GS121U06J-K11,relaxed - spijkerjas - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U06J-K11,relaxed - spijkerjas - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag achterkant:
+GS121U06J-K11,relaxed - spijkerjas - sun faded cloudburst,g-star,niet gevoerd,None,voeringdikte:
+GS121U06J-K11,relaxed - spijkerjas - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121U06J-K11,relaxed - spijkerjas - sun faded cloudburst,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TS-K11,judee - cargobroek - osaka blue gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0TS-K11,judee - cargobroek - osaka blue gd,g-star,canvas,None,materiaalverwerking:
+GS121A0TS-K11,judee - cargobroek - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0HI-T11,sprayed letter loose - jerseyjurk - osaka blue sprayed letters,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HI-T11,sprayed letter loose - jerseyjurk - osaka blue sprayed letters,g-star,jersey,None,materiaalverwerking:
+GS121C0HI-T11,sprayed letter loose - jerseyjurk - osaka blue sprayed letters,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U05X-K11,meefic - winterjas - racing blue,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U05X-K11,meefic - winterjas - racing blue,g-star,polyester,100.0,materiaal vulling:
+GS121U05X-K11,meefic - winterjas - racing blue,g-star,polyester,100.0,voering:
+GS121U05X-K11,meefic - winterjas - racing blue,g-star,warm gevoerd,None,voeringdikte:
+GS121N0TJ-Q11,belted loose - straight leg jeans - worn in nighttime sky,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TJ-Q11,belted loose - straight leg jeans - worn in nighttime sky,g-star,denim,None,materiaalverwerking:
+GS121N0TJ-Q11,belted loose - straight leg jeans - worn in nighttime sky,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121G0BS-K11,relaxed cropped cutoff jacket - spijkerjas - raw denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U07A-K11,trenchcoat - mazarine blue,g-star,wol,60.0,materiaal buitenlaag:
+GS121U07A-K11,trenchcoat - mazarine blue,g-star,polyester,35.0,materiaal buitenlaag:
+GS121U07A-K11,trenchcoat - mazarine blue,g-star,andere vezels,5.0,materiaal buitenlaag:
+GS121U079-K11,lynn lunar - lichte jas - raw denim,g-star,lyocell,59.0,materiaal buitenlaag:
+GS121U079-K11,lynn lunar - lichte jas - raw denim,g-star,polyester,27.0,materiaal buitenlaag:
+GS121U079-K11,lynn lunar - lichte jas - raw denim,g-star,viscose,13.0,materiaal buitenlaag:
+GS121U079-K11,lynn lunar - lichte jas - raw denim,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121U079-K11,lynn lunar - lichte jas - raw denim,g-star,denim,None,materiaalverwerking:
+GS121A0U0-Q11,3d boyfriend - cargobroek - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HG-Q11,batwing - jurk - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121C0HG-Q11,batwing - jurk - dk black,g-star,satijn,None,materiaalverwerking:
+GS121U06K-Q11,belted - bodywarmer - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06K-Q11,belted - bodywarmer - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U06K-Q11,belted - bodywarmer - dk black,g-star,polyester,100.0,voering:
+GS121U06K-Q11,belted - bodywarmer - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0HK-K11,zip through long sleeve - blousejurk - osaka blue,g-star,viscose,90.0,materiaal buitenlaag:
+GS121C0HK-K11,zip through long sleeve - blousejurk - osaka blue,g-star,polyester,10.0,materiaal buitenlaag:
+GS121C0HK-K11,zip through long sleeve - blousejurk - osaka blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06C-Q11,vodan padded hooded - parka - dk black,g-star,elastomultiester,54.0,materiaal buitenlaag:
+GS121U06C-Q11,vodan padded hooded - parka - dk black,g-star,polyester,46.0,materiaal buitenlaag:
+GS121U06C-Q11,vodan padded hooded - parka - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U06C-Q11,vodan padded hooded - parka - dk black,g-star,polyester,100.0,voering:
+GS121U06C-Q11,vodan padded hooded - parka - dk black,g-star,duurzaam waterafstotend (dwr),None,coating:
+GS121U06C-Q11,vodan padded hooded - parka - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0U5-Q11,summer snow - cargobroek - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0U5-Q11,summer snow - cargobroek - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06K-M11,belted - bodywarmer - antic green,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06K-M11,belted - bodywarmer - antic green,g-star,polyester,100.0,materiaal vulling:
+GS121U06K-M11,belted - bodywarmer - antic green,g-star,polyester,100.0,voering:
+GS121U06K-M11,belted - bodywarmer - antic green,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0UE-B11,balloon high waist - cargobroek - dk brick,g-star,katoen,100.0,materiaal buitenlaag:
+GS121A0UE-B11,balloon high waist - cargobroek - dk brick,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TI-K11,balloon - relaxed fit jeans - beached faded clifton blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0TI-K11,balloon - relaxed fit jeans - beached faded clifton blue,g-star,denim,None,materiaalverwerking:
+GS121U06T-K11,rain jacket - trenchcoat - antique faded artisan wr,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U06T-K11,rain jacket - trenchcoat - antique faded artisan wr,g-star,katoen,100.0,voering:
+GS121U072-M11,fluid - trenchcoat - ensis green,g-star,viscose,93.0,materiaal buitenlaag:
+GS121U072-M11,fluid - trenchcoat - ensis green,g-star,polyester,7.0,materiaal buitenlaag:
+GS121U05X-B11,meefic - winterjas - sandstorm,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U05X-B11,meefic - winterjas - sandstorm,g-star,polyester,100.0,materiaal vulling:
+GS121U05X-B11,meefic - winterjas - sandstorm,g-star,polyester,100.0,voering:
+GS121U05X-B11,meefic - winterjas - sandstorm,g-star,warm gevoerd,None,voeringdikte:
+GS121U06C-C11,vodan padded hooded - parka - asfalt,g-star,elastomultiester,54.0,materiaal buitenlaag:
+GS121U06C-C11,vodan padded hooded - parka - asfalt,g-star,polyester,46.0,materiaal buitenlaag:
+GS121U06C-C11,vodan padded hooded - parka - asfalt,g-star,polyester,100.0,materiaal vulling:
+GS121U06C-C11,vodan padded hooded - parka - asfalt,g-star,polyester,100.0,voering:
+GS121U06C-C11,vodan padded hooded - parka - asfalt,g-star,duurzaam waterafstotend (dwr),None,coating:
+GS121U045-O11,bomber collar overshirt - halflange jas - brindle,g-star,wol,55.0,materiaal buitenlaag:
+GS121U045-O11,bomber collar overshirt - halflange jas - brindle,g-star,polyester,45.0,materiaal buitenlaag:
+GS121U05U-M11,fluid fishtail hooded - parka - shamrock,g-star,lyocell,100.0,materiaal buitenlaag:
+GS121U05U-M11,fluid fishtail hooded - parka - shamrock,g-star,polyester,100.0,voering:
+GS121U06I-K11,padded - winterjas - osaka blue,g-star,polyamide,100.0,materiaal buitenlaag:
+GS121U06I-K11,padded - winterjas - osaka blue,g-star,polyester,100.0,materiaal vulling:
+GS121U06I-K11,padded - winterjas - osaka blue,g-star,polyester,100.0,voering:
+GS121U06I-K11,padded - winterjas - osaka blue,g-star,warm gevoerd,None,voeringdikte:
+GS121U06I-K11,padded - winterjas - osaka blue,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06N-C11,utility - winterjas - asfalt,g-star,polyester,65.0,materiaal buitenlaag:
+GS121U06N-C11,utility - winterjas - asfalt,g-star,katoen,35.0,materiaal buitenlaag:
+GS121U06N-C11,utility - winterjas - asfalt,g-star,polyester,100.0,materiaal vulling:
+GS121U06N-C11,utility - winterjas - asfalt,g-star,polyester,100.0,voering:
+GS121U06N-C11,utility - winterjas - asfalt,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0TC-A11,soft outdoors - cargobroek - lt chalk gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U05H-C11,stepp - winterjas - elephant skin,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U05H-C11,stepp - winterjas - elephant skin,g-star,polyester,100.0,materiaal vulling:
+GS121U06D-Q11,boyfriend - lichte jas - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U06D-Q11,boyfriend - lichte jas - dk black,g-star,ribfluweel,None,materiaalverwerking:
+GS121U06D-Q11,boyfriend - lichte jas - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121001U-K12,elwood unisex low - relaxed fit jeans - sun faded mont blanc,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001U-K12,elwood unisex low - relaxed fit jeans - sun faded mont blanc,g-star,denim,None,materiaalverwerking:
+GS121001U-K12,elwood unisex low - relaxed fit jeans - sun faded mont blanc,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121C0H6-K11,slim dress - cocktailjurk - osaka blue,g-star,polyester,95.0,materiaal buitenlaag:
+GS121C0H6-K11,slim dress - cocktailjurk - osaka blue,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121C0H6-K11,slim dress - cocktailjurk - osaka blue,g-star,fluweel(achtig),None,materiaalverwerking:
+GS121C0H6-Q11,slim dress - cocktailjurk - dk black,g-star,polyester,95.0,materiaal buitenlaag:
+GS121C0H6-Q11,slim dress - cocktailjurk - dk black,g-star,elastaan,5.0,materiaal buitenlaag:
+GS121C0H6-Q11,slim dress - cocktailjurk - dk black,g-star,fluweel(achtig),None,materiaalverwerking:
+GS121C0H6-Q11,slim dress - cocktailjurk - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U063-K11,whistler puffer - winterjas - racing blue,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U063-K11,whistler puffer - winterjas - racing blue,g-star,polyester,100.0,materiaal vulling:
+GS121U063-K11,whistler puffer - winterjas - racing blue,g-star,polyester,100.0,voering:
+GS121U065-B11,whistler parka puffer - wintermantel - sandstorm,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U065-B11,whistler parka puffer - wintermantel - sandstorm,g-star,polyester,100.0,materiaal vulling:
+GS121U065-B11,whistler parka puffer - wintermantel - sandstorm,g-star,polyester,100.0,voering:
+GS121U065-B11,whistler parka puffer - wintermantel - sandstorm,g-star,warm gevoerd,None,voeringdikte:
+GS121U06F-Q11,hooded - wintermantel - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06F-Q11,hooded - wintermantel - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U06F-Q11,hooded - wintermantel - dk black,g-star,polyester,100.0,voering:
+GS121U065-Q11,whistler parka puffer - wintermantel - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U065-Q11,whistler parka puffer - wintermantel - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U065-Q11,whistler parka puffer - wintermantel - dk black,g-star,polyester,100.0,voering:
+GS121U065-Q11,whistler parka puffer - wintermantel - dk black,g-star,warm gevoerd,None,voeringdikte:
+GS121U064-Q11,reversible - wintermantel - neo black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U064-Q11,reversible - wintermantel - neo black,g-star,polyester,100.0,materiaal vulling:
+GS121U064-Q11,reversible - wintermantel - neo black,g-star,polyester,100.0,voering:
+GS121U064-Q11,reversible - wintermantel - neo black,g-star,warm gevoerd,None,voeringdikte:
+GS121001W-K11,essential arc - spijkerjas - antique faded alps,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001W-K11,essential arc - spijkerjas - antique faded alps,g-star,polyester,65.0,voering:
+GS121001W-K11,essential arc - spijkerjas - antique faded alps,g-star,katoen,35.0,voering:
+GS121001W-K11,essential arc - spijkerjas - antique faded alps,g-star,denim,None,materiaalverwerking:
+GS121U063-M11,whistler puffer - winterjas - antic green,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U063-M11,whistler puffer - winterjas - antic green,g-star,polyester,100.0,materiaal vulling:
+GS121U063-M11,whistler puffer - winterjas - antic green,g-star,polyester,100.0,voering:
+GS121U06F-C11,hooded - wintermantel - asfalt,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06F-C11,hooded - wintermantel - asfalt,g-star,polyester,100.0,materiaal vulling:
+GS121U06F-C11,hooded - wintermantel - asfalt,g-star,polyester,100.0,voering:
+GS121U04M-Q11,whistler - winterjas - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U04M-Q11,whistler - winterjas - dk black,g-star,polyester,100.0,voering:
+GS121U04M-Q11,whistler - winterjas - dk black,g-star,polyester,100.0,materiaal vulling:
+GS121U04M-Q11,whistler - winterjas - dk black,g-star,polyester,100.0,voering:
+GS121U04M-Q11,whistler - winterjas - dk black,g-star,warm gevoerd,None,voeringdikte:
+GS121001W-K12,essential arc - spijkerjas - vintage annecy restored,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001W-K12,essential arc - spijkerjas - vintage annecy restored,g-star,polyester,65.0,voering:
+GS121001W-K12,essential arc - spijkerjas - vintage annecy restored,g-star,katoen,35.0,voering:
+GS121001W-K12,essential arc - spijkerjas - vintage annecy restored,g-star,denim,None,materiaalverwerking:
+GS121U06F-K11,hooded - wintermantel - oyster blue,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U06F-K11,hooded - wintermantel - oyster blue,g-star,polyester,100.0,materiaal vulling:
+GS121U06F-K11,hooded - wintermantel - oyster blue,g-star,polyester,100.0,voering:
+GS121U06I-M11,padded - winterjas - ensis green,g-star,polyamide,100.0,materiaal buitenlaag:
+GS121U06I-M11,padded - winterjas - ensis green,g-star,polyester,100.0,materiaal vulling:
+GS121U06I-M11,padded - winterjas - ensis green,g-star,polyester,100.0,voering:
+GS121U06I-M11,padded - winterjas - ensis green,g-star,warm gevoerd,None,voeringdikte:
+GS121U06I-M11,padded - winterjas - ensis green,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS122T0MY-K11,padded - bomberjacks - osaka blue,g-star,polyamide,100.0,materiaal buitenlaag:
+GS122T0MY-K11,padded - bomberjacks - osaka blue,g-star,polyester,100.0,materiaal vulling:
+GS122T0MY-K11,padded - bomberjacks - osaka blue,g-star,polyester,100.0,voering:
+GS121D0NA-C11,gsraw knot - t-shirt print - light building,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0NA-C11,gsraw knot - t-shirt print - light building,g-star,jersey,None,materiaalverwerking:
+GS121D141-C11,back zip - top - black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D141-C11,back zip - top - black,g-star,jersey,None,materiaalverwerking:
+GS121N0EN-K22,kate boyfriend - relaxed fit jeans - vintage dirtbag destroyed,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0EN-K22,kate boyfriend - relaxed fit jeans - vintage dirtbag destroyed,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EN-K22,kate boyfriend - relaxed fit jeans - vintage dirtbag destroyed,g-star,denim,None,materiaalverwerking:
+GS121T0EI-K11,bowey overall - tuinbroek - vintage cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EI-K11,bowey overall - tuinbroek - vintage cloudburst,g-star,denim,None,materiaalverwerking:
+GS121N0EM-K12,3301 mid skinny wmn - jeans skinny fit - faded blue,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0EM-K12,3301 mid skinny wmn - jeans skinny fit - faded blue,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0EM-K12,3301 mid skinny wmn - jeans skinny fit - faded blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0EM-K12,3301 mid skinny wmn - jeans skinny fit - faded blue,g-star,denim,None,materiaalverwerking:
+GS121N0EM-K12,3301 mid skinny wmn - jeans skinny fit - faded blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0U2-A11,3301 - bootcut jeans - paper white gd,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0U2-A11,3301 - bootcut jeans - paper white gd,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0U2-A11,3301 - bootcut jeans - paper white gd,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0U2-A11,3301 - bootcut jeans - paper white gd,g-star,denim,None,materiaalverwerking:
+GS121N0U2-A11,3301 - bootcut jeans - paper white gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SV-K11,midge slim straight - slim fit jeans - faded blue stream,g-star,katoen,79.0,materiaal buitenlaag:
+GS121N0SV-K11,midge slim straight - slim fit jeans - faded blue stream,g-star,lyocell,19.0,materiaal buitenlaag:
+GS121N0SV-K11,midge slim straight - slim fit jeans - faded blue stream,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0SV-K11,midge slim straight - slim fit jeans - faded blue stream,g-star,denim,None,materiaalverwerking:
+GS121D13U-Q11,faux embro loose regular - t-shirt print - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13U-Q11,faux embro loose regular - t-shirt print - dk black,g-star,jersey,None,materiaalverwerking:
+GS121T0EZ-Q11,wide - jumpsuit - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121T0EZ-Q11,wide - jumpsuit - dk black,g-star,jersey,None,materiaalverwerking:
+GS121N0SE-K14,bowey boyfriend - relaxed fit jeans - sun faded cloudburst,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SE-K14,bowey boyfriend - relaxed fit jeans - sun faded cloudburst,g-star,denim,None,materiaalverwerking:
+GS121D152-K11,overdyed slim long sleeve - longsleeve - amann gd,g-star,katoen,98.0,materiaal buitenlaag:
+GS121D152-K11,overdyed slim long sleeve - longsleeve - amann gd,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0SU-K11,bootcut jeans - faded sea point blue,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0SU-K11,bootcut jeans - faded sea point blue,g-star,elastomultiester,5.0,materiaal buitenlaag:
+GS121N0SU-K11,bootcut jeans - faded sea point blue,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0SU-K11,bootcut jeans - faded sea point blue,g-star,denim,None,materiaalverwerking:
+GS121N0QZ-K15,deck high loose - relaxed fit jeans - faded blue marble,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0QZ-K15,deck high loose - relaxed fit jeans - faded blue marble,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0QZ-K15,deck high loose - relaxed fit jeans - faded blue marble,g-star,denim,None,materiaalverwerking:
+GS121N0QZ-K15,deck high loose - relaxed fit jeans - faded blue marble,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121A0FU-B11,bronson mid skinny - chino - sahara,g-star,katoen,98.0,materiaal buitenlaag:
+GS121A0FU-B11,bronson mid skinny - chino - sahara,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121C0F8-O11,long - blousejurk - chocolat,g-star,katoen,78.0,materiaal buitenlaag:
+GS121C0F8-O11,long - blousejurk - chocolat,g-star,linnen,22.0,materiaal buitenlaag:
+GS121C0F8-O11,long - blousejurk - chocolat,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0FI-K12,3301 skinny - jeans skinny fit - faded summer sky,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0FI-K12,3301 skinny - jeans skinny fit - faded summer sky,g-star,elastomultiester,4.0,materiaal buitenlaag:
+GS121N0FI-K12,3301 skinny - jeans skinny fit - faded summer sky,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0FI-K12,3301 skinny - jeans skinny fit - faded summer sky,g-star,denim,None,materiaalverwerking:
+GS121A0TH-Q11,slim chino - chino - dk black,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0TH-Q11,slim chino - chino - dk black,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121D14R-K11,overdyed henley slim - longsleeve - osaka blue gd,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D14R-K11,overdyed henley slim - longsleeve - osaka blue gd,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121D14R-K11,overdyed henley slim - longsleeve - osaka blue gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0NS-K18,3301 flare - bootcut jeans - worn in aurora,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0NS-K18,3301 flare - bootcut jeans - worn in aurora,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0NS-K18,3301 flare - bootcut jeans - worn in aurora,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0NS-K18,3301 flare - bootcut jeans - worn in aurora,g-star,denim,None,materiaalverwerking:
+GS121D14R-Q11,overdyed henley slim - longsleeve - dk black gd,g-star,katoen,96.0,materiaal buitenlaag:
+GS121D14R-Q11,overdyed henley slim - longsleeve - dk black gd,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121D14R-Q11,overdyed henley slim - longsleeve - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0RC-K11,judee loose cut waistband - relaxed fit jeans - raw denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HL-Q11,g-star dress - jerseyjurk - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HL-Q11,g-star dress - jerseyjurk - dk black gd,g-star,jersey,None,materiaalverwerking:
+GS121C0HL-Q11,g-star dress - jerseyjurk - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0PP-K19,judee loose - relaxed fit jeans - dark blue denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0PP-K19,judee loose - relaxed fit jeans - dark blue denim,g-star,denim,None,materiaalverwerking:
+GS121N0PP-K19,judee loose - relaxed fit jeans - dark blue denim,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0FI-C11,3301 skinny - jeans skinny fit - sun faded glacier grey,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N0FI-C11,3301 skinny - jeans skinny fit - sun faded glacier grey,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0FI-C11,3301 skinny - jeans skinny fit - sun faded glacier grey,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0FI-C11,3301 skinny - jeans skinny fit - sun faded glacier grey,g-star,denim,None,materiaalverwerking:
+ZZO2F5B20-K00,utility dress short sleeve - jurk - stay raw denim,g-star,katoen,90.0,materiaal buitenlaag:
+ZZO2F5B20-K00,utility dress short sleeve - jurk - stay raw denim,g-star,linnen,10.0,materiaal buitenlaag:
+GS121N0EN-K19,kate boyfriend - relaxed fit jeans - antic sand blast,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0EN-K19,kate boyfriend - relaxed fit jeans - antic sand blast,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0EN-K19,kate boyfriend - relaxed fit jeans - antic sand blast,g-star,denim,None,materiaalverwerking:
+GS121J0D5-A11,tape loose - sweater - chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0D5-A11,tape loose - sweater - chalk,g-star,sweatstof,None,materiaalverwerking:
+GS121N0QZ-Q11,deck high loose - relaxed fit jeans - worn in deep space,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0QZ-Q11,deck high loose - relaxed fit jeans - worn in deep space,g-star,denim,None,materiaalverwerking:
+GS121N0BQ-Q13,midge mid waist - bootcut jeans - faded black magnet,g-star,polyester,65.0,materiaal buitenlaag:
+GS121N0BQ-Q13,midge mid waist - bootcut jeans - faded black magnet,g-star,elastomultiester,35.0,materiaal buitenlaag:
+GS121N0BQ-Q13,midge mid waist - bootcut jeans - faded black magnet,g-star,denim,None,materiaalverwerking:
+GS121N0LE-K21,lhana skinny - jeans skinny fit - worn in indigo hardware,g-star,katoen,79.0,materiaal buitenlaag:
+GS121N0LE-K21,lhana skinny - jeans skinny fit - worn in indigo hardware,g-star,lyocell,19.0,materiaal buitenlaag:
+GS121N0LE-K21,lhana skinny - jeans skinny fit - worn in indigo hardware,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0LE-K21,lhana skinny - jeans skinny fit - worn in indigo hardware,g-star,denim,None,materiaalverwerking:
+GS121A0TL-K11,kate boyfriend - broek - osaka blue,g-star,katoen,97.0,materiaal buitenlaag:
+GS121A0TL-K11,kate boyfriend - broek - osaka blue,g-star,elastaan,3.0,materiaal buitenlaag:
+GS121N06B-Q11,lynn mid super skinny - jeans skinny fit - yield black ultimate stretch denim,g-star,katoen,60.0,materiaal buitenlaag:
+GS121N06B-Q11,lynn mid super skinny - jeans skinny fit - yield black ultimate stretch denim,g-star,polyester,18.0,materiaal buitenlaag:
+GS121N06B-Q11,lynn mid super skinny - jeans skinny fit - yield black ultimate stretch denim,g-star,elastomultiester,11.0,materiaal buitenlaag:
+GS121N06B-Q11,lynn mid super skinny - jeans skinny fit - yield black ultimate stretch denim,g-star,viscose,7.0,materiaal buitenlaag:
+GS121N06B-Q11,lynn mid super skinny - jeans skinny fit - yield black ultimate stretch denim,g-star,elastaan,4.0,materiaal buitenlaag:
+GS121N06B-Q11,lynn mid super skinny - jeans skinny fit - yield black ultimate stretch denim,g-star,denim,None,materiaalverwerking:
+GS121001U-K13,elwood unisex low - relaxed fit jeans - antique faded alps,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001U-K13,elwood unisex low - relaxed fit jeans - antique faded alps,g-star,denim,None,materiaalverwerking:
+GS121001U-K13,elwood unisex low - relaxed fit jeans - antique faded alps,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0SX-K11,3301 skinny - jeans skinny fit - antique faded ripped icecap,g-star,katoen,98.0,materiaal buitenlaag:
+GS121N0SX-K11,3301 skinny - jeans skinny fit - antique faded ripped icecap,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,viscose,80.0,materiaal buitenlaag:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,polyamide,20.0,materiaal buitenlaag:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,viscose,80.0,materiaal buitenlaag mouwen:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,polyamide,20.0,materiaal buitenlaag mouwen:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,viscose,80.0,materiaal buitenlaag inzetstuk:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,polyamide,20.0,materiaal buitenlaag inzetstuk:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,breiwerk,None,materiaalverwerking:
+GS121I0AU-A11,pointelle - trui - chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D0ZW-K11,eyben slim - t-shirt basic - sartho blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0ZW-K11,eyben slim - t-shirt basic - sartho blue,g-star,jersey,None,materiaalverwerking:
+GS121N0NS-C14,3301 flare - bootcut jeans - worn in asteroid grey,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0NS-C14,3301 flare - bootcut jeans - worn in asteroid grey,g-star,elastomultiester,5.0,materiaal buitenlaag:
+GS121N0NS-C14,3301 flare - bootcut jeans - worn in asteroid grey,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0NS-C14,3301 flare - bootcut jeans - worn in asteroid grey,g-star,denim,None,materiaalverwerking:
+GS121N0S9-O11,judee carp - broek - dk fawn,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0S9-O11,judee carp - broek - dk fawn,g-star,canvas,None,materiaalverwerking:
+GS121N0SD-K12,ace 2.0 biker - slim fit jeans - worn in aurora,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0SD-K12,ace 2.0 biker - slim fit jeans - worn in aurora,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0SD-K12,ace 2.0 biker - slim fit jeans - worn in aurora,g-star,denim,None,materiaalverwerking:
+GS121C0HH-Q11,coated - jerseyjurk - dk black shiny black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121C0HH-Q11,coated - jerseyjurk - dk black shiny black,g-star,jersey,None,materiaalverwerking:
+GS121C0HH-Q11,coated - jerseyjurk - dk black shiny black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TE-K11,viktoria high - straight leg jeans - worn in midnight,g-star,,None,
+GS121N0TE-K11,viktoria high - straight leg jeans - worn in midnight,g-star,denim,None,materiaalverwerking:
+GS121N0TE-K11,viktoria high - straight leg jeans - worn in midnight,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121B072-Q11,holiday through - minirok - shadow htr,g-star,katoen,99.0,materiaal buitenlaag:
+GS121B072-Q11,holiday through - minirok - shadow htr,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121B072-Q11,holiday through - minirok - shadow htr,g-star,denim,None,materiaalverwerking:
+GS121B072-Q11,holiday through - minirok - shadow htr,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D135-J12,eyben slim v - t-shirt basic - lt berry mist,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D135-J12,eyben slim v - t-shirt basic - lt berry mist,g-star,jersey,None,materiaalverwerking:
+GS121E0G4-Q11,boxy - overhemdblouse - dk black gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0G4-Q11,boxy - overhemdblouse - dk black gd,g-star,denim,None,materiaalverwerking:
+GS121E0G4-Q11,boxy - overhemdblouse - dk black gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TO-K11,kate boyfriend - straight leg jeans - raw denim,g-star,katoen,99.0,materiaal buitenlaag:
+GS121N0TO-K11,kate boyfriend - straight leg jeans - raw denim,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0BU-K12,lynn mid super skinny wmn - jeans skinny fit - faded blue,g-star,katoen,60.0,materiaal buitenlaag:
+GS121N0BU-K12,lynn mid super skinny wmn - jeans skinny fit - faded blue,g-star,viscose,23.0,materiaal buitenlaag:
+GS121N0BU-K12,lynn mid super skinny wmn - jeans skinny fit - faded blue,g-star,polyester,15.0,materiaal buitenlaag:
+GS121N0BU-K12,lynn mid super skinny wmn - jeans skinny fit - faded blue,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0BU-K12,lynn mid super skinny wmn - jeans skinny fit - faded blue,g-star,denim,None,materiaalverwerking:
+GS121N0BU-K12,lynn mid super skinny wmn - jeans skinny fit - faded blue,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D12V-J11,front seam - t-shirt basic - deep ginger,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D12V-J11,front seam - t-shirt basic - deep ginger,g-star,jersey,None,materiaalverwerking:
+GS121D12V-J11,front seam - t-shirt basic - deep ginger,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121J0D8-A11,embro print oversized hooded - hoodie - chalk,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0D8-A11,embro print oversized hooded - hoodie - chalk,g-star,sweatstof,None,materiaalverwerking:
+GS121J0D8-A11,embro print oversized hooded - hoodie - chalk,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13S-K11,front seam - longsleeve - osaka blue,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13S-K11,front seam - longsleeve - osaka blue,g-star,jersey,None,materiaalverwerking:
+GS121N06H-K12,midge zip skinny - jeans skinny fit - neutro stretch denim,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N06H-K12,midge zip skinny - jeans skinny fit - neutro stretch denim,g-star,polyester,7.0,materiaal buitenlaag:
+GS121N06H-K12,midge zip skinny - jeans skinny fit - neutro stretch denim,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N06H-K12,midge zip skinny - jeans skinny fit - neutro stretch denim,g-star,denim,None,materiaalverwerking:
+GS121N06H-K12,midge zip skinny - jeans skinny fit - neutro stretch denim,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS122G110-K11,ace 2 0 - straight leg jeans - worn in midnight blue od,g-star,katoen,99.0,materiaal buitenlaag:
+GS122G110-K11,ace 2 0 - straight leg jeans - worn in midnight blue od,g-star,elastaan,1.0,materiaal buitenlaag:
+GS122G110-K11,ace 2 0 - straight leg jeans - worn in midnight blue od,g-star,denim,None,materiaalverwerking:
+None,asymmetric zip snug - trui - chalk,g-star,,None,
+None,asymmetric zip snug - trui - chalk,g-star,,None,
+None,army ringer slim - t-shirt print - dk black gd,g-star,,None,
+None,army ringer slim - t-shirt print - dk black gd,g-star,,None,
+None,strace straight - straight leg jeans - worn in blizzard,g-star,,None,
+None,strace straight - straight leg jeans - worn in blizzard,g-star,,None,
+None,script shiny - t-shirt print - baron,g-star,,None,
+None,script shiny - t-shirt print - baron,g-star,,None,
+None,script shiny - t-shirt print - baron,g-star,,None,
+None,front seam - t-shirt basic - osaka blue,g-star,,None,
+None,front seam - t-shirt basic - osaka blue,g-star,,None,
+None,autograph - sweater - eggnog,g-star,,None,
+None,autograph - sweater - eggnog,g-star,,None,
+None,graphic - sweater - dk black,g-star,,None,
+None,graphic - sweater - dk black,g-star,,None,
+None,graphic - sweater - dk black,g-star,,None,
+None,graphic - sweater - dk black,g-star,,None,
+None,loose hooded - jurk - icelandic blue,g-star,,None,
+None,loose hooded - jurk - icelandic blue,g-star,,None,
+None,bowey boyfriend - relaxed fit jeans - rembrandt lasered self portrait,g-star,,None,
+None,g-star shape skinny - slim fit jeans - faded blues,g-star,,None,
+None,g-star shape skinny - slim fit jeans - faded blues,g-star,,None,
+None,g-star shape skinny - slim fit jeans - faded blues,g-star,,None,
+None,regular elwood unisex - relaxed fit jeans - faded bornite,g-star,,None,
+None,regular elwood unisex - relaxed fit jeans - faded bornite,g-star,,None,
+0,gathered slim - longsleeve - toasted coconut,g-star,,None,
+0,gathered slim - longsleeve - toasted coconut,g-star,,None,
+None,button through short sleeve - spijkerjurk - antic green,g-star,,None,
+None,button through short sleeve - spijkerjurk - antic green,g-star,,None,
+None,button through short sleeve - spijkerjurk - antic green,g-star,,None,
+None,arc 3d low boyfriend - relaxed fit jeans - neutro stretch denim,g-star,,None,
+None,arc 3d low boyfriend - relaxed fit jeans - neutro stretch denim,g-star,,None,
+GS121E0FK-M11,adjustable tucked sleeve - top - ensis green,g-star,katoen,100.0,materiaal buitenlaag:
+GS121E0FK-M11,adjustable tucked sleeve - top - ensis green,g-star,jersey,None,materiaalverwerking:
+GS121N0SE-K12,bowey boyfriend - relaxed fit jeans - antique faded blue heron restored,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0SE-K12,bowey boyfriend - relaxed fit jeans - antique faded blue heron restored,g-star,denim,None,materiaalverwerking:
+GS121N0PS-K11,kafey ultra high - slim fit jeans - faded blues,g-star,katoen,98.0,materiaal buitenlaag:
+GS121N0PS-K11,kafey ultra high - slim fit jeans - faded blues,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0PS-K11,kafey ultra high - slim fit jeans - faded blues,g-star,denim,None,materiaalverwerking:
+GS121N0PS-K11,kafey ultra high - slim fit jeans - faded blues,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121D13C-Q11,merch - top - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D13C-Q11,merch - top - dk black,g-star,jersey,None,materiaalverwerking:
+GS121D13C-Q11,merch - top - dk black,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N08V-K11,arc 3d skinny - jeans skinny fit - elto superstretch,g-star,katoen,91.0,materiaal buitenlaag:
+GS121N08V-K11,arc 3d skinny - jeans skinny fit - elto superstretch,g-star,elastomultiester,8.0,materiaal buitenlaag:
+GS121N08V-K11,arc 3d skinny - jeans skinny fit - elto superstretch,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N08V-K11,arc 3d skinny - jeans skinny fit - elto superstretch,g-star,denim,None,materiaalverwerking:
+GS121N08V-Q11,arc 3d skinny - jeans skinny fit - pitch black,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N08V-Q11,arc 3d skinny - jeans skinny fit - pitch black,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N08V-Q11,arc 3d skinny - jeans skinny fit - pitch black,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N08V-Q11,arc 3d skinny - jeans skinny fit - pitch black,g-star,denim,None,materiaalverwerking:
+GS121J0CO-Q11,essential loose - trui - dk black,g-star,katoen,100.0,materiaal buitenlaag:
+GS121J0CO-Q11,essential loose - trui - dk black,g-star,sweatstof,None,materiaalverwerking:
+GS121I0AL-T11,loose - sweater - dk black lace wave,g-star,katoen,100.0,materiaal buitenlaag:
+GS121I0AL-T11,loose - sweater - dk black lace wave,g-star,sweatstof,None,materiaalverwerking:
+GS121D0ZZ-A11,eyben stripe slim short sleeve - t-shirt print - milk sartho blue stripe,g-star,katoen,100.0,materiaal buitenlaag:
+GS121D0ZZ-A11,eyben stripe slim short sleeve - t-shirt print - milk sartho blue stripe,g-star,jersey,None,materiaalverwerking:
+GS121G0CF-M11,officer short - lichte jas - shamrock,g-star,viscose,90.0,materiaal buitenlaag:
+GS121G0CF-M11,officer short - lichte jas - shamrock,g-star,polyester,10.0,materiaal buitenlaag:
+GS121G0CF-M11,officer short - lichte jas - shamrock,g-star,polyester,65.0,voering:
+GS121G0CF-M11,officer short - lichte jas - shamrock,g-star,katoen,35.0,voering:
+GS121N0NS-K19,3301 flare - bootcut jeans - worn in overdrive cobler,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0NS-K19,3301 flare - bootcut jeans - worn in overdrive cobler,g-star,elastomultiester,4.0,materiaal buitenlaag:
+GS121N0NS-K19,3301 flare - bootcut jeans - worn in overdrive cobler,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0NS-K19,3301 flare - bootcut jeans - worn in overdrive cobler,g-star,denim,None,materiaalverwerking:
+GS121N0NS-K19,3301 flare - bootcut jeans - worn in overdrive cobler,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0TD-K11,lhana - jeans skinny fit - worn in aquamarine cobler,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0TD-K11,lhana - jeans skinny fit - worn in aquamarine cobler,g-star,elastomultiester,4.0,materiaal buitenlaag:
+GS121N0TD-K11,lhana - jeans skinny fit - worn in aquamarine cobler,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0TD-K11,lhana - jeans skinny fit - worn in aquamarine cobler,g-star,denim,None,materiaalverwerking:
+GS121N0TD-K11,lhana - jeans skinny fit - worn in aquamarine cobler,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121U06Q-M11,overdyed track - sweater met rits - ensis green gd,g-star,katoen,100.0,materiaal buitenlaag:
+GS121U06Q-M11,overdyed track - sweater met rits - ensis green gd,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS122G0YH-C11,noxer straight - straight leg jeans - sun faded glacier grey,g-star,katoen,99.0,materiaal buitenlaag:
+GS122G0YH-C11,noxer straight - straight leg jeans - sun faded glacier grey,g-star,elastaan,1.0,materiaal buitenlaag:
+GS122G0YH-C11,noxer straight - straight leg jeans - sun faded glacier grey,g-star,denim,None,materiaalverwerking:
+GS121U05V-B11,trench coat - trenchcoat - lt rock,g-star,katoen,74.0,materiaal buitenlaag:
+GS121U05V-B11,trench coat - trenchcoat - lt rock,g-star,viscose,26.0,materiaal buitenlaag:
+GS121U05V-B11,trench coat - trenchcoat - lt rock,g-star,polyester,100.0,voering:
+GS121U05V-B11,trench coat - trenchcoat - lt rock,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121G0CH-K11,long biker trench - trenchcoat - worn in indigo gear,g-star,katoen,100.0,materiaal buitenlaag:
+GS121G0CH-K11,long biker trench - trenchcoat - worn in indigo gear,g-star,niet gevoerd,None,voeringdikte:
+GS121G0CH-K11,long biker trench - trenchcoat - worn in indigo gear,g-star,denim,None,materiaalverwerking:
+GS121N0T3-K11,kate - straight leg jeans - worn in night ocean gd cobler,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0T3-K11,kate - straight leg jeans - worn in night ocean gd cobler,g-star,denim,None,materiaalverwerking:
+GS121N0T3-K11,kate - straight leg jeans - worn in night ocean gd cobler,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0S2-K11,3301 skinny - slim fit jeans - antique faded blue topaz,g-star,katoen,89.0,materiaal buitenlaag:
+GS121N0S2-K11,3301 skinny - slim fit jeans - antique faded blue topaz,g-star,elastaan,11.0,materiaal buitenlaag:
+GS121N0S2-K11,3301 skinny - slim fit jeans - antique faded blue topaz,g-star,denim,None,materiaalverwerking:
+GS121G0CF-K11,officer short - lichte jas - petrol,g-star,viscose,90.0,materiaal buitenlaag:
+GS121G0CF-K11,officer short - lichte jas - petrol,g-star,polyester,10.0,materiaal buitenlaag:
+GS121G0CF-K11,officer short - lichte jas - petrol,g-star,polyester,65.0,voering:
+GS121G0CF-K11,officer short - lichte jas - petrol,g-star,katoen,35.0,voering:
+GS121C0FA-Q11,tape - jurk - caviar,g-star,katoen,55.0,materiaal buitenlaag:
+GS121C0FA-Q11,tape - jurk - caviar,g-star,polyester,45.0,materiaal buitenlaag:
+GS121C0FA-Q11,tape - jurk - caviar,g-star,sweatstof,None,materiaalverwerking:
+GS121N0OW-K12,3301 - jeans skinny fit - faded cascade,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0OW-K12,3301 - jeans skinny fit - faded cascade,g-star,elastomultiester,6.0,materiaal buitenlaag:
+GS121N0OW-K12,3301 - jeans skinny fit - faded cascade,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N0OW-K12,3301 - jeans skinny fit - faded cascade,g-star,denim,None,materiaalverwerking:
+GS121001S-K12,loose elwood unisex - wijde jeans - ashore,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001S-K12,loose elwood unisex - wijde jeans - ashore,g-star,ribfluweel,None,materiaalverwerking:
+GS121N0MD-Q11,noxer straight - slim fit jeans - pitch black,g-star,katoen,92.0,materiaal buitenlaag:
+GS121N0MD-Q11,noxer straight - slim fit jeans - pitch black,g-star,elastomultiester,7.0,materiaal buitenlaag:
+GS121N0MD-Q11,noxer straight - slim fit jeans - pitch black,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121N0MD-Q11,noxer straight - slim fit jeans - pitch black,g-star,denim,None,materiaalverwerking:
+GS121N0T1-K11,barrel utility high - relaxed fit jeans - raw denim,g-star,katoen,100.0,materiaal buitenlaag:
+GS121N0T1-K11,barrel utility high - relaxed fit jeans - raw denim,g-star,denim,None,materiaalverwerking:
+GS121N01X-K11,lynn mid skinny - jeans skinny fit - joll superstretch,g-star,katoen,93.0,materiaal buitenlaag:
+GS121N01X-K11,lynn mid skinny - jeans skinny fit - joll superstretch,g-star,polyester,5.0,materiaal buitenlaag:
+GS121N01X-K11,lynn mid skinny - jeans skinny fit - joll superstretch,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N01X-K11,lynn mid skinny - jeans skinny fit - joll superstretch,g-star,denim,None,materiaalverwerking:
+GS121N01X-K11,lynn mid skinny - jeans skinny fit - joll superstretch,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N02M-K14,3301 contour high skinny - jeans skinny fit - slander superstretch,g-star,lyocell,35.0,materiaal buitenlaag:
+GS121N02M-K14,3301 contour high skinny - jeans skinny fit - slander superstretch,g-star,katoen,35.0,materiaal buitenlaag:
+GS121N02M-K14,3301 contour high skinny - jeans skinny fit - slander superstretch,g-star,polyester,28.0,materiaal buitenlaag:
+GS121N02M-K14,3301 contour high skinny - jeans skinny fit - slander superstretch,g-star,elastaan,2.0,materiaal buitenlaag:
+GS121N02M-K14,3301 contour high skinny - jeans skinny fit - slander superstretch,g-star,denim,None,materiaalverwerking:
+GS121N02M-K14,3301 contour high skinny - jeans skinny fit - slander superstretch,g-star,ja,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121001S-K11,loose elwood unisex - wijde jeans - ignition destroyed,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001S-K11,loose elwood unisex - wijde jeans - ignition destroyed,g-star,denim,None,materiaalverwerking:
+GS121001U-K11,elwood unisex low - relaxed fit jeans - vintage annecy restored,g-star,katoen,100.0,materiaal buitenlaag:
+GS121001U-K11,elwood unisex low - relaxed fit jeans - vintage annecy restored,g-star,denim,None,materiaalverwerking:
+GS121001U-K11,elwood unisex low - relaxed fit jeans - vintage annecy restored,g-star,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+GS121N0LE-C13,lhana skinny - jeans skinny fit - faded grey,g-star,katoen,94.0,materiaal buitenlaag:
+GS121N0LE-C13,lhana skinny - jeans skinny fit - faded grey,g-star,elastomultiester,5.0,materiaal buitenlaag:
+GS121N0LE-C13,lhana skinny - jeans skinny fit - faded grey,g-star,elastaan,1.0,materiaal buitenlaag:
+GS121G0BQ-N11,nylon bomber women - bomberjacks - oliv,g-star,polyamide,100.0,materiaal buitenlaag:
+GS121G0BQ-N11,nylon bomber women - bomberjacks - oliv,g-star,polyester,100.0,materiaal vulling:
+GS121G0BQ-N11,nylon bomber women - bomberjacks - oliv,g-star,polyamide,100.0,voering:
+GS121G0BQ-N11,nylon bomber women - bomberjacks - oliv,g-star,licht gevoerd,None,voeringdikte:
+GS121U05I-C12,whistler - wintermantel - icelandic blue,g-star,polyester,100.0,materiaal buitenlaag:
+GS121U05I-C12,whistler - wintermantel - icelandic blue,g-star,polyester,100.0,materiaal vulling:
+GS121U05I-C12,whistler - wintermantel - icelandic blue,g-star,polyester,100.0,voering:
+GS121G08P-Q11,meefic hooded padded - winterjas - dk black,g-star,polyester,100.0,materiaal buitenlaag:
+GS121G08P-Q11,meefic hooded padded - winterjas - dk black,g-star,polyester,100.0,voering:

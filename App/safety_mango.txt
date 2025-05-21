@@ -1,0 +1,1590 @@
+item_id,item_name,brand,material,percentage,term
+M9121T0YC-I11,yep - jumpsuit - purple,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0YC-I11,yep - jumpsuit - purple,mango,polyester,96.0,voering:
+M9121T0YC-I11,yep - jumpsuit - purple,mango,elastaan,4.0,voering:
+M9121N24J-K11,bet - straight leg jeans - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121N24J-K11,bet - straight leg jeans - blue,mango,denim,None,materiaalverwerking:
+M9121E5LY-A11,lino - overhemdblouse - off white,mango,linnen,100.0,materiaal buitenlaag:
+M9121E5O9-K11,porta - blouse - dark blue white,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5O9-K11,porta - blouse - dark blue white,mango,breiwerk,None,materiaalverwerking:
+M9121E5QE-K11,ronaldi - blouse - light blue,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3JH-B11,vest - beige,mango,polyester,72.0,materiaal buitenlaag:
+M9121I3JH-B11,vest - beige,mango,katoen,28.0,materiaal buitenlaag:
+M9121T0YH-H11,long strapless - jumpsuit - dark orange,mango,viscose,61.0,materiaal buitenlaag:
+M9121T0YH-H11,long strapless - jumpsuit - dark orange,mango,linnen,28.0,materiaal buitenlaag:
+M9121T0YH-H11,long strapless - jumpsuit - dark orange,mango,katoen,11.0,materiaal buitenlaag:
+M9121T0YH-H11,long strapless - jumpsuit - dark orange,mango,katoen,100.0,voering:
+M9121C7KR-K11,valvi - maxi-jurk - navy,mango,katoen,95.0,materiaal buitenlaag:
+M9121C7KR-K11,valvi - maxi-jurk - navy,mango,elastaan,5.0,materiaal buitenlaag:
+M9121D2F8-A11,lace strap - top - off white,mango,lyocell,85.0,materiaal buitenlaag:
+M9121D2F8-A11,lace strap - top - off white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121D2F8-A11,lace strap - top - off white,mango,lyocell,85.0,voering:
+M9121D2F8-A11,lace strap - top - off white,mango,polyamide,15.0,voering:
+M9121A3Q5-Q11,danielle - broek - black,mango,viscose,72.0,materiaal buitenlaag:
+M9121A3Q5-Q11,danielle - broek - black,mango,linnen,28.0,materiaal buitenlaag:
+M9121A3PX-K11,bali - broek - bleu marine,mango,katoen,77.0,materiaal buitenlaag:
+M9121A3PX-K11,bali - broek - bleu marine,mango,linnen,23.0,materiaal buitenlaag:
+M9121A3PX-K11,bali - broek - bleu marine,mango,katoen,100.0,voering:
+M9121I3J3-A11,sito - vest - écru,mango,katoen,67.0,materiaal buitenlaag:
+M9121I3J3-A11,sito - vest - écru,mango,polyester,33.0,materiaal buitenlaag:
+M9121I3J3-A11,sito - vest - écru,mango,breiwerk,None,materiaalverwerking:
+M9121S0S7-K11,zoey - jeansshort - bleu moyen,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0S7-K11,zoey - jeansshort - bleu moyen,mango,denim,None,materiaalverwerking:
+M9121C7LG-K11,apple - blousejurk - blue,mango,viscose,100.0,materiaal buitenlaag:
+M9121T0XT-M11,jumpsuit - green,mango,linnen,100.0,materiaal buitenlaag:
+M9121T0XT-M11,jumpsuit - green,mango,polyester,100.0,materiaal buitenlaag inzetstuk:
+M9121T0XT-M11,jumpsuit - green,mango,katoen,100.0,voering:
+M9121A3NG-A11,romina - broek - off white,mango,polyester,75.0,materiaal buitenlaag:
+M9121A3NG-A11,romina - broek - off white,mango,viscose,19.0,materiaal buitenlaag:
+M9121A3NG-A11,romina - broek - off white,mango,elastaan,6.0,materiaal buitenlaag:
+M9121A3NG-A11,romina - broek - off white,mango,viscose,52.0,voering:
+M9121A3NG-A11,romina - broek - off white,mango,polyester,48.0,voering:
+M9121A3PS-G11,broek - rouge,mango,polyester,77.0,materiaal buitenlaag:
+M9121A3PS-G11,broek - rouge,mango,katoen,23.0,materiaal buitenlaag:
+M9121A3PS-G11,broek - rouge,mango,breiwerk,None,materiaalverwerking:
+M9121C7JA-K11,jurk - indigo blue,mango,lyocell,80.0,materiaal buitenlaag:
+M9121C7JA-K11,jurk - indigo blue,mango,linnen,20.0,materiaal buitenlaag:
+M9121C7KO-A11,ocean - jurk - white,mango,katoen,100.0,materiaal buitenlaag:
+M9121I3J1-G11,eliot - vest - rouge,mango,katoen,60.0,materiaal buitenlaag:
+M9121I3J1-G11,eliot - vest - rouge,mango,acryl,40.0,materiaal buitenlaag:
+M9121I3J1-G11,eliot - vest - rouge,mango,breiwerk,None,materiaalverwerking:
+M9121G1SV-B11,halflange jas - sand,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1SV-B11,halflange jas - sand,mango,polyester,56.0,voering:
+M9121G1SV-B11,halflange jas - sand,mango,viscose,44.0,voering:
+M9121A3NX-M11,broek - forest green,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3NX-M11,broek - forest green,mango,katoen,100.0,voering:
+M9121I3JL-A11,vest - ecru,mango,katoen,60.0,materiaal buitenlaag:
+M9121I3JL-A11,vest - ecru,mango,acryl,40.0,materiaal buitenlaag:
+M9121T0Y2-Q11,twist - jumpsuit - black,mango,katoen,73.0,materiaal buitenlaag:
+M9121T0Y2-Q11,twist - jumpsuit - black,mango,polyester,25.0,materiaal buitenlaag:
+M9121T0Y2-Q11,twist - jumpsuit - black,mango,elastaan,2.0,materiaal buitenlaag:
+M9121T0Y2-Q11,twist - jumpsuit - black,mango,katoen,100.0,voering:
+M9121B258-A11,maxirok - off white,mango,polyester,96.0,materiaal buitenlaag:
+M9121B258-A11,maxirok - off white,mango,elastaan,4.0,materiaal buitenlaag:
+M9121T0XL-N11,singapur - jumpsuit - khaki,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0XL-N11,singapur - jumpsuit - khaki,mango,polyester,100.0,materiaal buitenlaag onderste deel:
+M9121T0XL-N11,singapur - jumpsuit - khaki,mango,polyester,100.0,materiaal buitenlaag inzetstuk:
+M9121T0XL-N11,singapur - jumpsuit - khaki,mango,polyester,100.0,voering:
+M9121E5LY-K11,lino - overhemdblouse - dark blue,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3O5-K11,broek - blue,mango,linnen,78.0,materiaal buitenlaag:
+M9121A3O5-K11,broek - blue,mango,katoen,22.0,materiaal buitenlaag:
+M9121S0RK-A11,shorts,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0RK-A11,shorts,mango,katoen,100.0,voering:
+M9121A3O6-A11,broek,mango,katoen,67.0,materiaal buitenlaag:
+M9121A3O6-A11,broek,mango,polyester,33.0,materiaal buitenlaag:
+M9121A3Q4-O11,nemo - broek - bruin,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3Q4-O11,nemo - broek - bruin,mango,katoen,100.0,voering:
+M9121A3Q0-K11,creta - relaxed fit jeans - light blue,mango,lyocell,61.0,materiaal buitenlaag:
+M9121A3Q0-K11,creta - relaxed fit jeans - light blue,mango,katoen,39.0,materiaal buitenlaag:
+M9121A3Q0-K11,creta - relaxed fit jeans - light blue,mango,polyester,80.0,voering:
+M9121A3Q0-K11,creta - relaxed fit jeans - light blue,mango,katoen,20.0,voering:
+M9121A3Q0-K11,creta - relaxed fit jeans - light blue,mango,denim,None,materiaalverwerking:
+M9121A3PS-O11,broek - marron,mango,polyester,77.0,materiaal buitenlaag:
+M9121A3PS-O11,broek - marron,mango,katoen,23.0,materiaal buitenlaag:
+M9121A3PS-O11,broek - marron,mango,breiwerk,None,materiaalverwerking:
+M9121A3MN-A11,cinto - broek - ecru,mango,polyester,74.0,materiaal buitenlaag:
+M9121A3MN-A11,cinto - broek - ecru,mango,viscose,19.0,materiaal buitenlaag:
+M9121A3MN-A11,cinto - broek - ecru,mango,elastaan,7.0,materiaal buitenlaag:
+M9121S0SK-A11,goose - shorts - off white,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0SK-A11,goose - shorts - off white,mango,katoen,100.0,voering:
+M9121E5PO-A11,noelisi - top - blanc cassé,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5PO-A11,noelisi - top - blanc cassé,mango,satijn,None,materiaalverwerking:
+M9121C7IP-K11,marina - galajurk - dark blue,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7IP-K11,marina - galajurk - dark blue,mango,polyester,100.0,voering:
+M9121B27Y-K11,shorts - bleu,mango,katoen,100.0,materiaal buitenlaag:
+M9121C775-Q11,maxi-jurk - black,mango,katoen,95.0,materiaal buitenlaag:
+M9121C775-Q11,maxi-jurk - black,mango,elastaan,5.0,materiaal buitenlaag:
+M9121T0YB-A11,lionela - jumpsuit - off white,mango,lyocell,94.0,materiaal buitenlaag:
+M9121T0YB-A11,lionela - jumpsuit - off white,mango,polyamide,6.0,materiaal buitenlaag:
+M9121T0YB-A11,lionela - jumpsuit - off white,mango,polyester,85.0,voering:
+M9121T0YB-A11,lionela - jumpsuit - off white,mango,katoen,15.0,voering:
+M9121G1RI-B11,blazer - sand,mango,polyester,76.0,materiaal buitenlaag:
+M9121G1RI-B11,blazer - sand,mango,viscose,18.0,materiaal buitenlaag:
+M9121G1RI-B11,blazer - sand,mango,elastaan,6.0,materiaal buitenlaag:
+M9121G1RI-B11,blazer - sand,mango,polyester,55.0,voering:
+M9121G1RI-B11,blazer - sand,mango,viscose,45.0,voering:
+M9121G1RI-B11,blazer - sand,mango,satijn,None,materiaalverwerking:
+M9121C7KY-O11,cupid - jurk - brown,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7MQ-J11,lazaro - galajurk - strawberry,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7LV-O11,etui-jurk - marron,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3QN-A11,pleated - broek - white,mango,viscose,75.0,materiaal buitenlaag:
+M9121A3QN-A11,pleated - broek - white,mango,linnen,25.0,materiaal buitenlaag:
+M9121A3QN-A11,pleated - broek - white,mango,katoen,100.0,voering:
+M9121T0Y0-Q11,yeah - jumpsuit - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3PE-B11,margarit - broek - gris clair pastel,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3PE-B11,margarit - broek - gris clair pastel,mango,polyester,56.0,voering:
+M9121A3PE-B11,margarit - broek - gris clair pastel,mango,viscose,44.0,voering:
+M9121A3MP-B11,zebra - broek - beige,mango,linnen,55.0,materiaal buitenlaag:
+M9121A3MP-B11,zebra - broek - beige,mango,katoen,45.0,materiaal buitenlaag:
+M9121A3MP-B11,zebra - broek - beige,mango,katoen,100.0,voering:
+M9121C7KR-N11,valvi - maxi-jurk - khaki,mango,katoen,95.0,materiaal buitenlaag:
+M9121C7KR-N11,valvi - maxi-jurk - khaki,mango,elastaan,5.0,materiaal buitenlaag:
+M9121A3N9-A11,catherin - flared jeans - white,mango,katoen,99.0,materiaal buitenlaag:
+M9121A3N9-A11,catherin - flared jeans - white,mango,elastaan,1.0,materiaal buitenlaag:
+M9121A3N9-A11,catherin - flared jeans - white,mango,denim,None,materiaalverwerking:
+M9121C7M0-A11,tiko - blousejurk - ecru,mango,linnen,55.0,materiaal buitenlaag:
+M9121C7M0-A11,tiko - blousejurk - ecru,mango,viscose,45.0,materiaal buitenlaag:
+M9121C7M0-A11,tiko - blousejurk - ecru,mango,polyester,80.0,voering:
+M9121C7M0-A11,tiko - blousejurk - ecru,mango,katoen,20.0,voering:
+M9121I3IO-A11,jazmin - trui,mango,acryl,58.0,materiaal buitenlaag:
+M9121I3IO-A11,jazmin - trui,mango,katoen,26.0,materiaal buitenlaag:
+M9121I3IO-A11,jazmin - trui,mango,polyamide,16.0,materiaal buitenlaag:
+M9121I3IO-A11,jazmin - trui,mango,rib,None,materiaalverwerking:
+M9121A3Q9-J11,anna - broek - fuchsia,mango,polyester,47.0,materiaal buitenlaag:
+M9121A3Q9-J11,anna - broek - fuchsia,mango,linnen,35.0,materiaal buitenlaag:
+M9121A3Q9-J11,anna - broek - fuchsia,mango,lyocell,18.0,materiaal buitenlaag:
+M9121A3Q9-J11,anna - broek - fuchsia,mango,katoen,100.0,voering:
+M9121T0XK-A11,padam - jumpsuit - off white,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0XK-A11,padam - jumpsuit - off white,mango,polyester,100.0,voering:
+M9121U1QA-Q11,bodywarmer - black,mango,viscose,75.0,materiaal buitenlaag:
+M9121U1QA-Q11,bodywarmer - black,mango,polyester,25.0,materiaal buitenlaag:
+M9121U1QA-Q11,bodywarmer - black,mango,niet gevoerd,None,voeringdikte:
+M9121E5QW-O11,nemo - overhemdblouse - brown,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2DI-Q11,pep - top - black,mango,viscose,65.0,materiaal buitenlaag:
+M9121D2DI-Q11,pep - top - black,mango,linnen,35.0,materiaal buitenlaag:
+M9121D2DI-Q11,pep - top - black,mango,jersey,None,materiaalverwerking:
+M9121C7J3-G11,pomi - jurk - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0XH-G11,yes - jumpsuit - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0XH-G11,yes - jumpsuit - red,mango,polyester,96.0,voering:
+M9121T0XH-G11,yes - jumpsuit - red,mango,elastaan,4.0,voering:
+M9121E5PC-M11,blouse - light green,mango,lyocell,70.0,materiaal buitenlaag:
+M9121E5PC-M11,blouse - light green,mango,polyamide,30.0,materiaal buitenlaag:
+M9121E5NG-O11,butcher - blouse - marron,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3NJ-B11,jessie - broek - sable,mango,katoen,99.0,materiaal buitenlaag:
+M9121A3NJ-B11,jessie - broek - sable,mango,elastaan,1.0,materiaal buitenlaag:
+M9121G1S5-Q11,amalfi - bodywarmer - black,mango,lyocell,95.0,materiaal buitenlaag:
+M9121G1S5-Q11,amalfi - bodywarmer - black,mango,polyamide,5.0,materiaal buitenlaag:
+M9121G1S5-Q11,amalfi - bodywarmer - black,mango,katoen,100.0,voering:
+M9121I3I0-B11,brick - t-shirt print - camel,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7J1-A11,etui-jurk - ecru,mango,polyester,77.0,materiaal buitenlaag:
+M9121C7J1-A11,etui-jurk - ecru,mango,katoen,22.0,materiaal buitenlaag:
+M9121C7J1-A11,etui-jurk - ecru,mango,elastaan,1.0,materiaal buitenlaag:
+M9121C7HY-T11,volare - maxi-jurk - black,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7HY-T11,volare - maxi-jurk - black,mango,polyester,100.0,voering:
+M9121G1R9-A11,blazer,mango,katoen,51.0,materiaal buitenlaag:
+M9121G1R9-A11,blazer,mango,polyester,45.0,materiaal buitenlaag:
+M9121G1R9-A11,blazer,mango,wol,3.0,materiaal buitenlaag:
+M9121G1R9-A11,blazer,mango,viscose,1.0,materiaal buitenlaag:
+M9121G1R9-A11,blazer,mango,polyester,100.0,voering:
+M9121A3ON-K11,brunoli - broek - dark blue,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3ON-K11,brunoli - broek - dark blue,mango,katoen,100.0,voering:
+M9121N22K-K11,flared jeans - dark blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N22K-K11,flared jeans - dark blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N22K-K11,flared jeans - dark blue,mango,denim,None,materiaalverwerking:
+M9181U005-K11,pyjama - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9181U005-K11,pyjama - blue,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9121U1R8-A11,blazer - écru,mango,polyester,75.0,materiaal buitenlaag:
+M9121U1R8-A11,blazer - écru,mango,viscose,19.0,materiaal buitenlaag:
+M9121U1R8-A11,blazer - écru,mango,elastaan,6.0,materiaal buitenlaag:
+M9121C7JL-G11,etui-jurk - red,mango,viscose,72.0,materiaal buitenlaag:
+M9121C7JL-G11,etui-jurk - red,mango,polyamide,28.0,materiaal buitenlaag:
+M9121C7JL-G11,etui-jurk - red,mango,breiwerk,None,materiaalverwerking:
+M9121T0XG-M11,tomy - jumpsuit - green,mango,linnen,100.0,materiaal buitenlaag:
+M9121T0XG-M11,tomy - jumpsuit - green,mango,katoen,100.0,voering:
+M9121G1SI-O11,tempoli - blazer - brown,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1SI-O11,tempoli - blazer - brown,mango,katoen,100.0,voering:
+M9121I3HS-A11,peras - trui - off white,mango,katoen,50.0,materiaal buitenlaag:
+M9121I3HS-A11,peras - trui - off white,mango,polyester,50.0,materiaal buitenlaag:
+M9121S0S4-O11,vivian - shorts - medium brown,mango,lyocell,100.0,materiaal buitenlaag:
+M9121S0S4-O11,vivian - shorts - medium brown,mango,katoen,100.0,voering:
+M9121A3OI-Q11,plumas - broek - black,mango,viscose,87.0,materiaal buitenlaag:
+M9121A3OI-Q11,plumas - broek - black,mango,polyamide,13.0,materiaal buitenlaag:
+M9121A3OI-Q11,plumas - broek - black,mango,polyester,100.0,voering:
+M9121B258-G11,maxirok - bordeaux,mango,polyester,96.0,materiaal buitenlaag:
+M9121B258-G11,maxirok - bordeaux,mango,elastaan,4.0,materiaal buitenlaag:
+M9121B258-G11,maxirok - bordeaux,mango,satijn,None,materiaalverwerking:
+M9121A3P7-G11,vicky - broek - red,mango,viscose,67.0,materiaal buitenlaag:
+M9121A3P7-G11,vicky - broek - red,mango,polyester,29.0,materiaal buitenlaag:
+M9121A3P7-G11,vicky - broek - red,mango,elastaan,4.0,materiaal buitenlaag:
+M9121C7JH-B11,jurk - beige,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7JH-B11,jurk - beige,mango,katoen,100.0,voering:
+M9121N23W-A11,flared jeans - blanc,mango,katoen,98.0,materiaal buitenlaag:
+M9121N23W-A11,flared jeans - blanc,mango,elastaan,2.0,materiaal buitenlaag:
+M9121N23W-A11,flared jeans - blanc,mango,denim,None,materiaalverwerking:
+M9121C7JH-B11,jurk - beige,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7JH-B11,jurk - beige,mango,katoen,100.0,voering:
+M9121N23W-A11,flared jeans - blanc,mango,katoen,98.0,materiaal buitenlaag:
+M9121N23W-A11,flared jeans - blanc,mango,elastaan,2.0,materiaal buitenlaag:
+M9121N23W-A11,flared jeans - blanc,mango,denim,None,materiaalverwerking:
+M9121E5MZ-M11,lino - overhemdblouse - groen,mango,linnen,80.0,materiaal buitenlaag:
+M9121E5MZ-M11,lino - overhemdblouse - groen,mango,katoen,20.0,materiaal buitenlaag:
+M9121I3IT-O11,trui - chocolate,mango,viscose,70.0,materiaal buitenlaag:
+M9121I3IT-O11,trui - chocolate,mango,linnen,30.0,materiaal buitenlaag:
+M9121I3IT-O11,trui - chocolate,mango,breiwerk,None,materiaalverwerking:
+M9121B283-K11,jeansshort - open blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121B283-K11,jeansshort - open blue,mango,denim,None,materiaalverwerking:
+M9121E5PY-G11,lilium - top - red,mango,viscose,89.0,materiaal buitenlaag:
+M9121E5PY-G11,lilium - top - red,mango,polyamide,11.0,materiaal buitenlaag:
+M9121D2CI-O11,t-shirt basic - medium brown,mango,katoen,75.0,materiaal buitenlaag:
+M9121D2CI-O11,t-shirt basic - medium brown,mango,polyamide,25.0,materiaal buitenlaag:
+M9121D2CI-O11,t-shirt basic - medium brown,mango,breiwerk,None,materiaalverwerking:
+M9121C7LK-K11,maxi-jurk - blue,mango,viscose,54.0,materiaal buitenlaag:
+M9121C7LK-K11,maxi-jurk - blue,mango,lyocell,29.0,materiaal buitenlaag:
+M9121C7LK-K11,maxi-jurk - blue,mango,polyamide,17.0,materiaal buitenlaag:
+M9121E5OF-M11,mamba - overhemdblouse - green,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5P8-O11,julia - overhemdblouse - brown,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7K6-O11,norita - maxi-jurk - brown,mango,katoen,55.0,materiaal buitenlaag:
+M9121C7K6-O11,norita - maxi-jurk - brown,mango,polyamide,43.0,materiaal buitenlaag:
+M9121C7K6-O11,norita - maxi-jurk - brown,mango,elastaan,2.0,materiaal buitenlaag:
+M9121C7KJ-Q11,gem - jurk - black,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7KJ-Q11,gem - jurk - black,mango,polyester,100.0,voering:
+M9121C7LN-B11,tano - jurk - open beige,mango,viscose,59.0,materiaal buitenlaag:
+M9121C7LN-B11,tano - jurk - open beige,mango,polyester,23.0,materiaal buitenlaag:
+M9121C7LN-B11,tano - jurk - open beige,mango,elastaan,18.0,materiaal buitenlaag:
+M9121C7LN-B11,tano - jurk - open beige,mango,viscose,100.0,voering:
+M9121D2AW-N11,sita - t-shirt basic - kaki,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2AW-A11,sita - t-shirt basic - off white,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3ON-B11,brunoli - broek - beige,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3ON-B11,brunoli - broek - beige,mango,katoen,100.0,voering:
+M9121S0S2-J11,shorts - pink,mango,katoen,80.0,materiaal buitenlaag:
+M9121S0S2-J11,shorts - pink,mango,polyester,20.0,materiaal buitenlaag:
+M9121D2CQ-K11,porti - t-shirt print - dark blue white,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2CQ-K11,porti - t-shirt print - dark blue white,mango,jersey,None,materiaalverwerking:
+M9121A3PJ-O11,vermut - broek - medium brown,mango,linnen,100.0,materiaal buitenlaag:
+M9181T005-N11,artemis - badpak - khaki,mango,polyester,85.0,materiaal buitenlaag:
+M9181T005-N11,artemis - badpak - khaki,mango,elastaan,15.0,materiaal buitenlaag:
+M9181T005-N11,artemis - badpak - khaki,mango,polyester,100.0,materiaal vulling:
+M9181T005-N11,artemis - badpak - khaki,mango,polyester,92.0,voering:
+M9181T005-N11,artemis - badpak - khaki,mango,elastaan,8.0,voering:
+M9121D2CV-A11,indo - top,mango,katoen,61.0,materiaal buitenlaag:
+M9121D2CV-A11,indo - top,mango,polyamide,34.0,materiaal buitenlaag:
+M9121D2CV-A11,indo - top,mango,elastaan,5.0,materiaal buitenlaag:
+M9121D2CV-A11,indo - top,mango,satijn,None,materiaalverwerking:
+M9121D2AU-B11,daisy - t-shirt print - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3OF-O11,sesete - broek - chocolate,mango,polyester,57.0,materiaal buitenlaag:
+M9121A3OF-O11,sesete - broek - chocolate,mango,viscose,43.0,materiaal buitenlaag:
+M9121A3OF-O11,sesete - broek - chocolate,mango,breiwerk,None,materiaalverwerking:
+M9121A3MO-B11,candela - broek - sand,mango,viscose,46.0,materiaal buitenlaag:
+M9121A3MO-B11,candela - broek - sand,mango,polyamide,43.0,materiaal buitenlaag:
+M9121A3MO-B11,candela - broek - sand,mango,elastaan,11.0,materiaal buitenlaag:
+M9181U007-C11,pyjama - grey,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7LU-O11,victoria - galajurk - brown,mango,viscose,100.0,materiaal buitenlaag:
+M9121A3OR-O11,angela - broek - brown,mango,viscose,87.0,materiaal buitenlaag:
+M9121A3OR-O11,angela - broek - brown,mango,polyester,13.0,materiaal buitenlaag:
+M9121S0SL-K11,paros - shorts - open blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2DW-K11,blouse - open blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0QB-K11,jeansshort - dark blue,mango,lyocell,100.0,materiaal buitenlaag:
+M9121S0QB-K11,jeansshort - dark blue,mango,denim,None,materiaalverwerking:
+M9121I3HU-C11,papaya - t-shirt basic - pastelroze,mango,katoen,56.0,materiaal buitenlaag:
+M9121I3HU-C11,papaya - t-shirt basic - pastelroze,mango,polyester,34.0,materiaal buitenlaag:
+M9121I3HU-C11,papaya - t-shirt basic - pastelroze,mango,polyamide,10.0,materiaal buitenlaag:
+M9121E5PA-J11,overhemdblouse - light pink,mango,lyocell,85.0,materiaal buitenlaag:
+M9121E5PA-J11,overhemdblouse - light pink,mango,polyester,15.0,materiaal buitenlaag:
+M9121D2DU-A11,top - off white,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2DU-A11,top - off white,mango,katoen,100.0,voering:
+M9121U1SG-N11,jas - khaki,mango,katoen,100.0,materiaal buitenlaag:
+M9121B27F-C11,lia - a-lijn rok - pastel pink,mango,polyester,73.0,materiaal buitenlaag:
+M9121B27F-C11,lia - a-lijn rok - pastel pink,mango,polyamide,27.0,materiaal buitenlaag:
+M9121I3H3-B11,trui - light pastel grey,mango,viscose,73.0,materiaal buitenlaag:
+M9121I3H3-B11,trui - light pastel grey,mango,polyamide,27.0,materiaal buitenlaag:
+M9121I3H3-B11,trui - light pastel grey,mango,breiwerk,None,materiaalverwerking:
+M9121T0Y6-K11,naxos - jumpsuit - night blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0Y6-K11,naxos - jumpsuit - night blue,mango,denim,None,materiaalverwerking:
+M9121D2B6-Q11,victoria - poloshirt - black,mango,katoen,50.0,materiaal buitenlaag:
+M9121D2B6-Q11,victoria - poloshirt - black,mango,polyester,50.0,materiaal buitenlaag:
+M9121A3P9-N11,broek - khaki,mango,katoen,55.0,materiaal buitenlaag:
+M9121A3P9-N11,broek - khaki,mango,polyamide,43.0,materiaal buitenlaag:
+M9121A3P9-N11,broek - khaki,mango,elastaan,2.0,materiaal buitenlaag:
+M9121D2D6-J11,benedit - top - pink,mango,viscose,85.0,materiaal buitenlaag:
+M9121D2D6-J11,benedit - top - pink,mango,polyester,15.0,materiaal buitenlaag:
+M9121D2D6-J11,benedit - top - pink,mango,breiwerk,None,materiaalverwerking:
+M9121D2B2-A11,t-shirt basic - ecru,mango,viscose,84.0,materiaal buitenlaag:
+M9121D2B2-A11,t-shirt basic - ecru,mango,polyamide,16.0,materiaal buitenlaag:
+M9121A3OP-Q11,boreli2 - broek - black,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3OP-Q11,boreli2 - broek - black,mango,katoen,100.0,voering:
+M9121U1T4-A11,brod - bodywarmer - écru,mango,linnen,100.0,materiaal buitenlaag:
+M9121U1T4-A11,brod - bodywarmer - écru,mango,katoen,100.0,voering:
+M9121I3H5-O11,vest - brown,mango,polyester,60.0,materiaal buitenlaag:
+M9121I3H5-O11,vest - brown,mango,katoen,40.0,materiaal buitenlaag:
+M9121I3H5-O11,vest - brown,mango,breiwerk,None,materiaalverwerking:
+M9121D2D6-O11,benedit - top - brown,mango,viscose,85.0,materiaal buitenlaag:
+M9121D2D6-O11,benedit - top - brown,mango,polyester,15.0,materiaal buitenlaag:
+M9121D2D6-O11,benedit - top - brown,mango,breiwerk,None,materiaalverwerking:
+M9121A3OC-O11,tempoli - broek - brown,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3OC-O11,tempoli - broek - brown,mango,katoen,100.0,voering:
+M9121N25G-B11,relaxed fit jeans - sandfarben,mango,katoen,100.0,materiaal buitenlaag:
+M9121N25G-B11,relaxed fit jeans - sandfarben,mango,denim,None,materiaalverwerking:
+M9121S0RS-K11,marina - jeansshort - medium blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0RS-K11,marina - jeansshort - medium blue,mango,denim,None,materiaalverwerking:
+M9121A3OW-J11,madame - broek - nude,mango,lyocell,90.0,materiaal buitenlaag:
+M9121A3OW-J11,madame - broek - nude,mango,polyester,10.0,materiaal buitenlaag:
+M9121A3OW-J11,madame - broek - nude,mango,katoen,100.0,voering:
+M9121I3HX-L11,nenufar - t-shirt basic - turkoois,mango,viscose,70.0,materiaal buitenlaag:
+M9121I3HX-L11,nenufar - t-shirt basic - turkoois,mango,polyamide,30.0,materiaal buitenlaag:
+M9181U00Y-C11,amaris - pyjama - light grey,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3JS-G11,broek - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3JS-G11,broek - red,mango,polyester,100.0,voering:
+M9121I3JE-A11,vest - écru,mango,katoen,59.0,materiaal buitenlaag:
+M9121I3JE-A11,vest - écru,mango,acryl,35.0,materiaal buitenlaag:
+M9121I3JE-A11,vest - écru,mango,polyamide,6.0,materiaal buitenlaag:
+M9121D2CF-M11,madeano - t-shirt basic - light green,mango,katoen,84.0,materiaal buitenlaag:
+M9121D2CF-M11,madeano - t-shirt basic - light green,mango,polyamide,16.0,materiaal buitenlaag:
+M9121D2CF-M11,madeano - t-shirt basic - light green,mango,breiwerk,None,materiaalverwerking:
+M9121C7LQ-Q11,sea - jurk - black,mango,lyocell,75.0,materiaal buitenlaag:
+M9121C7LQ-Q11,sea - jurk - black,mango,linnen,25.0,materiaal buitenlaag:
+M9121I3IN-O11,jazmin - vest - brown,mango,acryl,58.0,materiaal buitenlaag:
+M9121I3IN-O11,jazmin - vest - brown,mango,katoen,26.0,materiaal buitenlaag:
+M9121I3IN-O11,jazmin - vest - brown,mango,polyamide,16.0,materiaal buitenlaag:
+M9121I3IN-O11,jazmin - vest - brown,mango,breiwerk,None,materiaalverwerking:
+M9121D2CB-G11,piped - poloshirt - red,mango,viscose,58.0,materiaal buitenlaag:
+M9121D2CB-G11,piped - poloshirt - red,mango,polyester,42.0,materiaal buitenlaag:
+M9121G1RK-K11,blazer - light blue,mango,polyester,79.0,materiaal buitenlaag:
+M9121G1RK-K11,blazer - light blue,mango,viscose,16.0,materiaal buitenlaag:
+M9121G1RK-K11,blazer - light blue,mango,linnen,3.0,materiaal buitenlaag:
+M9121G1RK-K11,blazer - light blue,mango,elastaan,2.0,materiaal buitenlaag:
+M9121G1RK-K11,blazer - light blue,mango,polyester,53.0,voering:
+M9121G1RK-K11,blazer - light blue,mango,viscose,47.0,voering:
+M9121I3J1-K11,eliot - vest - bleu,mango,katoen,60.0,materiaal buitenlaag:
+M9121I3J1-K11,eliot - vest - bleu,mango,acryl,40.0,materiaal buitenlaag:
+M9121I3J1-K11,eliot - vest - bleu,mango,breiwerk,None,materiaalverwerking:
+M9121G1SY-J11,anna - blazer - fuchsia,mango,polyester,47.0,materiaal buitenlaag:
+M9121G1SY-J11,anna - blazer - fuchsia,mango,linnen,35.0,materiaal buitenlaag:
+M9121G1SY-J11,anna - blazer - fuchsia,mango,lyocell,18.0,materiaal buitenlaag:
+M9121G1SY-J11,anna - blazer - fuchsia,mango,katoen,100.0,voering:
+M9121D2EA-A11,blouse - ecru,mango,viscose,85.0,materiaal buitenlaag:
+M9121D2EA-A11,blouse - ecru,mango,polyamide,15.0,materiaal buitenlaag:
+M9121A3PY-A11,bonnie - broek - blanc,mango,lyocell,94.0,materiaal buitenlaag:
+M9121A3PY-A11,bonnie - broek - blanc,mango,polyamide,6.0,materiaal buitenlaag:
+M9121D2A1-G11,dumin - t-shirt basic - grenat,mango,viscose,75.0,materiaal buitenlaag:
+M9121D2A1-G11,dumin - t-shirt basic - grenat,mango,polyester,25.0,materiaal buitenlaag:
+M9121D2A1-G11,dumin - t-shirt basic - grenat,mango,breiwerk,None,materiaalverwerking:
+M9121D2A1-G11,dumin - t-shirt basic - grenat,mango,rib,None,materiaalverwerking:
+M9121D2A1-G11,dumin - t-shirt basic - grenat,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121E5PO-G11,noelisi - top - fraise,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3JD-D11,trui - silver,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3JD-D11,trui - silver,mango,breiwerk,None,materiaalverwerking:
+M9121S0SF-O11,argelia - shorts - chocolat,mango,viscose,62.0,materiaal buitenlaag:
+M9121S0SF-O11,argelia - shorts - chocolat,mango,linnen,38.0,materiaal buitenlaag:
+M9121S0SF-O11,argelia - shorts - chocolat,mango,polyester,53.0,voering:
+M9121S0SF-O11,argelia - shorts - chocolat,mango,viscose,47.0,voering:
+M9121G1SQ-Q11,argelia - blazer - black,mango,viscose,62.0,materiaal buitenlaag:
+M9121G1SQ-Q11,argelia - blazer - black,mango,linnen,38.0,materiaal buitenlaag:
+M9121T0Y1-K12,jumpsuit - blue,mango,viscose,90.0,materiaal buitenlaag:
+M9121T0Y1-K12,jumpsuit - blue,mango,polyamide,10.0,materiaal buitenlaag:
+M9121T0Y1-K12,jumpsuit - blue,mango,polyester,94.0,voering:
+M9121T0Y1-K12,jumpsuit - blue,mango,elastaan,6.0,voering:
+M9121I3J3-G11,sito - vest - rouge,mango,katoen,67.0,materiaal buitenlaag:
+M9121I3J3-G11,sito - vest - rouge,mango,polyester,33.0,materiaal buitenlaag:
+M9121I3J3-G11,sito - vest - rouge,mango,breiwerk,None,materiaalverwerking:
+M9121T0XP-K11,jumpsuit - medium blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0XP-K11,jumpsuit - medium blue,mango,denim,None,materiaalverwerking:
+M9121D2B6-A11,victoria - poloshirt,mango,katoen,50.0,materiaal buitenlaag:
+M9121D2B6-A11,victoria - poloshirt,mango,polyester,50.0,materiaal buitenlaag:
+M9121N25I-K11,creta - relaxed fit jeans - dark blue,mango,lyocell,100.0,materiaal buitenlaag:
+M9121E5NV-A11,floc - blouse - gebroken wit,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7JJ-A11,jurk - ecru,mango,linnen,55.0,materiaal buitenlaag:
+M9121C7JJ-A11,jurk - ecru,mango,viscose,45.0,materiaal buitenlaag:
+M9121A3NN-B11,linen - broek - sand,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3NN-B11,linen - broek - sand,mango,polyester,85.0,voering:
+M9121A3NN-B11,linen - broek - sand,mango,katoen,15.0,voering:
+M9121C7LE-O11,sesenta - jurk - chocolate,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0YB-J11,lionela - jumpsuit - strawberry,mango,lyocell,94.0,materiaal buitenlaag:
+M9121T0YB-J11,lionela - jumpsuit - strawberry,mango,polyamide,6.0,materiaal buitenlaag:
+M9121T0YB-J11,lionela - jumpsuit - strawberry,mango,polyester,85.0,voering:
+M9121T0YB-J11,lionela - jumpsuit - strawberry,mango,katoen,15.0,voering:
+M9121D2AW-Q11,sita - t-shirt basic - gris anthracite,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5NL-A11,samara - overhemdblouse - white,mango,linnen,100.0,materiaal buitenlaag:
+M9121U1SA-C11,hawaii - winterjas - grey,mango,viscose,90.0,materiaal buitenlaag:
+M9121U1SA-C11,hawaii - winterjas - grey,mango,polyester,10.0,materiaal buitenlaag:
+M9121U1SA-C11,hawaii - winterjas - grey,mango,polyester,100.0,materiaal vulling:
+M9121U1SA-C11,hawaii - winterjas - grey,mango,katoen,100.0,voering:
+M9121U1SA-C11,hawaii - winterjas - grey,mango,warm gevoerd,None,voeringdikte:
+M9121B27W-Q11,magic - ballonrok - schwarz,mango,katoen,100.0,materiaal buitenlaag:
+M9121B27W-Q11,magic - ballonrok - schwarz,mango,katoen,100.0,voering:
+M9121I3J7-A11,jurk - off white,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3J7-A11,jurk - off white,mango,polyester,95.0,voering:
+M9121I3J7-A11,jurk - off white,mango,elastaan,5.0,voering:
+M9121I3J7-A11,jurk - off white,mango,gehaakt,None,materiaalverwerking:
+M9121D2B3-L11,site - poloshirt - turkoois,mango,katoen,95.0,materiaal buitenlaag:
+M9121D2B3-L11,site - poloshirt - turkoois,mango,polyamide,5.0,materiaal buitenlaag:
+M9121B28C-O11,laguna - maxirok - chocolate,mango,viscose,51.0,materiaal buitenlaag:
+M9121B28C-O11,laguna - maxirok - chocolate,mango,linnen,26.0,materiaal buitenlaag:
+M9121B28C-O11,laguna - maxirok - chocolate,mango,katoen,23.0,materiaal buitenlaag:
+M9121E5Q7-Q11,giardino - overhemdblouse - black,mango,katoen,71.0,materiaal buitenlaag:
+M9121E5Q7-Q11,giardino - overhemdblouse - black,mango,polyester,29.0,materiaal buitenlaag:
+M9121B27R-O11,pareo - wikkelrok - chocolate,mango,linnen,100.0,materiaal buitenlaag:
+M9121B27R-O11,pareo - wikkelrok - chocolate,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121I3GY-B11,vest - beige,mango,katoen,61.0,materiaal buitenlaag:
+M9121I3GY-B11,vest - beige,mango,polyester,33.0,materiaal buitenlaag:
+M9121I3GY-B11,vest - beige,mango,polyamide,6.0,materiaal buitenlaag:
+M9121I3GY-B11,vest - beige,mango,breiwerk,None,materiaalverwerking:
+M9121N247-B11,annie - straight leg jeans - sand,mango,katoen,100.0,materiaal buitenlaag:
+M9121N247-B11,annie - straight leg jeans - sand,mango,denim,None,materiaalverwerking:
+M9121A3PY-K11,bonnie - broek - blue,mango,lyocell,94.0,materiaal buitenlaag:
+M9121A3PY-K11,bonnie - broek - blue,mango,polyamide,6.0,materiaal buitenlaag:
+M9121A3PY-K11,bonnie - broek - blue,mango,katoen,100.0,voering:
+M9121D2DI-A11,pep - top - ecru,mango,viscose,65.0,materiaal buitenlaag:
+M9121D2DI-A11,pep - top - ecru,mango,linnen,35.0,materiaal buitenlaag:
+M9121D2DI-A11,pep - top - ecru,mango,jersey,None,materiaalverwerking:
+M9121C7HV-N11,casino2 - blousejurk - khaki,mango,lyocell,92.0,materiaal buitenlaag:
+M9121C7HV-N11,casino2 - blousejurk - khaki,mango,linnen,8.0,materiaal buitenlaag:
+M9121G1SM-G11,scala - halflange jas - bordeaux,mango,viscose,71.0,materiaal buitenlaag:
+M9121G1SM-G11,scala - halflange jas - bordeaux,mango,linnen,29.0,materiaal buitenlaag:
+M9121C7GX-A11,jurk - off white,mango,viscose,85.0,materiaal buitenlaag:
+M9121C7GX-A11,jurk - off white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121C7GX-A11,jurk - off white,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9121C7GX-A11,jurk - off white,mango,katoen,100.0,materiaal buitenlaag inzetstuk:
+M9121C7M0-J11,tiko - blousejurk - strawberry,mango,linnen,55.0,materiaal buitenlaag:
+M9121C7M0-J11,tiko - blousejurk - strawberry,mango,viscose,45.0,materiaal buitenlaag:
+M9121C7M0-J11,tiko - blousejurk - strawberry,mango,polyester,80.0,voering:
+M9121C7M0-J11,tiko - blousejurk - strawberry,mango,katoen,20.0,voering:
+M9121C7JS-G11,spice - top - red,mango,viscose,48.0,materiaal buitenlaag:
+M9121C7JS-G11,spice - top - red,mango,polyamide,27.0,materiaal buitenlaag:
+M9121C7JS-G11,spice - top - red,mango,polyester,25.0,materiaal buitenlaag:
+M9121C7JS-G11,spice - top - red,mango,breiwerk,None,materiaalverwerking:
+M9181U00B-K11,pyjama - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9181U00B-K11,pyjama - blue,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9121D2DX-K11,blouse - dark blue,mango,lyocell,100.0,materiaal buitenlaag:
+M9121G1SX-A11,leo - blazer - off white,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1SX-A11,leo - blazer - off white,mango,polyester,85.0,voering:
+M9121G1SX-A11,leo - blazer - off white,mango,katoen,15.0,voering:
+M9121A3OT-O11,julia - broek - brown,mango,viscose,82.0,materiaal buitenlaag:
+M9121A3OT-O11,julia - broek - brown,mango,polyamide,18.0,materiaal buitenlaag:
+M9121U1R0-O11,lichte jas - marron moyen,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1R0-O11,lichte jas - marron moyen,mango,polyester,56.0,voering:
+M9121U1R0-O11,lichte jas - marron moyen,mango,viscose,44.0,voering:
+M9121T0WR-O11,jumpsuit - brown,mango,viscose,94.0,materiaal buitenlaag:
+M9121T0WR-O11,jumpsuit - brown,mango,elastaan,6.0,materiaal buitenlaag:
+M9121B27X-O11,romeo - a-lijn rok - brown,mango,linnen,55.0,materiaal buitenlaag:
+M9121B27X-O11,romeo - a-lijn rok - brown,mango,viscose,45.0,materiaal buitenlaag:
+M9121U1QB-B11,trenchcoat - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2BV-K11,t-shirt basic - light blue,mango,linnen,100.0,materiaal buitenlaag:
+M9121S0S9-A11,marina - shorts - off white,mango,katoen,100.0,materiaal buitenlaag:
+M9121I3I4-E11,bugambi - top - pastelově žlutá,mango,polyester,47.0,materiaal buitenlaag:
+M9121I3I4-E11,bugambi - top - pastelově žlutá,mango,viscose,38.0,materiaal buitenlaag:
+M9121I3I4-E11,bugambi - top - pastelově žlutá,mango,linnen,15.0,materiaal buitenlaag:
+M9121E5O7-K11,danila - blouse - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5O7-K11,danila - blouse - blue,mango,denim,None,materiaalverwerking:
+M9121E5MV-O11,blouse - brown,mango,viscose,72.0,materiaal buitenlaag:
+M9121E5MV-O11,blouse - brown,mango,polyamide,28.0,materiaal buitenlaag:
+M9121U1RR-N11,angela - trenchcoat - kaki,mango,katoen,62.0,materiaal buitenlaag:
+M9121U1RR-N11,angela - trenchcoat - kaki,mango,polyester,38.0,materiaal buitenlaag:
+M9121U1RR-N11,angela - trenchcoat - kaki,mango,polyester,100.0,voering:
+M9121U1RR-N11,angela - trenchcoat - kaki,mango,niet gevoerd,None,voeringdikte:
+M9121C7K2-H11,noel2 - maxi-jurk - peach,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7K2-H11,noel2 - maxi-jurk - peach,mango,polyester,100.0,voering:
+M9121E5N3-K11,paloma - overhemdblouse - light blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3N0-O11,klum - broek - chocolate,mango,polyester,88.0,materiaal buitenlaag:
+M9121A3N0-O11,klum - broek - chocolate,mango,elastaan,12.0,materiaal buitenlaag:
+M9121T0YA-A11,jumpsuit - blanc cassé,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0YA-A11,jumpsuit - blanc cassé,mango,polyester,100.0,voering:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,katoen,51.0,materiaal buitenlaag:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,polyester,49.0,materiaal buitenlaag:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,katoen,95.0,voering:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,polyester,5.0,voering:
+M9181U00I-O11,pyjamabroek - brown,mango,katoen,100.0,materiaal buitenlaag:
+M9181T00F-O11,ocean - badpak - chocolate,mango,polyamide,91.0,materiaal buitenlaag:
+M9181T00F-O11,ocean - badpak - chocolate,mango,elastaan,9.0,materiaal buitenlaag:
+M9181T00F-O11,ocean - badpak - chocolate,mango,polyester,85.0,voering:
+M9181T00F-O11,ocean - badpak - chocolate,mango,elastaan,15.0,voering:
+M9121D2CF-B11,madeano - t-shirt basic - sand,mango,katoen,84.0,materiaal buitenlaag:
+M9121D2CF-B11,madeano - t-shirt basic - sand,mango,polyamide,16.0,materiaal buitenlaag:
+M9121D2CF-B11,madeano - t-shirt basic - sand,mango,breiwerk,None,materiaalverwerking:
+M9121D2CY-G11,sesete - top - red,mango,polyester,57.0,materiaal buitenlaag:
+M9121D2CY-G11,sesete - top - red,mango,viscose,43.0,materiaal buitenlaag:
+M9121C7KC-M11,jurk - aquamarijn,mango,lyocell,70.0,materiaal buitenlaag:
+M9121C7KC-M11,jurk - aquamarijn,mango,polyamide,30.0,materiaal buitenlaag:
+M9121C7KB-A11,gemma - jurk - off white,mango,linnen,55.0,materiaal buitenlaag:
+M9121C7KB-A11,gemma - jurk - off white,mango,viscose,45.0,materiaal buitenlaag:
+M9121U1QB-K11,trenchcoat - dunkles marineblau,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1QK-Q11,lichte jas - black,mango,polyester,75.0,materiaal buitenlaag:
+M9121U1QK-Q11,lichte jas - black,mango,viscose,19.0,materiaal buitenlaag:
+M9121U1QK-Q11,lichte jas - black,mango,elastaan,6.0,materiaal buitenlaag:
+M9121U1QK-Q11,lichte jas - black,mango,viscose,55.0,voering:
+M9121U1QK-Q11,lichte jas - black,mango,polyester,45.0,voering:
+M9121G1S3-J11,boreli - blazer - pink,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1S3-J11,boreli - blazer - pink,mango,katoen,100.0,voering:
+M9121I3IN-A11,jazmin - vest - off white,mango,acryl,58.0,materiaal buitenlaag:
+M9121I3IN-A11,jazmin - vest - off white,mango,katoen,26.0,materiaal buitenlaag:
+M9121I3IN-A11,jazmin - vest - off white,mango,polyamide,16.0,materiaal buitenlaag:
+M9121I3IN-A11,jazmin - vest - off white,mango,breiwerk,None,materiaalverwerking:
+M9121S0S8-Q11,zoey - jeansshort - black denim,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0S8-Q11,zoey - jeansshort - black denim,mango,denim,None,materiaalverwerking:
+M9121C7JX-A11,jurk - beige,mango,lyocell,50.0,materiaal buitenlaag:
+M9121C7JX-A11,jurk - beige,mango,katoen,50.0,materiaal buitenlaag:
+M9121C7JX-A11,jurk - beige,mango,katoen,100.0,voering:
+M9121I3HJ-J11,poloshirt - pink,mango,wol,50.0,materiaal buitenlaag:
+M9121I3HJ-J11,poloshirt - pink,mango,katoen,50.0,materiaal buitenlaag:
+M9121I3HJ-J11,poloshirt - pink,mango,breiwerk,None,materiaalverwerking:
+M9121E5MZ-I11,lino - overhemdblouse - purple,mango,linnen,80.0,materiaal buitenlaag:
+M9121E5MZ-I11,lino - overhemdblouse - purple,mango,katoen,20.0,materiaal buitenlaag:
+M9121E5PZ-B11,irise - lichte jas - light pastel grey,mango,katoen,63.0,materiaal buitenlaag:
+M9121E5PZ-B11,irise - lichte jas - light pastel grey,mango,linnen,37.0,materiaal buitenlaag:
+M9121E5PZ-B11,irise - lichte jas - light pastel grey,mango,viscose,100.0,voering:
+M9121E5K7-C11,overhemdblouse - grey,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5K7-C11,overhemdblouse - grey,mango,satijn,None,materiaalverwerking:
+M9121G1RC-G11,iguana - blazer - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121G1RC-G11,iguana - blazer - red,mango,polyester,100.0,voering:
+M9121D2DP-B11,bohemia - top - sand,mango,viscose,89.0,materiaal buitenlaag:
+M9121D2DP-B11,bohemia - top - sand,mango,polyamide,11.0,materiaal buitenlaag:
+M9121N24M-K11,mar - straight leg jeans - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5Q9-A11,merci - overhemd - ecru,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5NO-A11,manuela - blouse - off white,mango,polyester,100.0,materiaal buitenlaag:
+M9121S0SQ-O11,plooirok - chocolate,mango,viscose,51.0,materiaal buitenlaag:
+M9121S0SQ-O11,plooirok - chocolate,mango,linnen,26.0,materiaal buitenlaag:
+M9121S0SQ-O11,plooirok - chocolate,mango,katoen,23.0,materiaal buitenlaag:
+M9121S0SQ-O11,plooirok - chocolate,mango,polyester,80.0,voering:
+M9121S0SQ-O11,plooirok - chocolate,mango,katoen,20.0,voering:
+M9121U1PI-A11,first - fleecejas,mango,wol,53.0,materiaal buitenlaag:
+M9121U1PI-A11,first - fleecejas,mango,viscose,47.0,materiaal buitenlaag:
+M9121U1PI-A11,first - fleecejas,mango,polyester,100.0,voering:
+M9121U1PI-A11,first - fleecejas,mango,niet gevoerd,None,voeringdikte:
+M9121U1PI-A11,first - fleecejas,mango,fleece,None,materiaalverwerking:
+M9121D2BX-A11,adela - top - blanc cassé,mango,polyester,90.0,materiaal buitenlaag:
+M9121D2BX-A11,adela - top - blanc cassé,mango,polyamide,10.0,materiaal buitenlaag:
+M9121D2BX-A11,adela - top - blanc cassé,mango,viscose,100.0,voering:
+M9121C7IQ-O11,luisa - jurk - brown,mango,polyamide,93.0,materiaal buitenlaag:
+M9121C7IQ-O11,luisa - jurk - brown,mango,elastaan,7.0,materiaal buitenlaag:
+M9121I3IV-E11,pacho - bodywarmer - pastel yellow,mango,polyester,60.0,materiaal buitenlaag:
+M9121I3IV-E11,pacho - bodywarmer - pastel yellow,mango,katoen,40.0,materiaal buitenlaag:
+M9121I3IV-E11,pacho - bodywarmer - pastel yellow,mango,breiwerk,None,materiaalverwerking:
+M9121I3GV-O11,trui - chocolat,mango,viscose,40.0,materiaal buitenlaag:
+M9121I3GV-O11,trui - chocolat,mango,polyamide,30.0,materiaal buitenlaag:
+M9121I3GV-O11,trui - chocolat,mango,polyester,30.0,materiaal buitenlaag:
+M9121I3GV-O11,trui - chocolat,mango,breiwerk,None,materiaalverwerking:
+M9121T0WZ-A11,botanic - jumpsuit,mango,katoen,88.0,materiaal buitenlaag:
+M9121T0WZ-A11,botanic - jumpsuit,mango,linnen,12.0,materiaal buitenlaag:
+M9181U004-C11,pyjama - grey,mango,katoen,100.0,materiaal buitenlaag:
+M9181U004-C11,pyjama - grey,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9181U004-C11,pyjama - grey,mango,jersey,None,materiaalverwerking:
+M9181U004-C11,pyjama - grey,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121N250-K11,maria - flared jeans - dark blue,mango,katoen,90.0,materiaal buitenlaag:
+M9121N250-K11,maria - flared jeans - dark blue,mango,linnen,10.0,materiaal buitenlaag:
+M9121N250-K11,maria - flared jeans - dark blue,mango,polyester,70.0,voering:
+M9121N250-K11,maria - flared jeans - dark blue,mango,katoen,30.0,voering:
+M9121A3OQ-G11,limona - broek - rood,mango,linnen,100.0,materiaal buitenlaag:
+M9121U1QZ-O11,leren jas - medium brown,mango,leer,100.0,materiaal buitenlaag:
+M9121U1QZ-O11,leren jas - medium brown,mango,polyester,100.0,voering:
+M9121I3I5-E11,bugambi - vest - pastel yellow,mango,polyester,47.0,materiaal buitenlaag:
+M9121I3I5-E11,bugambi - vest - pastel yellow,mango,viscose,38.0,materiaal buitenlaag:
+M9121I3I5-E11,bugambi - vest - pastel yellow,mango,linnen,15.0,materiaal buitenlaag:
+M9121C7JZ-N11,vene - etui-jurk - khaki,mango,lyocell,90.0,materiaal buitenlaag:
+M9121C7JZ-N11,vene - etui-jurk - khaki,mango,polyester,10.0,materiaal buitenlaag:
+M9121C7JZ-N11,vene - etui-jurk - khaki,mango,polyester,100.0,voering:
+M9121E5NJ-Q11,jazmin - t-shirt print - black,mango,katoen,100.0,materiaal buitenlaag:
+M9121N22B-K11,relaxed fit jeans - blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N22B-K11,relaxed fit jeans - blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N22B-K11,relaxed fit jeans - blue,mango,denim,None,materiaalverwerking:
+M9121C7HR-A11,stella - jurk - ecru,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7HR-A11,stella - jurk - ecru,mango,polyester,100.0,voering:
+M9121S0SJ-K11,zoey - jeansshort - modrá,mango,katoen,100.0,materiaal buitenlaag:
+M9121I3HZ-A11,manzana - trui,mango,katoen,50.0,materiaal buitenlaag:
+M9121I3HZ-A11,manzana - trui,mango,polyester,50.0,materiaal buitenlaag:
+M9121T0XM-G11,julia - jumpsuit - bordeaux,mango,polyester,100.0,materiaal buitenlaag:
+M9121T0XM-G11,julia - jumpsuit - bordeaux,mango,polyester,100.0,voering:
+M9121C7LD-O11,jurk - brown,mango,viscose,39.0,materiaal buitenlaag:
+M9121C7LD-O11,jurk - brown,mango,lyocell,34.0,materiaal buitenlaag:
+M9121C7LD-O11,jurk - brown,mango,linnen,21.0,materiaal buitenlaag:
+M9121C7LD-O11,jurk - brown,mango,polyester,6.0,materiaal buitenlaag:
+M9121C7LD-O11,jurk - brown,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9121C7LD-O11,jurk - brown,mango,viscose,100.0,voering:
+M9121D2CC-O11,t-shirt basic - brown,mango,viscose,70.0,materiaal buitenlaag:
+M9121D2CC-O11,t-shirt basic - brown,mango,linnen,30.0,materiaal buitenlaag:
+M9121G1RC-Q11,iguana - blazer - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121G1RC-Q11,iguana - blazer - black,mango,polyester,100.0,voering:
+M9121A3MR-Q11,fluido - broek - black,mango,viscose,93.0,materiaal buitenlaag:
+M9121A3MR-Q11,fluido - broek - black,mango,polyester,7.0,materiaal buitenlaag:
+M9121A3MR-Q11,fluido - broek - black,mango,polyester,83.0,voering:
+M9121A3MR-Q11,fluido - broek - black,mango,katoen,17.0,voering:
+M9121N23S-K11,straight leg jeans - open blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N23S-K11,straight leg jeans - open blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N23S-K11,straight leg jeans - open blue,mango,denim,None,materiaalverwerking:
+M9121T0XI-Q11,aubrey - jumpsuit - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121U1SN-O11,nobu - halflange jas - brown,mango,leer,100.0,materiaal buitenlaag:
+M9121U1SN-O11,nobu - halflange jas - brown,mango,polyester,100.0,voering:
+M9121D2DK-G11,vicky - top - rouge,mango,viscose,67.0,materiaal buitenlaag:
+M9121D2DK-G11,vicky - top - rouge,mango,polyester,29.0,materiaal buitenlaag:
+M9121D2DK-G11,vicky - top - rouge,mango,elastaan,4.0,materiaal buitenlaag:
+M9121D2DK-G11,vicky - top - rouge,mango,polyester,80.0,voering:
+M9121D2DK-G11,vicky - top - rouge,mango,katoen,20.0,voering:
+M9121E5N8-A11,blouse - off white,mango,polyester,92.0,materiaal buitenlaag:
+M9121E5N8-A11,blouse - off white,mango,elastaan,8.0,materiaal buitenlaag:
+M9121E5N8-A11,blouse - off white,mango,polyester,95.0,voering:
+M9121E5N8-A11,blouse - off white,mango,elastaan,5.0,voering:
+M9121D2D1-O11,mile - top - brown,mango,polyester,95.0,materiaal buitenlaag:
+M9121D2D1-O11,mile - top - brown,mango,elastaan,5.0,materiaal buitenlaag:
+M9181T00A-O11,cagliari - badpak - chokoladebrun,mango,polyester,80.0,materiaal buitenlaag:
+M9181T00A-O11,cagliari - badpak - chokoladebrun,mango,elastaan,20.0,materiaal buitenlaag:
+M9181T00A-O11,cagliari - badpak - chokoladebrun,mango,polyester,100.0,materiaal vulling:
+M9181T00A-O11,cagliari - badpak - chokoladebrun,mango,polyester,92.0,voering:
+M9181T00A-O11,cagliari - badpak - chokoladebrun,mango,elastaan,8.0,voering:
+M9121D2CX-E11,bonaga - t-shirt print - beige,mango,viscose,87.0,materiaal buitenlaag:
+M9121D2CX-E11,bonaga - t-shirt print - beige,mango,polyamide,13.0,materiaal buitenlaag:
+M9121D2CX-E11,bonaga - t-shirt print - beige,mango,breiwerk,None,materiaalverwerking:
+M9121A3NN-O11,linen - broek - medium brown,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3NN-O11,linen - broek - medium brown,mango,polyester,85.0,voering:
+M9121A3NN-O11,linen - broek - medium brown,mango,katoen,15.0,voering:
+M9121D2BB-B11,zebra - bodywarmer - beige,mango,linnen,55.0,materiaal buitenlaag:
+M9121D2BB-B11,zebra - bodywarmer - beige,mango,katoen,45.0,materiaal buitenlaag:
+M9121D2BB-B11,zebra - bodywarmer - beige,mango,katoen,100.0,voering:
+M9121T0Y1-K11,jumpsuit - blue,mango,viscose,90.0,materiaal buitenlaag:
+M9121T0Y1-K11,jumpsuit - blue,mango,polyamide,10.0,materiaal buitenlaag:
+M9121T0Y1-K11,jumpsuit - blue,mango,polyester,94.0,voering:
+M9121T0Y1-K11,jumpsuit - blue,mango,elastaan,6.0,voering:
+M9121E5OS-B11,narciso - top - sand,mango,viscose,72.0,materiaal buitenlaag:
+M9121E5OS-B11,narciso - top - sand,mango,polyester,21.0,materiaal buitenlaag:
+M9121E5OS-B11,narciso - top - sand,mango,ramee,7.0,materiaal buitenlaag:
+M9121E5OS-B11,narciso - top - sand,mango,breiwerk,None,materiaalverwerking:
+M9121U1T0-N11,swiss - lichte jas - khaki,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1T0-N11,swiss - lichte jas - khaki,mango,niet gevoerd,None,voeringdikte:
+M9121A3OK-O11,blues - broek - brown,mango,viscose,63.0,materiaal buitenlaag:
+M9121A3OK-O11,blues - broek - brown,mango,lyocell,37.0,materiaal buitenlaag:
+M9121A3OK-O11,blues - broek - brown,mango,viscose,55.0,voering:
+M9121A3OK-O11,blues - broek - brown,mango,polyester,45.0,voering:
+M9121S0S2-E11,shorts - mustard,mango,katoen,80.0,materiaal buitenlaag:
+M9121S0S2-E11,shorts - mustard,mango,polyester,20.0,materiaal buitenlaag:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,viscose,64.0,materiaal buitenlaag:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,polyester,36.0,materiaal buitenlaag:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,viscose,64.0,materiaal buitenlaag onderste deel:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,polyester,36.0,materiaal buitenlaag onderste deel:
+M9121A3PU-A11,broek - off white,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3PU-A11,broek - off white,mango,polyester,85.0,voering:
+M9121A3PU-A11,broek - off white,mango,katoen,15.0,voering:
+M9121C7KK-Q11,jurk - black,mango,viscose,65.0,materiaal buitenlaag:
+M9121C7KK-Q11,jurk - black,mango,polyamide,27.0,materiaal buitenlaag:
+M9121C7KK-Q11,jurk - black,mango,elastaan,8.0,materiaal buitenlaag:
+M9121D2EC-B11,ten - blouse - beige,mango,lyocell,61.0,materiaal buitenlaag:
+M9121D2EC-B11,ten - blouse - beige,mango,viscose,32.0,materiaal buitenlaag:
+M9121D2EC-B11,ten - blouse - beige,mango,polyamide,7.0,materiaal buitenlaag:
+M9121N22G-K11,flared jeans - blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N22G-K11,flared jeans - blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N22G-K11,flared jeans - blue,mango,denim,None,materiaalverwerking:
+M9121A3P5-J11,alada - broek - hellrosa,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3P5-J11,alada - broek - hellrosa,mango,katoen,100.0,voering:
+M9121E5MQ-K11,blouse - dark blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5MQ-K11,blouse - dark blue,mango,denim,None,materiaalverwerking:
+M9121E5L9-A11,mango - overhemdblouse - white,mango,katoen,97.0,materiaal buitenlaag:
+M9121E5L9-A11,mango - overhemdblouse - white,mango,elastaan,3.0,materiaal buitenlaag:
+M9121E5L9-A11,mango - overhemdblouse - white,mango,gevlochten,None,materiaalverwerking:
+M9121C775-N11,maxi-jurk - khaki,mango,katoen,95.0,materiaal buitenlaag:
+M9121C775-N11,maxi-jurk - khaki,mango,elastaan,5.0,materiaal buitenlaag:
+M9121C775-N11,maxi-jurk - khaki,mango,breiwerk,None,materiaalverwerking:
+M9121D2CB-Q11,piped - poloshirt - black,mango,viscose,58.0,materiaal buitenlaag:
+M9121D2CB-Q11,piped - poloshirt - black,mango,polyester,42.0,materiaal buitenlaag:
+M9121C7LT-M11,grass - galajurk - vert,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7LT-M11,grass - galajurk - vert,mango,satijn,None,materiaalverwerking:
+M9121A3PT-O11,riga - broek - brown,mango,viscose,70.0,materiaal buitenlaag:
+M9121A3PT-O11,riga - broek - brown,mango,polyamide,18.0,materiaal buitenlaag:
+M9121A3PT-O11,riga - broek - brown,mango,polyester,11.0,materiaal buitenlaag:
+M9121A3PT-O11,riga - broek - brown,mango,elastaan,1.0,materiaal buitenlaag:
+M9121E5QJ-K11,garden - top - sky blue,mango,katoen,60.0,materiaal buitenlaag:
+M9121E5QJ-K11,garden - top - sky blue,mango,acryl,40.0,materiaal buitenlaag:
+M9121E5MD-Q11,tuniek - noir,mango,polyester,100.0,materiaal buitenlaag:
+M9121S0SH-B11,jeansshort - sand,mango,katoen,99.0,materiaal buitenlaag:
+M9121S0SH-B11,jeansshort - sand,mango,elastaan,1.0,materiaal buitenlaag:
+M9121S0SH-B11,jeansshort - sand,mango,denim,None,materiaalverwerking:
+M9121D2B2-O11,t-shirt basic - middenbruin,mango,viscose,84.0,materiaal buitenlaag:
+M9121D2B2-O11,t-shirt basic - middenbruin,mango,polyamide,16.0,materiaal buitenlaag:
+M9121A3PZ-K11,siros - flared jeans - light blue,mango,lyocell,61.0,materiaal buitenlaag:
+M9121A3PZ-K11,siros - flared jeans - light blue,mango,katoen,39.0,materiaal buitenlaag:
+M9121I3ER-F11,trui,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3ER-F11,trui,mango,breiwerk,None,materiaalverwerking:
+M9121I3ER-F11,trui,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121A3NO-K11,newmom - relaxed fit jeans - light blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121A3NO-K11,newmom - relaxed fit jeans - light blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121A3NO-K11,newmom - relaxed fit jeans - light blue,mango,denim,None,materiaalverwerking:
+M9121C7K4-O11,sesete - gebreide jurk - brown,mango,polyester,57.0,materiaal buitenlaag:
+M9121C7K4-O11,sesete - gebreide jurk - brown,mango,viscose,43.0,materiaal buitenlaag:
+M9121C7LJ-A11,jurk - white,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0XN-A11,stella - jumpsuit - off white,mango,viscose,100.0,materiaal buitenlaag:
+M9121T0XN-A11,stella - jumpsuit - off white,mango,polyester,100.0,voering:
+M9121N24F-K11,aba - relaxed fit jeans - medium blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3OP-A11,boreli2 - broek - off white,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3OP-A11,boreli2 - broek - off white,mango,katoen,100.0,voering:
+M9121I3IW-E11,claus - poloshirt - vanilla,mango,katoen,81.0,materiaal buitenlaag:
+M9121I3IW-E11,claus - poloshirt - vanilla,mango,polyamide,19.0,materiaal buitenlaag:
+M9121I3IW-E11,claus - poloshirt - vanilla,mango,breiwerk,None,materiaalverwerking:
+M9121T0Y9-O11,merci - jumpsuit - brown,mango,linnen,55.0,materiaal buitenlaag:
+M9121T0Y9-O11,merci - jumpsuit - brown,mango,viscose,45.0,materiaal buitenlaag:
+M9121T0Y9-O11,merci - jumpsuit - brown,mango,polyester,80.0,voering:
+M9121T0Y9-O11,merci - jumpsuit - brown,mango,katoen,20.0,voering:
+M9121U1RP-B11,rio - jas - sable,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1RP-B11,rio - jas - sable,mango,polyester,80.0,voering:
+M9121U1RP-B11,rio - jas - sable,mango,katoen,20.0,voering:
+M9121U1T5-B11,cris - lichte jas - sand,mango,lyocell,77.0,materiaal buitenlaag:
+M9121U1T5-B11,cris - lichte jas - sand,mango,linnen,23.0,materiaal buitenlaag:
+M9121G1RC-A12,iguana - blazer - złamana biel,mango,polyester,100.0,materiaal buitenlaag:
+M9121G1RC-A12,iguana - blazer - złamana biel,mango,polyester,100.0,voering:
+M9121G1RC-A12,iguana - blazer - złamana biel,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121A3K2-B11,broek - beige,mango,viscose,93.0,materiaal buitenlaag:
+M9121A3K2-B11,broek - beige,mango,polyester,7.0,materiaal buitenlaag:
+M9121A3K2-B11,broek - beige,mango,polyester,100.0,voering:
+M9121C7IR-A11,adela - blousejurk - off white,mango,viscose,100.0,materiaal buitenlaag:
+M9121D2BV-A11,t-shirt basic - off white,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7HK-A11,zebri - maxi-jurk,mango,viscose,100.0,materiaal buitenlaag:
+M9121B27Q-A11,paulina - a-lijn rok - white,mango,linnen,100.0,materiaal buitenlaag:
+M9121B27Q-A11,paulina - a-lijn rok - white,mango,katoen,100.0,voering:
+M9121S0SO-K11,anne - jeansshort - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0SO-K11,anne - jeansshort - blue,mango,denim,None,materiaalverwerking:
+M9121U1ST-J11,lou - blazer - nude,mango,polyester,96.0,materiaal buitenlaag:
+M9121U1ST-J11,lou - blazer - nude,mango,elastaan,3.0,materiaal buitenlaag:
+M9121U1ST-J11,lou - blazer - nude,mango,viscose,1.0,materiaal buitenlaag:
+M9121U1ST-J11,lou - blazer - nude,mango,polyester,53.0,voering:
+M9121U1ST-J11,lou - blazer - nude,mango,viscose,47.0,voering:
+M9121B26Q-F11,maxirok - gold,mango,polyester,57.0,materiaal buitenlaag:
+M9121B26Q-F11,maxirok - gold,mango,viscose,43.0,materiaal buitenlaag:
+M9121B26Q-F11,maxirok - gold,mango,satijn,None,materiaalverwerking:
+M9121D2C6-I11,vigo - t-shirt basic - lilac,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1RW-K11,massy - bodywarmer - medium blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1RW-K11,massy - bodywarmer - medium blue,mango,denim,None,materiaalverwerking:
+M9121C7JU-O11,terra - jurk - brown,mango,viscose,86.0,materiaal buitenlaag:
+M9121C7JU-O11,terra - jurk - brown,mango,polyamide,14.0,materiaal buitenlaag:
+M9121C7LL-O11,maxi-jurk - marron,mango,viscose,63.0,materiaal buitenlaag:
+M9121C7LL-O11,maxi-jurk - marron,mango,polyamide,29.0,materiaal buitenlaag:
+M9121C7LL-O11,maxi-jurk - marron,mango,elastaan,8.0,materiaal buitenlaag:
+M9121S0SR-B11,ten - shorts - beige,mango,lyocell,61.0,materiaal buitenlaag:
+M9121S0SR-B11,ten - shorts - beige,mango,viscose,32.0,materiaal buitenlaag:
+M9121S0SR-B11,ten - shorts - beige,mango,polyamide,7.0,materiaal buitenlaag:
+M9121S0SR-B11,ten - shorts - beige,mango,polyester,55.0,voering:
+M9121S0SR-B11,ten - shorts - beige,mango,viscose,45.0,voering:
+M9121I3CT-I11,overhemdblouse - purple,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3CT-I11,overhemdblouse - purple,mango,breiwerk,None,materiaalverwerking:
+M9121G1S4-E11,suki - blazer - vanilla,mango,viscose,63.0,materiaal buitenlaag:
+M9121G1S4-E11,suki - blazer - vanilla,mango,lyocell,37.0,materiaal buitenlaag:
+M9121G1S4-E11,suki - blazer - vanilla,mango,viscose,55.0,voering:
+M9121G1S4-E11,suki - blazer - vanilla,mango,polyester,45.0,voering:
+M9181T00F-K11,ocean - badpak - celeste,mango,polyamide,91.0,materiaal buitenlaag:
+M9181T00F-K11,ocean - badpak - celeste,mango,elastaan,9.0,materiaal buitenlaag:
+M9181T00F-K11,ocean - badpak - celeste,mango,polyester,85.0,voering:
+M9181T00F-K11,ocean - badpak - celeste,mango,elastaan,15.0,voering:
+M9121S0SF-Q11,argelia - shorts - noir,mango,viscose,62.0,materiaal buitenlaag:
+M9121S0SF-Q11,argelia - shorts - noir,mango,linnen,38.0,materiaal buitenlaag:
+M9121S0SF-Q11,argelia - shorts - noir,mango,polyester,53.0,voering:
+M9121S0SF-Q11,argelia - shorts - noir,mango,viscose,47.0,voering:
+M9121C7L1-H11,pumpkin - jurk - orange,mango,viscose,70.0,materiaal buitenlaag:
+M9121C7L1-H11,pumpkin - jurk - orange,mango,polyamide,30.0,materiaal buitenlaag:
+M9121G1SO-B11,brera - blazer - vanilla,mango,lyocell,70.0,materiaal buitenlaag:
+M9121G1SO-B11,brera - blazer - vanilla,mango,linnen,30.0,materiaal buitenlaag:
+M9121G1SO-B11,brera - blazer - vanilla,mango,viscose,100.0,voering:
+M9121U1QY-K11,jas - dark blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1QY-K11,jas - dark blue,mango,polyester,100.0,materiaal vulling:
+M9121U1QY-K11,jas - dark blue,mango,polyester,65.0,voering:
+M9121U1QY-K11,jas - dark blue,mango,katoen,35.0,voering:
+M9121E5ND-A11,swirl - blouse - off white,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1SP-K11,maria - bodywarmer - open blue,mango,katoen,90.0,materiaal buitenlaag:
+M9121U1SP-K11,maria - bodywarmer - open blue,mango,linnen,10.0,materiaal buitenlaag:
+M9121I3GF-B11,hoodie - sand,mango,polyamide,54.0,materiaal buitenlaag:
+M9121I3GF-B11,hoodie - sand,mango,wol,26.0,materiaal buitenlaag:
+M9121I3GF-B11,hoodie - sand,mango,polyester,20.0,materiaal buitenlaag:
+M9121I3HT-K11,tulipon - trui - light blue,mango,acryl,58.0,materiaal buitenlaag:
+M9121I3HT-K11,tulipon - trui - light blue,mango,viscose,26.0,materiaal buitenlaag:
+M9121I3HT-K11,tulipon - trui - light blue,mango,linnen,16.0,materiaal buitenlaag:
+M9121T0XV-K11,palvin - jumpsuit - niebieski,mango,viscose,88.0,materiaal buitenlaag:
+M9121T0XV-K11,palvin - jumpsuit - niebieski,mango,polyamide,12.0,materiaal buitenlaag:
+M9181U004-B11,pyjama - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9181U004-B11,pyjama - beige,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9181U004-B11,pyjama - beige,mango,jersey,None,materiaalverwerking:
+M9181U004-B11,pyjama - beige,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121G1S3-B11,boreli - blazer - gris clair pastel,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1S3-B11,boreli - blazer - gris clair pastel,mango,katoen,100.0,voering:
+M9121G1SR-A11,bodywarmer - off white,mango,polyester,100.0,materiaal buitenlaag:
+M9121G1SR-A11,bodywarmer - off white,mango,polyester,53.0,voering:
+M9121G1SR-A11,bodywarmer - off white,mango,viscose,47.0,voering:
+M9121T0Y3-A11,japo - jumpsuit - écru,mango,viscose,82.0,materiaal buitenlaag:
+M9121T0Y3-A11,japo - jumpsuit - écru,mango,polyamide,18.0,materiaal buitenlaag:
+M9121I3GR-J11,trui - rose,mango,viscose,50.0,materiaal buitenlaag:
+M9121I3GR-J11,trui - rose,mango,polyester,28.0,materiaal buitenlaag:
+M9121I3GR-J11,trui - rose,mango,polyamide,22.0,materiaal buitenlaag:
+M9121A3P3-K11,sanremo - broek - navy,mango,viscose,93.0,materiaal buitenlaag:
+M9121A3P3-K11,sanremo - broek - navy,mango,polyester,7.0,materiaal buitenlaag:
+M9121A3P3-K11,sanremo - broek - navy,mango,katoen,100.0,voering:
+M9121D2C1-A11,pruna - top - off white,mango,katoen,82.0,materiaal buitenlaag:
+M9121D2C1-A11,pruna - top - off white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121D2C1-A11,pruna - top - off white,mango,elastaan,3.0,materiaal buitenlaag:
+M9121E5QJ-A11,garden - top - ecru,mango,katoen,60.0,materiaal buitenlaag:
+M9121E5QJ-A11,garden - top - ecru,mango,acryl,40.0,materiaal buitenlaag:
+M9121E5QJ-A11,garden - top - ecru,mango,gehaakt,None,materiaalverwerking:
+M9121D2BZ-A11,rose - top - écru,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3OL-O11,wendy - broek - brown,mango,lyocell,50.0,materiaal buitenlaag:
+M9121A3OL-O11,wendy - broek - brown,mango,katoen,50.0,materiaal buitenlaag:
+M9121A3OL-O11,wendy - broek - brown,mango,katoen,100.0,voering:
+M9121E5PV-A11,top - ecru,mango,polyester,61.0,materiaal buitenlaag:
+M9121E5PV-A11,top - ecru,mango,viscose,39.0,materiaal buitenlaag:
+M9121E5PV-A11,top - ecru,mango,breiwerk,None,materiaalverwerking:
+M9121E5QC-C11,coconut - overhemdblouse - stone,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7IK-M11,menorca - jurk - grün,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7IK-M11,menorca - jurk - grün,mango,katoen,100.0,voering:
+M9181U00I-I11,pyjamabroek - lavender,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7LH-Q11,giardino - gebreide jurk - black,mango,katoen,78.0,materiaal buitenlaag:
+M9121C7LH-Q11,giardino - gebreide jurk - black,mango,polyester,22.0,materiaal buitenlaag:
+M9121C7LH-Q11,giardino - gebreide jurk - black,mango,polyester,95.0,voering:
+M9121C7LH-Q11,giardino - gebreide jurk - black,mango,elastaan,5.0,voering:
+M9121D2BF-Q11,pep - top - noir,mango,viscose,78.0,materiaal buitenlaag:
+M9121D2BF-Q11,pep - top - noir,mango,polyamide,22.0,materiaal buitenlaag:
+M9121E5LT-O11,overhemdblouse - brown,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5MY-I11,bazaar - longsleeve - lilac,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1OZ-G11,bodywarmer - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121U1OZ-G11,bodywarmer - red,mango,polyester,100.0,voering:
+M9121U1OZ-G11,bodywarmer - red,mango,niet gevoerd,None,voeringdikte:
+M9121G1S3-K11,boreli - blazer - light blue,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1S3-K11,boreli - blazer - light blue,mango,katoen,100.0,voering:
+M9121D2DR-Q11,arbitro - top - black,mango,viscose,88.0,materiaal buitenlaag:
+M9121D2DR-Q11,arbitro - top - black,mango,polyamide,12.0,materiaal buitenlaag:
+M9121E5Q2-A11,indigo - blouse - off white,mango,viscose,86.0,materiaal buitenlaag:
+M9121E5Q2-A11,indigo - blouse - off white,mango,polyester,11.0,materiaal buitenlaag:
+M9121E5Q2-A11,indigo - blouse - off white,mango,polyamide,3.0,materiaal buitenlaag:
+M9121E5OD-J11,overhemdblouse - light pink,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3OB-A11,sal - broek - off white,mango,viscose,53.0,materiaal buitenlaag:
+M9121A3OB-A11,sal - broek - off white,mango,polyester,47.0,materiaal buitenlaag:
+M9121E5E1-A11,blouse,mango,viscose,100.0,materiaal buitenlaag:
+M9121S0S6-Q11,zoe - jeansshort - black denim,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0S6-Q11,zoe - jeansshort - black denim,mango,denim,None,materiaalverwerking:
+M9121N24P-A11,fiona - straight leg jeans - white,mango,katoen,99.0,materiaal buitenlaag:
+M9121N24P-A11,fiona - straight leg jeans - white,mango,elastaan,1.0,materiaal buitenlaag:
+M9121A3KF-E11,broek - mustard yellow,mango,katoen,100.0,materiaal buitenlaag:
+M9121B28M-A11,maxirok - white,mango,katoen,82.0,materiaal buitenlaag:
+M9121B28M-A11,maxirok - white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121B28M-A11,maxirok - white,mango,elastaan,3.0,materiaal buitenlaag:
+M9121E5OA-B11,pacha - overhemdblouse - sand,mango,linnen,100.0,materiaal buitenlaag:
+M9121I3HV-C11,morango - vest - pastel pink,mango,polyester,53.0,materiaal buitenlaag:
+M9121I3HV-C11,morango - vest - pastel pink,mango,katoen,47.0,materiaal buitenlaag:
+M9181U00X-I11,gabi - pyjamabroek - plum,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3MU-K11,fiocco - broek - dark navy,mango,polyester,67.0,materiaal buitenlaag:
+M9121A3MU-K11,fiocco - broek - dark navy,mango,viscose,29.0,materiaal buitenlaag:
+M9121A3MU-K11,fiocco - broek - dark navy,mango,elastaan,4.0,materiaal buitenlaag:
+M9121A3MU-K11,fiocco - broek - dark navy,mango,polyester,52.0,voering:
+M9121A3MU-K11,fiocco - broek - dark navy,mango,viscose,48.0,voering:
+M9121U1QW-Q11,bodywarmer - schwarz,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3MR-N11,fluido - broek - khaki,mango,viscose,93.0,materiaal buitenlaag:
+M9121A3MR-N11,fluido - broek - khaki,mango,polyester,7.0,materiaal buitenlaag:
+M9121A3MR-N11,fluido - broek - khaki,mango,polyester,83.0,voering:
+M9121A3MR-N11,fluido - broek - khaki,mango,katoen,17.0,voering:
+M9121A3L3-C11,broek - pink,mango,katoen,75.0,materiaal buitenlaag:
+M9121A3L3-C11,broek - pink,mango,polyester,25.0,materiaal buitenlaag:
+M9121A3OU-A11,broek - off white,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7MA-Q11,felicia - maxi-jurk - black,mango,linnen,51.0,materiaal buitenlaag:
+M9121C7MA-Q11,felicia - maxi-jurk - black,mango,ramee,49.0,materiaal buitenlaag:
+M9121E5MX-A11,pearl - overhemdblouse - white,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7J4-Q11,mallorca - jurk - schwarz,mango,lyocell,71.0,materiaal buitenlaag:
+M9121C7J4-Q11,mallorca - jurk - schwarz,mango,polyamide,16.0,materiaal buitenlaag:
+M9121C7J4-Q11,mallorca - jurk - schwarz,mango,linnen,13.0,materiaal buitenlaag:
+M9121C7J4-Q11,mallorca - jurk - schwarz,mango,polyester,100.0,voering:
+M9121A3QE-E11,pleated - broek - yellow,mango,viscose,75.0,materiaal buitenlaag:
+M9121A3QE-E11,pleated - broek - yellow,mango,linnen,25.0,materiaal buitenlaag:
+M9121A3QE-E11,pleated - broek - yellow,mango,katoen,100.0,voering:
+M9121S0RP-B11,como - shorts - sand,mango,linnen,100.0,materiaal buitenlaag:
+M9121S0RP-B11,como - shorts - sand,mango,katoen,100.0,voering:
+M9121T0XL-Q11,singapur - jumpsuit - noir,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0XL-Q11,singapur - jumpsuit - noir,mango,polyester,100.0,voering:
+M9121C7F3-O11,jurk - brown,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7F3-O11,jurk - brown,mango,polyester,100.0,voering:
+M9121C7F3-O11,jurk - brown,mango,chiffon,None,materiaalverwerking:
+M9121E5O4-K11,yuna - overhemdblouse - sky blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121I3IA-O11,ethiopia - trui - chocolate,mango,katoen,57.0,materiaal buitenlaag:
+M9121I3IA-O11,ethiopia - trui - chocolate,mango,polyester,43.0,materiaal buitenlaag:
+M9121C7JW-O11,cleo - jurk - brown,mango,lyocell,70.0,materiaal buitenlaag:
+M9121C7JW-O11,cleo - jurk - brown,mango,polyamide,30.0,materiaal buitenlaag:
+M9121A3N4-K11,boreli - broek - light blue,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3N4-K11,boreli - broek - light blue,mango,katoen,100.0,voering:
+M9121C7FY-A11,jurk - off white,mango,viscose,70.0,materiaal buitenlaag:
+M9121C7FY-A11,jurk - off white,mango,zijde,30.0,materiaal buitenlaag:
+M9121C7FY-A11,jurk - off white,mango,viscose,100.0,voering:
+M9121E5LR-A11,overhemdblouse - off white,mango,zijde,100.0,materiaal buitenlaag:
+M9121A3N3-C11,aba - broek - pastel pink,mango,katoen,100.0,materiaal buitenlaag:
+M9121G1RT-K11,blazer - dark navy,mango,polyester,63.0,materiaal buitenlaag:
+M9121G1RT-K11,blazer - dark navy,mango,viscose,32.0,materiaal buitenlaag:
+M9121G1RT-K11,blazer - dark navy,mango,elastaan,5.0,materiaal buitenlaag:
+M9121G1RT-K11,blazer - dark navy,mango,viscose,52.0,voering:
+M9121G1RT-K11,blazer - dark navy,mango,polyester,48.0,voering:
+M9121A3PM-A11,life - broek - off white,mango,viscose,85.0,materiaal buitenlaag:
+M9121A3PM-A11,life - broek - off white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121D2C8-I11,top - purple,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7ID-K11,primaver - cocktailjurk - light blue,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7ID-K11,primaver - cocktailjurk - light blue,mango,polyester,100.0,voering:
+M9121B26X-B11,a-lijn rok - beige,mango,viscose,84.0,materiaal buitenlaag:
+M9121B26X-B11,a-lijn rok - beige,mango,linnen,7.0,materiaal buitenlaag:
+M9121B26X-B11,a-lijn rok - beige,mango,lyocell,6.0,materiaal buitenlaag:
+M9121B26X-B11,a-lijn rok - beige,mango,katoen,3.0,materiaal buitenlaag:
+M9121T0XE-Q11,wallis - jumpsuit - sort,mango,polyester,80.0,materiaal buitenlaag:
+M9121T0XE-Q11,wallis - jumpsuit - sort,mango,katoen,15.0,materiaal buitenlaag:
+M9121T0XE-Q11,wallis - jumpsuit - sort,mango,elastaan,5.0,materiaal buitenlaag:
+M9121T0XE-Q11,wallis - jumpsuit - sort,mango,polyester,80.0,materiaal buitenlaag onderste deel:
+M9121T0XE-Q11,wallis - jumpsuit - sort,mango,katoen,14.0,materiaal buitenlaag onderste deel:
+M9121T0XE-Q11,wallis - jumpsuit - sort,mango,elastaan,6.0,materiaal buitenlaag onderste deel:
+M9121T0X0-G11,jumpsuit - red,mango,viscose,91.0,materiaal buitenlaag:
+M9121T0X0-G11,jumpsuit - red,mango,linnen,9.0,materiaal buitenlaag:
+M9121T0X0-G11,jumpsuit - red,mango,canvas,None,materiaalverwerking:
+M9121I3IA-A11,ethiopia - trui - ecru,mango,katoen,57.0,materiaal buitenlaag:
+M9121I3IA-A11,ethiopia - trui - ecru,mango,polyester,43.0,materiaal buitenlaag:
+M9121E5NF-M11,belle - overhemdblouse - green,mango,viscose,100.0,materiaal buitenlaag:
+M9121E5NF-M11,belle - overhemdblouse - green,mango,polyester,100.0,voering:
+M9121E5NF-M11,belle - overhemdblouse - green,mango,chiffon,None,materiaalverwerking:
+M9121C7LW-K11,ronaldi - jurk - bleu,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7LW-K11,ronaldi - jurk - bleu,mango,polyester,100.0,voering:
+M9121A3MJ-Q11,nikita - broek - black,mango,viscose,89.0,materiaal buitenlaag:
+M9121A3MJ-Q11,nikita - broek - black,mango,polyamide,11.0,materiaal buitenlaag:
+M9121A3MJ-Q11,nikita - broek - black,mango,polyester,83.0,voering:
+M9121A3MJ-Q11,nikita - broek - black,mango,katoen,17.0,voering:
+M9121I3H3-Q11,trui - black,mango,viscose,73.0,materiaal buitenlaag:
+M9121I3H3-Q11,trui - black,mango,polyamide,27.0,materiaal buitenlaag:
+M9121I3H3-Q11,trui - black,mango,breiwerk,None,materiaalverwerking:
+M9121D2CC-O12,t-shirt basic - brown,mango,viscose,70.0,materiaal buitenlaag:
+M9121D2CC-O12,t-shirt basic - brown,mango,linnen,30.0,materiaal buitenlaag:
+M9121E5N1-Q11,cami - blouse - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5N1-Q11,cami - blouse - black,mango,satijn,None,materiaalverwerking:
+M9121G1RI-K11,blazer - royal blue,mango,polyester,76.0,materiaal buitenlaag:
+M9121G1RI-K11,blazer - royal blue,mango,viscose,18.0,materiaal buitenlaag:
+M9121G1RI-K11,blazer - royal blue,mango,elastaan,6.0,materiaal buitenlaag:
+M9121G1RI-K11,blazer - royal blue,mango,polyester,55.0,voering:
+M9121G1RI-K11,blazer - royal blue,mango,viscose,45.0,voering:
+M9121C7M4-A11,mariona - maxi-jurk - white,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7M4-A11,mariona - maxi-jurk - white,mango,linnen,100.0,materiaal buitenlaag onderste deel:
+M9121C7M4-A11,mariona - maxi-jurk - white,mango,linnen,100.0,materiaal buitenlaag inzetstuk:
+M9121C7M4-A11,mariona - maxi-jurk - white,mango,katoen,100.0,voering:
+M9121A3GY-G11,broek - red,mango,katoen,100.0,materiaal buitenlaag:
+M9121I3IV-E11,pacho - bodywarmer - pastel yellow,mango,polyester,60.0,materiaal buitenlaag:
+M9121I3IV-E11,pacho - bodywarmer - pastel yellow,mango,katoen,40.0,materiaal buitenlaag:
+M9121I3IV-E11,pacho - bodywarmer - pastel yellow,mango,breiwerk,None,materiaalverwerking:
+M9121A3LY-B11,broek - sand,mango,linnen,100.0,materiaal buitenlaag:
+M9121N22G-K11,flared jeans - blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N22G-K11,flared jeans - blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N22G-K11,flared jeans - blue,mango,denim,None,materiaalverwerking:
+M9121N1YX-Q11,straight leg jeans - black denim,mango,katoen,100.0,materiaal buitenlaag:
+M9121N1YX-Q11,straight leg jeans - black denim,mango,denim,None,materiaalverwerking:
+M9121D29W-C11,trui - mottled grey,mango,polyester,55.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,polyamide,30.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,wol,15.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,breiwerk,None,materiaalverwerking:
+M9121N1ZB-C11,jeans skinny fit - grey,mango,katoen,92.0,materiaal buitenlaag:
+M9121N1ZB-C11,jeans skinny fit - grey,mango,polyester,6.0,materiaal buitenlaag:
+M9121N1ZB-C11,jeans skinny fit - grey,mango,elastaan,2.0,materiaal buitenlaag:
+M9121N1ZB-C11,jeans skinny fit - grey,mango,denim,None,materiaalverwerking:
+M9121G1RK-J11,blazer - light pink,mango,polyester,79.0,materiaal buitenlaag:
+M9121G1RK-J11,blazer - light pink,mango,viscose,16.0,materiaal buitenlaag:
+M9121G1RK-J11,blazer - light pink,mango,linnen,3.0,materiaal buitenlaag:
+M9121G1RK-J11,blazer - light pink,mango,elastaan,2.0,materiaal buitenlaag:
+M9121G1RK-J11,blazer - light pink,mango,polyester,53.0,voering:
+M9121G1RK-J11,blazer - light pink,mango,viscose,47.0,voering:
+M9121A3P5-J11,alada - broek - hellrosa,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3P5-J11,alada - broek - hellrosa,mango,katoen,100.0,voering:
+M9121N23R-C11,relaxed fit jeans - open grey,mango,katoen,100.0,materiaal buitenlaag:
+M9121N23R-C11,relaxed fit jeans - open grey,mango,denim,None,materiaalverwerking:
+M9121C7LK-K11,maxi-jurk - blue,mango,viscose,54.0,materiaal buitenlaag:
+M9121C7LK-K11,maxi-jurk - blue,mango,lyocell,29.0,materiaal buitenlaag:
+M9121C7LK-K11,maxi-jurk - blue,mango,polyamide,17.0,materiaal buitenlaag:
+M9121D2BF-Q11,pep - top - noir,mango,viscose,78.0,materiaal buitenlaag:
+M9121D2BF-Q11,pep - top - noir,mango,polyamide,22.0,materiaal buitenlaag:
+M9121E5FX-M11,overhemdblouse - green,mango,lyocell,84.0,materiaal buitenlaag:
+M9121E5FX-M11,overhemdblouse - green,mango,polyester,16.0,materiaal buitenlaag:
+M9121E5FX-M11,overhemdblouse - green,mango,satijn,None,materiaalverwerking:
+M9121I3J3-G11,sito - vest - rouge,mango,katoen,67.0,materiaal buitenlaag:
+M9121I3J3-G11,sito - vest - rouge,mango,polyester,33.0,materiaal buitenlaag:
+M9121I3J3-G11,sito - vest - rouge,mango,breiwerk,None,materiaalverwerking:
+M9121I3F1-N11,trui - khaki,mango,viscose,50.0,materiaal buitenlaag:
+M9121I3F1-N11,trui - khaki,mango,polyester,28.0,materiaal buitenlaag:
+M9121I3F1-N11,trui - khaki,mango,polyamide,22.0,materiaal buitenlaag:
+M9121I3F1-N11,trui - khaki,mango,breiwerk,None,materiaalverwerking:
+M9121U1SE-N11,taxi - trenchcoat - khaki,mango,viscose,91.0,materiaal buitenlaag:
+M9121U1SE-N11,taxi - trenchcoat - khaki,mango,polyester,9.0,materiaal buitenlaag:
+M9121U1SE-N11,taxi - trenchcoat - khaki,mango,polyester,100.0,voering:
+M9121U1SE-N11,taxi - trenchcoat - khaki,mango,niet gevoerd,None,voeringdikte:
+M9121E5NA-O11,klum - bodywarmer - chocolat,mango,polyester,88.0,materiaal buitenlaag:
+M9121E5NA-O11,klum - bodywarmer - chocolat,mango,elastaan,12.0,materiaal buitenlaag:
+M9121E5NA-O11,klum - bodywarmer - chocolat,mango,polyester,100.0,voering:
+M9121C7MY-I11,maxi-jurk - light pastel purple,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7MY-I11,maxi-jurk - light pastel purple,mango,polyester,100.0,voering:
+M9121C7JY-B11,alberta - cocktailjurk - tan,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7JY-B11,alberta - cocktailjurk - tan,mango,katoen,100.0,voering:
+M9121C7MA-Q11,felicia - maxi-jurk - black,mango,linnen,51.0,materiaal buitenlaag:
+M9121C7MA-Q11,felicia - maxi-jurk - black,mango,ramee,49.0,materiaal buitenlaag:
+M9121D27T-Q11,t-shirt print - black,mango,polyester,93.0,materiaal buitenlaag:
+M9121D27T-Q11,t-shirt print - black,mango,elastaan,7.0,materiaal buitenlaag:
+M9121D27T-Q11,t-shirt print - black,mango,polyester,100.0,voering:
+M9121C7FG-N11,maxi-jurk - olive green,mango,viscose,53.0,materiaal buitenlaag:
+M9121C7FG-N11,maxi-jurk - olive green,mango,polyester,47.0,materiaal buitenlaag:
+M9121C7FG-N11,maxi-jurk - olive green,mango,satijn,None,materiaalverwerking:
+M9121C7HI-Q11,amelie - cocktailjurk - zwart,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7HI-Q11,amelie - cocktailjurk - zwart,mango,polyester,97.0,voering:
+M9121C7HI-Q11,amelie - cocktailjurk - zwart,mango,elastaan,3.0,voering:
+M9121U1OT-Q11,mantel - black,mango,wol,60.0,materiaal buitenlaag:
+M9121U1OT-Q11,mantel - black,mango,polyester,36.0,materiaal buitenlaag:
+M9121U1OT-Q11,mantel - black,mango,acryl,2.0,materiaal buitenlaag:
+M9121U1OT-Q11,mantel - black,mango,viscose,1.0,materiaal buitenlaag:
+M9121U1OT-Q11,mantel - black,mango,polyamide,1.0,materiaal buitenlaag:
+M9121U1OT-Q11,mantel - black,mango,polyester,100.0,voering:
+M9121U1OT-Q11,mantel - black,mango,niet gevoerd,None,voeringdikte:
+M9121C7IE-Q11,rosa - jurk - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7IE-Q11,rosa - jurk - black,mango,polyester,100.0,voering:
+M9121A3QE-E11,pleated - broek - yellow,mango,viscose,75.0,materiaal buitenlaag:
+M9121A3QE-E11,pleated - broek - yellow,mango,linnen,25.0,materiaal buitenlaag:
+M9121A3QE-E11,pleated - broek - yellow,mango,katoen,100.0,voering:
+M9121C7GM-E11,jurk - mustard,mango,linnen,80.0,materiaal buitenlaag:
+M9121C7GM-E11,jurk - mustard,mango,katoen,20.0,materiaal buitenlaag:
+M9121C7GM-E11,jurk - mustard,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121T0V5-A11,jumpsuit,mango,viscose,93.0,materiaal buitenlaag:
+M9121T0V5-A11,jumpsuit,mango,polyester,7.0,materiaal buitenlaag:
+M9121E5O7-K11,danila - blouse - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5O7-K11,danila - blouse - blue,mango,denim,None,materiaalverwerking:
+M9121E5QW-O11,nemo - overhemdblouse - brown,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2BW-Q11,lenu - t-shirt basic - black,mango,linnen,100.0,materiaal buitenlaag:
+M9121E5Q8-A11,blouse - ecru,mango,linnen,55.0,materiaal buitenlaag:
+M9121E5Q8-A11,blouse - ecru,mango,viscose,45.0,materiaal buitenlaag:
+M9121E5Q8-A11,blouse - ecru,mango,katoen,100.0,voering:
+M9121N1ZL-Q11,slim fit jeans - black denim,mango,katoen,99.0,materiaal buitenlaag:
+M9121N1ZL-Q11,slim fit jeans - black denim,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N1ZL-Q11,slim fit jeans - black denim,mango,denim,None,materiaalverwerking:
+M9121U1R9-A11,tempo - blazer - ecru,mango,viscose,93.0,materiaal buitenlaag:
+M9121U1R9-A11,tempo - blazer - ecru,mango,polyester,7.0,materiaal buitenlaag:
+M9121U1R9-A11,tempo - blazer - ecru,mango,polyester,100.0,voering:
+M9121C7MJ-K11,sky - maxi-jurk - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7MJ-K11,sky - maxi-jurk - blue,mango,katoen,100.0,voering:
+M9121E5LE-A11,blouse - white,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5LE-A11,blouse - white,mango,jersey,None,materiaalverwerking:
+M9121I3IT-O11,trui - chocolate,mango,viscose,70.0,materiaal buitenlaag:
+M9121I3IT-O11,trui - chocolate,mango,linnen,30.0,materiaal buitenlaag:
+M9121I3IT-O11,trui - chocolate,mango,breiwerk,None,materiaalverwerking:
+M9121I3G4-B11,vest - beige,mango,polyester,55.0,materiaal buitenlaag:
+M9121I3G4-B11,vest - beige,mango,acryl,25.0,materiaal buitenlaag:
+M9121I3G4-B11,vest - beige,mango,polyamide,18.0,materiaal buitenlaag:
+M9121I3G4-B11,vest - beige,mango,elastaan,2.0,materiaal buitenlaag:
+M9121I3G4-B11,vest - beige,mango,breiwerk,None,materiaalverwerking:
+M9121E5ET-Q11,top - black,mango,viscose,54.0,materiaal buitenlaag:
+M9121E5ET-Q11,top - black,mango,polyamide,46.0,materiaal buitenlaag:
+M9121E5ET-Q11,top - black,mango,rib,None,materiaalverwerking:
+M9121E5ET-Q11,top - black,mango,breiwerk,None,materiaalverwerking:
+M9121A3MO-B11,candela - broek - sand,mango,viscose,46.0,materiaal buitenlaag:
+M9121A3MO-B11,candela - broek - sand,mango,polyamide,43.0,materiaal buitenlaag:
+M9121A3MO-B11,candela - broek - sand,mango,elastaan,11.0,materiaal buitenlaag:
+M9121A3KP-B11,flared jeans - sand,mango,katoen,98.0,materiaal buitenlaag:
+M9121A3KP-B11,flared jeans - sand,mango,elastaan,2.0,materiaal buitenlaag:
+M9121A3KP-B11,flared jeans - sand,mango,denim,None,materiaalverwerking:
+M9121N21N-B11,straight leg jeans - sand,mango,katoen,100.0,materiaal buitenlaag:
+M9121N21N-B11,straight leg jeans - sand,mango,denim,None,materiaalverwerking:
+M9121E5N1-Q11,cami - blouse - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5N1-Q11,cami - blouse - black,mango,satijn,None,materiaalverwerking:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,viscose,51.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,linnen,26.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,katoen,23.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,polyester,80.0,voering:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,katoen,20.0,voering:
+M9121C7JD-N11,ferti - etui-jurk - khaki,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7JD-N11,ferti - etui-jurk - khaki,mango,breiwerk,None,materiaalverwerking:
+M9121D2D4-O11,yenny - top - chocolate,mango,viscose,75.0,materiaal buitenlaag:
+M9121D2D4-O11,yenny - top - chocolate,mango,polyester,25.0,materiaal buitenlaag:
+M9121D2D4-O11,yenny - top - chocolate,mango,breiwerk,None,materiaalverwerking:
+M9121C7HP-Q11,camelia - gebreide jurk - noir,mango,lyocell,91.0,materiaal buitenlaag:
+M9121C7HP-Q11,camelia - gebreide jurk - noir,mango,polyamide,9.0,materiaal buitenlaag:
+M9121E5PS-C11,luna - top - dark grey,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5PS-C11,luna - top - dark grey,mango,polyester,100.0,voering:
+M9121D268-Q11,longsleeve - black,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3PX-A11,bali - broek - écru,mango,katoen,77.0,materiaal buitenlaag:
+M9121A3PX-A11,bali - broek - écru,mango,linnen,23.0,materiaal buitenlaag:
+M9121A3PX-A11,bali - broek - écru,mango,katoen,100.0,voering:
+M9121A3GI-M11,broek - green,mango,polyester,66.0,materiaal buitenlaag:
+M9121A3GI-M11,broek - green,mango,viscose,28.0,materiaal buitenlaag:
+M9121A3GI-M11,broek - green,mango,elastaan,6.0,materiaal buitenlaag:
+M9121A3GI-M11,broek - green,mango,polyester,55.0,voering:
+M9121A3GI-M11,broek - green,mango,viscose,45.0,voering:
+M9121E5PZ-B11,irise - lichte jas - light pastel grey,mango,katoen,63.0,materiaal buitenlaag:
+M9121E5PZ-B11,irise - lichte jas - light pastel grey,mango,linnen,37.0,materiaal buitenlaag:
+M9121E5PZ-B11,irise - lichte jas - light pastel grey,mango,viscose,100.0,voering:
+M9181T004-Q11,patmos - badpak - black,mango,polyester,85.0,materiaal buitenlaag:
+M9181T004-Q11,patmos - badpak - black,mango,elastaan,15.0,materiaal buitenlaag:
+M9181T004-Q11,patmos - badpak - black,mango,polyester,100.0,materiaal vulling:
+M9181T004-Q11,patmos - badpak - black,mango,polyester,92.0,voering:
+M9181T004-Q11,patmos - badpak - black,mango,elastaan,8.0,voering:
+M9121C7JN-G11,nickie - maxi-jurk - red,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7JN-G11,nickie - maxi-jurk - red,mango,katoen,100.0,voering:
+M9121S0S5-A11,squared - shorts - off white,mango,katoen,94.0,materiaal buitenlaag:
+M9121S0S5-A11,squared - shorts - off white,mango,polyamide,6.0,materiaal buitenlaag:
+M9121S0S5-A11,squared - shorts - off white,mango,katoen,100.0,voering:
+M9121A3PQ-A11,coco - broek - ecru,mango,linnen,55.0,materiaal buitenlaag:
+M9121A3PQ-A11,coco - broek - ecru,mango,viscose,45.0,materiaal buitenlaag:
+M9121A3PQ-A11,coco - broek - ecru,mango,katoen,100.0,voering:
+M9121I3J8-O11,geranio - vest - chocolat,mango,katoen,63.0,materiaal buitenlaag:
+M9121I3J8-O11,geranio - vest - chocolat,mango,polyamide,37.0,materiaal buitenlaag:
+M9121I3J8-O11,geranio - vest - chocolat,mango,rib,None,materiaalverwerking:
+M9121A3OB-A11,sal - broek - off white,mango,viscose,53.0,materiaal buitenlaag:
+M9121A3OB-A11,sal - broek - off white,mango,polyester,47.0,materiaal buitenlaag:
+M9121E5HL-A11,blouse,mango,viscose,100.0,materiaal buitenlaag:
+M9121D24E-K11,t-shirt basic - dark blue,mango,viscose,65.0,materiaal buitenlaag:
+M9121D24E-K11,t-shirt basic - dark blue,mango,polyamide,35.0,materiaal buitenlaag:
+M9121S0S2-E11,shorts - mustard,mango,katoen,80.0,materiaal buitenlaag:
+M9121S0S2-E11,shorts - mustard,mango,polyester,20.0,materiaal buitenlaag:
+M9121C7LW-K11,ronaldi - jurk - bleu,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7LW-K11,ronaldi - jurk - bleu,mango,polyester,100.0,voering:
+M9121I3FW-B11,trui - beige,mango,polyester,55.0,materiaal buitenlaag:
+M9121I3FW-B11,trui - beige,mango,acryl,25.0,materiaal buitenlaag:
+M9121I3FW-B11,trui - beige,mango,polyamide,18.0,materiaal buitenlaag:
+M9121I3FW-B11,trui - beige,mango,elastaan,2.0,materiaal buitenlaag:
+M9121I3FW-B11,trui - beige,mango,breiwerk,None,materiaalverwerking:
+M9121I3FW-B11,trui - beige,mango,rib,None,materiaalverwerking:
+M9121I3FW-B11,trui - beige,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,katoen,51.0,materiaal buitenlaag:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,polyester,49.0,materiaal buitenlaag:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,katoen,95.0,voering:
+M9121E5PG-A11,coqueto - blouse - ecru,mango,polyester,5.0,voering:
+M9121E5QC-C11,coconut - overhemdblouse - stone,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1O9-Q11,imitatieleren jas - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121U1O9-Q11,imitatieleren jas - black,mango,polyurethaan,100.0,materiaal vulling:
+M9121U1O9-Q11,imitatieleren jas - black,mango,polyester,100.0,voering:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,viscose,64.0,materiaal buitenlaag:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,polyester,36.0,materiaal buitenlaag:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,viscose,64.0,materiaal buitenlaag onderste deel:
+M9121T0YE-Q11,jumpsuit - charcoal,mango,polyester,36.0,materiaal buitenlaag onderste deel:
+M9121T0YJ-Q11,jumpsuit - black,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7J3-G11,pomi - jurk - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121N1ZK-Q11,slim fit jeans - black denim,mango,katoen,99.0,materiaal buitenlaag:
+M9121N1ZK-Q11,slim fit jeans - black denim,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N1ZK-Q11,slim fit jeans - black denim,mango,denim,None,materiaalverwerking:
+M9121E5LN-N11,blouse - olive green,mango,viscose,82.0,materiaal buitenlaag:
+M9121E5LN-N11,blouse - olive green,mango,polyamide,18.0,materiaal buitenlaag:
+M9121E5OM-A11,embro - overhemdblouse - off white,mango,ramee,100.0,materiaal buitenlaag:
+M9121D2C1-A11,pruna - top - off white,mango,katoen,82.0,materiaal buitenlaag:
+M9121D2C1-A11,pruna - top - off white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121D2C1-A11,pruna - top - off white,mango,elastaan,3.0,materiaal buitenlaag:
+M9121A3OI-Q11,plumas - broek - black,mango,viscose,87.0,materiaal buitenlaag:
+M9121A3OI-Q11,plumas - broek - black,mango,polyamide,13.0,materiaal buitenlaag:
+M9121A3OI-Q11,plumas - broek - black,mango,polyester,100.0,voering:
+M9121U1SZ-K11,jas - bleu ciel,mango,linnen,100.0,materiaal buitenlaag:
+M9121U1SZ-K11,jas - bleu ciel,mango,katoen,100.0,voering:
+M9121N23X-K11,relaxed fit jeans - bleu moyen,mango,katoen,100.0,materiaal buitenlaag:
+M9121N23X-K11,relaxed fit jeans - bleu moyen,mango,denim,None,materiaalverwerking:
+M9121I3G2-A11,vest,mango,viscose,72.0,materiaal buitenlaag:
+M9121I3G2-A11,vest,mango,polyester,28.0,materiaal buitenlaag:
+M9121I3G2-A11,vest,mango,breiwerk,None,materiaalverwerking:
+M9121C7KK-Q11,jurk - black,mango,viscose,65.0,materiaal buitenlaag:
+M9121C7KK-Q11,jurk - black,mango,polyamide,27.0,materiaal buitenlaag:
+M9121C7KK-Q11,jurk - black,mango,elastaan,8.0,materiaal buitenlaag:
+M9121J0G5-K11,bomberjacks - dark blue,mango,polyester,93.0,materiaal buitenlaag:
+M9121J0G5-K11,bomberjacks - dark blue,mango,elastaan,7.0,materiaal buitenlaag:
+M9121J0G5-K11,bomberjacks - dark blue,mango,polyester,93.0,voering:
+M9121J0G5-K11,bomberjacks - dark blue,mango,elastaan,7.0,voering:
+M9121I3DU-K11,duckie - vest - dark blue,mango,polyamide,62.0,materiaal buitenlaag:
+M9121I3DU-K11,duckie - vest - dark blue,mango,acryl,19.0,materiaal buitenlaag:
+M9121I3DU-K11,duckie - vest - dark blue,mango,polyester,19.0,materiaal buitenlaag:
+M9121I3DU-K11,duckie - vest - dark blue,mango,breiwerk,None,materiaalverwerking:
+M9121A3LY-B11,broek - sand,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7L6-C11,sasi - jurk - pink,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3PK-O11,cargobroek - brown,mango,linnen,100.0,materiaal buitenlaag:
+M9121E5MO-K11,overhemdblouse - sky blue,mango,katoen,57.0,materiaal buitenlaag:
+M9121E5MO-K11,overhemdblouse - sky blue,mango,polyester,43.0,materiaal buitenlaag:
+M9121C7EM-K11,jurk - royal blue,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7EM-K11,jurk - royal blue,mango,polyester,100.0,voering:
+M9121E5N0-K11,spiga - overhemdblouse - light blue,mango,katoen,77.0,materiaal buitenlaag:
+M9121E5N0-K11,spiga - overhemdblouse - light blue,mango,polyamide,20.0,materiaal buitenlaag:
+M9121E5N0-K11,spiga - overhemdblouse - light blue,mango,elastaan,3.0,materiaal buitenlaag:
+M9121B27A-Q11,ava - maxirok - noir,mango,polyester,95.0,materiaal buitenlaag:
+M9121B27A-Q11,ava - maxirok - noir,mango,elastaan,5.0,materiaal buitenlaag:
+M9121C7LM-A11,jurk - white,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7LM-A11,jurk - white,mango,katoen,100.0,voering:
+M9121A3Q1-A11,emilia - broek - off white,mango,viscose,100.0,materiaal buitenlaag:
+M9121A3Q1-A11,emilia - broek - off white,mango,polyester,100.0,voering:
+M9121T0WQ-K11,jumpsuit - royal blue,mango,polyester,76.0,materiaal buitenlaag:
+M9121T0WQ-K11,jumpsuit - royal blue,mango,viscose,19.0,materiaal buitenlaag:
+M9121T0WQ-K11,jumpsuit - royal blue,mango,elastaan,5.0,materiaal buitenlaag:
+M9121T0WQ-K11,jumpsuit - royal blue,mango,polyester,98.0,voering:
+M9121T0WQ-K11,jumpsuit - royal blue,mango,katoen,2.0,voering:
+M9121C7GQ-E11,jurk - mustard,mango,polyester,100.0,materiaal buitenlaag:
+M9121S0SZ-G11,shorts - bordeaux,mango,viscose,61.0,materiaal buitenlaag:
+M9121S0SZ-G11,shorts - bordeaux,mango,linnen,28.0,materiaal buitenlaag:
+M9121S0SZ-G11,shorts - bordeaux,mango,katoen,11.0,materiaal buitenlaag:
+M9121S0SZ-G11,shorts - bordeaux,mango,katoen,100.0,voering:
+M9121C7L4-A11,maxi-jurk - white,mango,lyocell,85.0,materiaal buitenlaag:
+M9121C7L4-A11,maxi-jurk - white,mango,polyester,15.0,materiaal buitenlaag:
+M9121C7L4-A11,maxi-jurk - white,mango,viscose,100.0,voering:
+M9121B258-H11,maxirok - salmone,mango,polyester,96.0,materiaal buitenlaag:
+M9121B258-H11,maxirok - salmone,mango,elastaan,4.0,materiaal buitenlaag:
+M9121D2BG-O11,camin - t-shirt basic - chocolat,mango,viscose,73.0,materiaal buitenlaag:
+M9121D2BG-O11,camin - t-shirt basic - chocolat,mango,polyester,27.0,materiaal buitenlaag:
+M9121B27V-Q11,himalaya - plooirok - black,mango,viscose,67.0,materiaal buitenlaag:
+M9121B27V-Q11,himalaya - plooirok - black,mango,polyamide,33.0,materiaal buitenlaag:
+M9121B27V-Q11,himalaya - plooirok - black,mango,polyester,100.0,voering:
+M9121N1YO-K11,straight leg jeans - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121N1YO-K11,straight leg jeans - blue,mango,denim,None,materiaalverwerking:
+M9121N233-Q11,flared jeans - black denim,mango,katoen,99.0,materiaal buitenlaag:
+M9121N233-Q11,flared jeans - black denim,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N233-Q11,flared jeans - black denim,mango,denim,None,materiaalverwerking:
+M9121C7JT-A11,kate - galajurk - off white,mango,viscose,62.0,materiaal buitenlaag:
+M9121C7JT-A11,kate - galajurk - off white,mango,polyamide,38.0,materiaal buitenlaag:
+M9121C7JT-A11,kate - galajurk - off white,mango,polyester,100.0,voering:
+M9121A3Q7-A11,broek - off white,mango,katoen,98.0,materiaal buitenlaag:
+M9121A3Q7-A11,broek - off white,mango,elastaan,2.0,materiaal buitenlaag:
+M9121G1SP-A11,boreli - bodywarmer - off white,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7MX-G11,short flared - jurk - red,mango,viscose,85.0,materiaal buitenlaag:
+M9121C7MX-G11,short flared - jurk - red,mango,polyamide,15.0,materiaal buitenlaag:
+M9121C7MX-G11,short flared - jurk - red,mango,polyester,100.0,voering:
+M9121C7KP-A11,claire - cocktailjurk - ecru,mango,viscose,69.0,materiaal buitenlaag:
+M9121C7KP-A11,claire - cocktailjurk - ecru,mango,polyester,31.0,materiaal buitenlaag:
+M9121I3EA-Q11,trui - black,mango,polyamide,30.0,materiaal buitenlaag:
+M9121I3EA-Q11,trui - black,mango,viscose,25.0,materiaal buitenlaag:
+M9121I3EA-Q11,trui - black,mango,polyester,25.0,materiaal buitenlaag:
+M9121I3EA-Q11,trui - black,mango,wol,20.0,materiaal buitenlaag:
+M9121I3EA-Q11,trui - black,mango,breiwerk,None,materiaalverwerking:
+M9121U1S2-K11,salt - jas - sky blue,mango,katoen,56.0,materiaal buitenlaag:
+M9121U1S2-K11,salt - jas - sky blue,mango,polyester,39.0,materiaal buitenlaag:
+M9121U1S2-K11,salt - jas - sky blue,mango,acryl,5.0,materiaal buitenlaag:
+M9121U1S2-K11,salt - jas - sky blue,mango,viscose,55.0,voering:
+M9121U1S2-K11,salt - jas - sky blue,mango,polyester,45.0,voering:
+M9121A3O3-J11,alex - broek - pink,mango,katoen,98.0,materiaal buitenlaag:
+M9121A3O3-J11,alex - broek - pink,mango,elastaan,2.0,materiaal buitenlaag:
+M9181U01E-C11,comboset - pyjama - grey white,mango,katoen,100.0,materiaal buitenlaag:
+M9181U01E-C11,comboset - pyjama - grey white,mango,katoen,100.0,materiaal buitenlaag onderste deel:
+M9181U01E-C11,comboset - pyjama - grey white,mango,jersey,None,materiaalverwerking:
+M9121A3NV-A11,ramen - broek - white,mango,viscose,74.0,materiaal buitenlaag:
+M9121A3NV-A11,ramen - broek - white,mango,lyocell,18.0,materiaal buitenlaag:
+M9121A3NV-A11,ramen - broek - white,mango,wol,8.0,materiaal buitenlaag:
+M9121A3JS-Q11,broek - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3JS-Q11,broek - black,mango,polyester,100.0,voering:
+M9121B27I-A11,floc - a-lijn rok - off white,mango,polyester,100.0,materiaal buitenlaag:
+M9121A3PQ-A11,coco - broek - ecru,mango,linnen,55.0,materiaal buitenlaag:
+M9121A3PQ-A11,coco - broek - ecru,mango,viscose,45.0,materiaal buitenlaag:
+M9121A3PQ-A11,coco - broek - ecru,mango,katoen,100.0,voering:
+M9121E5L7-Q11,overhemdblouse - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5L7-Q11,overhemdblouse - black,mango,satijn,None,materiaalverwerking:
+M9121I3HP-G11,vest - wine,mango,polyester,59.0,materiaal buitenlaag:
+M9121I3HP-G11,vest - wine,mango,acryl,35.0,materiaal buitenlaag:
+M9121I3HP-G11,vest - wine,mango,wol,6.0,materiaal buitenlaag:
+M9121I3HP-G11,vest - wine,mango,breiwerk,None,materiaalverwerking:
+M9121E5O5-A11,overhemdblouse - off white,mango,polyester,100.0,materiaal buitenlaag:
+M9181T006-Q11,badpak - black,mango,polyamide,75.0,materiaal buitenlaag:
+M9181T006-Q11,badpak - black,mango,elastaan,25.0,materiaal buitenlaag:
+M9181T006-Q11,badpak - black,mango,polyester,100.0,materiaal vulling:
+M9181T006-Q11,badpak - black,mango,polyester,91.0,voering:
+M9181T006-Q11,badpak - black,mango,elastaan,9.0,voering:
+M9121E5PX-O11,lita - overhemdblouse - ochre,mango,viscose,85.0,materiaal buitenlaag:
+M9121E5PX-O11,lita - overhemdblouse - ochre,mango,polyamide,15.0,materiaal buitenlaag:
+M9121B28A-A11,merci - a-lijn rok - écru,mango,linnen,55.0,materiaal buitenlaag:
+M9121B28A-A11,merci - a-lijn rok - écru,mango,viscose,45.0,materiaal buitenlaag:
+M9181T011-A11,rodas - badpak - white,mango,polyester,80.0,materiaal buitenlaag:
+M9181T011-A11,rodas - badpak - white,mango,elastaan,20.0,materiaal buitenlaag:
+M9181T011-A11,rodas - badpak - white,mango,polyester,100.0,materiaal vulling:
+M9181T011-A11,rodas - badpak - white,mango,polyester,92.0,voering:
+M9181T011-A11,rodas - badpak - white,mango,elastaan,8.0,voering:
+M9121E5JE-O11,overhemdblouse - brown,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7LZ-A11,ariels - jerseyjurk - wit,mango,viscose,65.0,materiaal buitenlaag:
+M9121C7LZ-A11,ariels - jerseyjurk - wit,mango,polyamide,27.0,materiaal buitenlaag:
+M9121C7LZ-A11,ariels - jerseyjurk - wit,mango,elastaan,8.0,materiaal buitenlaag:
+M9121C7LZ-A11,ariels - jerseyjurk - wit,mango,viscose,65.0,materiaal buitenlaag onderste deel:
+M9121C7LZ-A11,ariels - jerseyjurk - wit,mango,polyester,27.0,materiaal buitenlaag onderste deel:
+M9121C7LZ-A11,ariels - jerseyjurk - wit,mango,elastaan,8.0,materiaal buitenlaag onderste deel:
+M9121A3N2-A11,camilla - broek - gebroken wit,mango,katoen,100.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,polyester,55.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,polyamide,30.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,wol,15.0,materiaal buitenlaag:
+M9121D29W-C11,trui - mottled grey,mango,breiwerk,None,materiaalverwerking:
+M9121T0WO-K11,tuinbroek - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0WO-K11,tuinbroek - blue,mango,denim,None,materiaalverwerking:
+M9121D2EV-Q11,zlata - top - black,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2EV-Q11,zlata - top - black,mango,katoen,100.0,voering:
+M9121C720-K11,maxi-jurk - royal blue,mango,linnen,53.0,materiaal buitenlaag:
+M9121C720-K11,maxi-jurk - royal blue,mango,polyester,47.0,materiaal buitenlaag:
+M9121C7I8-K11,daphne3-a - jurk - bleu,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7I8-K11,daphne3-a - jurk - bleu,mango,polyester,100.0,voering:
+M9121A3PH-G11,beets - broek - wine,mango,viscose,50.0,materiaal buitenlaag:
+M9121A3PH-G11,beets - broek - wine,mango,katoen,45.0,materiaal buitenlaag:
+M9121A3PH-G11,beets - broek - wine,mango,metaal,5.0,materiaal buitenlaag:
+M9121A3PH-G11,beets - broek - wine,mango,viscose,50.0,voering:
+M9121A3PH-G11,beets - broek - wine,mango,katoen,45.0,voering:
+M9121A3PH-G11,beets - broek - wine,mango,metaal,5.0,voering:
+M9121G1S0-N11,lipa - jas - kaki,mango,katoen,65.0,materiaal buitenlaag:
+M9121G1S0-N11,lipa - jas - kaki,mango,polyamide,35.0,materiaal buitenlaag:
+M9121G1S0-N11,lipa - jas - kaki,mango,polyester,100.0,voering:
+M9121G1S0-N11,lipa - jas - kaki,mango,niet gevoerd,None,voeringdikte:
+M9121C7MJ-K11,sky - maxi-jurk - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7MJ-K11,sky - maxi-jurk - blue,mango,katoen,100.0,voering:
+M9121N256-K11,relaxed fit jeans - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121N256-K11,relaxed fit jeans - blue,mango,denim,None,materiaalverwerking:
+M9121I3JF-O11,garden - trui - brown,mango,katoen,60.0,materiaal buitenlaag:
+M9121I3JF-O11,garden - trui - brown,mango,acryl,40.0,materiaal buitenlaag:
+M9121I3JF-O11,garden - trui - brown,mango,breiwerk,None,materiaalverwerking:
+M9121C7FG-N11,maxi-jurk - olive green,mango,viscose,53.0,materiaal buitenlaag:
+M9121C7FG-N11,maxi-jurk - olive green,mango,polyester,47.0,materiaal buitenlaag:
+M9121C7FG-N11,maxi-jurk - olive green,mango,satijn,None,materiaalverwerking:
+M9121D2A3-G11,longsleeve - wine,mango,polyester,95.0,materiaal buitenlaag:
+M9121D2A3-G11,longsleeve - wine,mango,elastaan,5.0,materiaal buitenlaag:
+M9121D2A3-G11,longsleeve - wine,mango,jersey,None,materiaalverwerking:
+M9121D2A3-G11,longsleeve - wine,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121E5M4-Q11,overhemdblouse - noir,mango,viscose,80.0,materiaal buitenlaag:
+M9121E5M4-Q11,overhemdblouse - noir,mango,linnen,19.0,materiaal buitenlaag:
+M9121E5M4-Q11,overhemdblouse - noir,mango,polyester,1.0,materiaal buitenlaag:
+M9121D2C8-J11,top - pink,mango,katoen,100.0,materiaal buitenlaag:
+M9121B26A-A11,marina - maxirok - white,mango,viscose,70.0,materiaal buitenlaag:
+M9121B26A-A11,marina - maxirok - white,mango,linnen,30.0,materiaal buitenlaag:
+M9121B26A-A11,marina - maxirok - white,mango,canvas,None,materiaalverwerking:
+M9121N22O-A11,flared jeans,mango,katoen,99.0,materiaal buitenlaag:
+M9121N22O-A11,flared jeans,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N22O-A11,flared jeans,mango,denim,None,materiaalverwerking:
+M9121T0XY-A11,norma - jumpsuit - white,mango,katoen,100.0,materiaal buitenlaag:
+M9121T0XY-A11,norma - jumpsuit - white,mango,denim,None,materiaalverwerking:
+M9121C7HI-Q11,amelie - cocktailjurk - zwart,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7HI-Q11,amelie - cocktailjurk - zwart,mango,polyester,97.0,voering:
+M9121C7HI-Q11,amelie - cocktailjurk - zwart,mango,elastaan,3.0,voering:
+M9121D2CO-A11,pepi - top - off white,mango,polyester,57.0,materiaal buitenlaag:
+M9121D2CO-A11,pepi - top - off white,mango,viscose,43.0,materiaal buitenlaag:
+M9121D2CO-A11,pepi - top - off white,mango,breiwerk,None,materiaalverwerking:
+M9121A3MZ-Q11,leo - broek - noir,mango,polyester,96.0,materiaal buitenlaag:
+M9121A3MZ-Q11,leo - broek - noir,mango,elastaan,4.0,materiaal buitenlaag:
+M9121N25F-L11,catherin - flared jeans - turquoise,mango,katoen,99.0,materiaal buitenlaag:
+M9121N25F-L11,catherin - flared jeans - turquoise,mango,elastaan,1.0,materiaal buitenlaag:
+M9121I3BW-A11,trui - beige,mango,polyester,74.0,materiaal buitenlaag:
+M9121I3BW-A11,trui - beige,mango,acryl,13.0,materiaal buitenlaag:
+M9121I3BW-A11,trui - beige,mango,polyamide,8.0,materiaal buitenlaag:
+M9121I3BW-A11,trui - beige,mango,wol,5.0,materiaal buitenlaag:
+M9121I3BW-A11,trui - beige,mango,breiwerk,None,materiaalverwerking:
+M9121I3BW-A11,trui - beige,mango,rib,None,materiaalverwerking:
+M9121I3BW-A11,trui - beige,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121D2B5-H11,timon - longsleeve - oranjebruin,mango,katoen,100.0,materiaal buitenlaag:
+M9121G1RF-K11,blazer - petrolblau,mango,katoen,47.0,materiaal buitenlaag:
+M9121G1RF-K11,blazer - petrolblau,mango,polyester,41.0,materiaal buitenlaag:
+M9121G1RF-K11,blazer - petrolblau,mango,polyamide,4.0,materiaal buitenlaag:
+M9121G1RF-K11,blazer - petrolblau,mango,wol,4.0,materiaal buitenlaag:
+M9121G1RF-K11,blazer - petrolblau,mango,acryl,4.0,materiaal buitenlaag:
+M9121G1RF-K11,blazer - petrolblau,mango,polyester,100.0,voering:
+M9121G1RF-K11,blazer - petrolblau,mango,breiwerk,None,materiaalverwerking:
+M9121U1NJ-Q11,leren jas - black,mango,leer,100.0,materiaal buitenlaag:
+M9121U1NJ-Q11,leren jas - black,mango,polyester,100.0,voering:
+M9121C7MG-C11,cosmo - jurk - pink green,mango,viscose,100.0,materiaal buitenlaag:
+M9121C7MG-C11,cosmo - jurk - pink green,mango,polyester,100.0,voering:
+M9121C7C4-N11,gebreide jurk - khaki,mango,polyester,74.0,materiaal buitenlaag:
+M9121C7C4-N11,gebreide jurk - khaki,mango,acryl,13.0,materiaal buitenlaag:
+M9121C7C4-N11,gebreide jurk - khaki,mango,polyamide,8.0,materiaal buitenlaag:
+M9121C7C4-N11,gebreide jurk - khaki,mango,wol,5.0,materiaal buitenlaag:
+M9181U01J-B11,byron - pyjamabroek - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7EX-J11,jurk - light pink,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7EX-J11,jurk - light pink,mango,kant,None,materiaalverwerking:
+M9121S0SB-K11,sofia - jeansshort - open blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7MY-I11,maxi-jurk - light pastel purple,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7MY-I11,maxi-jurk - light pastel purple,mango,polyester,100.0,voering:
+M9121U1SL-N11,sheila - lichte jas - khaki,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1SL-N11,sheila - lichte jas - khaki,mango,katoen,100.0,voering:
+M9121D2DJ-B11,dama - top - beige,mango,lyocell,70.0,materiaal buitenlaag:
+M9121D2DJ-B11,dama - top - beige,mango,linnen,30.0,materiaal buitenlaag:
+M9121D2DJ-B11,dama - top - beige,mango,katoen,100.0,voering:
+M9121U1NZ-A11,jas,mango,polyester,100.0,materiaal buitenlaag:
+M9121U1NZ-A11,jas,mango,polyurethaan,100.0,materiaal vulling:
+M9121U1NZ-A11,jas,mango,polyester,100.0,voering:
+M9121N1YH-K11,relaxed fit jeans - blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N1YH-K11,relaxed fit jeans - blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121C7KI-A11,sara - blousejurk - white,mango,linnen,100.0,materiaal buitenlaag:
+M9121C7KI-A11,sara - blousejurk - white,mango,katoen,100.0,voering:
+M9121N1YT-K11,flared jeans - dark blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121N1YT-K11,flared jeans - dark blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N1YT-K11,flared jeans - dark blue,mango,denim,None,materiaalverwerking:
+M9121E5L4-B11,blouse - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5L4-B11,blouse - beige,mango,katoen,100.0,voering:
+M9121C7HO-G11,irea - cocktailjurk - red,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7HO-G11,irea - cocktailjurk - red,mango,polyester,96.0,voering:
+M9121C7HO-G11,irea - cocktailjurk - red,mango,elastaan,4.0,voering:
+M9121I3GS-K11,trui - bleu marine foncé,mango,viscose,50.0,materiaal buitenlaag:
+M9121I3GS-K11,trui - bleu marine foncé,mango,polyester,28.0,materiaal buitenlaag:
+M9121I3GS-K11,trui - bleu marine foncé,mango,polyamide,22.0,materiaal buitenlaag:
+M9121T0VW-M11,jumpsuit - green,mango,polyester,100.0,materiaal buitenlaag:
+M9121D2D4-O11,yenny - top - chocolate,mango,viscose,75.0,materiaal buitenlaag:
+M9121D2D4-O11,yenny - top - chocolate,mango,polyester,25.0,materiaal buitenlaag:
+M9121D2D4-O11,yenny - top - chocolate,mango,breiwerk,None,materiaalverwerking:
+M9121E5L9-K11,mango - overhemdblouse - sky blue,mango,katoen,97.0,materiaal buitenlaag:
+M9121E5L9-K11,mango - overhemdblouse - sky blue,mango,elastaan,3.0,materiaal buitenlaag:
+M9121E5L9-K11,mango - overhemdblouse - sky blue,mango,gevlochten,None,materiaalverwerking:
+M9121D2EW-B11,top,mango,katoen,97.0,materiaal buitenlaag:
+M9121D2EW-B11,top,mango,elastaan,3.0,materiaal buitenlaag:
+M9121D2EW-B11,top,mango,polyester,96.0,voering:
+M9121D2EW-B11,top,mango,elastaan,4.0,voering:
+M9121D2EW-B11,top,mango,jersey,None,materiaalverwerking:
+M9121G1RL-O11,blazer - marron moyen,mango,katoen,53.0,materiaal buitenlaag:
+M9121G1RL-O11,blazer - marron moyen,mango,polyester,37.0,materiaal buitenlaag:
+M9121G1RL-O11,blazer - marron moyen,mango,polyamide,5.0,materiaal buitenlaag:
+M9121G1RL-O11,blazer - marron moyen,mango,acryl,3.0,materiaal buitenlaag:
+M9121G1RL-O11,blazer - marron moyen,mango,viscose,2.0,materiaal buitenlaag:
+M9121G1RL-O11,blazer - marron moyen,mango,viscose,52.0,voering:
+M9121G1RL-O11,blazer - marron moyen,mango,polyester,48.0,voering:
+M9121G1RL-O11,blazer - marron moyen,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121D2EJ-C11,cielo - poloshirt - light pink,mango,polyester,58.0,materiaal buitenlaag:
+M9121D2EJ-C11,cielo - poloshirt - light pink,mango,katoen,42.0,materiaal buitenlaag:
+M9121D2EJ-C11,cielo - poloshirt - light pink,mango,breiwerk,None,materiaalverwerking:
+M9121C74L-K11,jurk - dark blue,mango,linnen,55.0,materiaal buitenlaag:
+M9121C74L-K11,jurk - dark blue,mango,katoen,45.0,materiaal buitenlaag:
+M9121C74L-K11,jurk - dark blue,mango,katoen,100.0,voering:
+M9121U1SX-B11,trenchcoat - sand,mango,katoen,96.0,materiaal buitenlaag:
+M9121U1SX-B11,trenchcoat - sand,mango,elastaan,4.0,materiaal buitenlaag:
+M9121U1SX-B11,trenchcoat - sand,mango,katoen,96.0,voering:
+M9121U1SX-B11,trenchcoat - sand,mango,elastaan,4.0,voering:
+M9121C7NK-A11,floral midi with bow - jurk - ecru,mango,viscose,100.0,materiaal buitenlaag:
+M9121A3NM-O11,sake - broek - chocolate,mango,lyocell,50.0,materiaal buitenlaag:
+M9121A3NM-O11,sake - broek - chocolate,mango,viscose,50.0,materiaal buitenlaag:
+M9121E5QS-D11,marieta - top - silver coloured,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5QS-D11,marieta - top - silver coloured,mango,breiwerk,None,materiaalverwerking:
+M9121D2BW-Q11,lenu - t-shirt basic - black,mango,linnen,100.0,materiaal buitenlaag:
+M9121D2C5-I11,t-shirt basic - purple,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7GL-A11,maxi-jurk - écru,mango,viscose,58.0,materiaal buitenlaag:
+M9121C7GL-A11,maxi-jurk - écru,mango,katoen,42.0,materiaal buitenlaag:
+M9121E5LK-G11,overhemdblouse - rouge,mango,lyocell,100.0,materiaal buitenlaag:
+M9121U1TD-A11,bonnie - bodywarmer - blanc,mango,lyocell,94.0,materiaal buitenlaag:
+M9121U1TD-A11,bonnie - bodywarmer - blanc,mango,polyamide,6.0,materiaal buitenlaag:
+M9121A3KP-B11,flared jeans - sand,mango,katoen,98.0,materiaal buitenlaag:
+M9121A3KP-B11,flared jeans - sand,mango,elastaan,2.0,materiaal buitenlaag:
+M9121A3KP-B11,flared jeans - sand,mango,denim,None,materiaalverwerking:
+M9121A3O7-A11,bootmum - straight leg jeans - off white,mango,katoen,98.0,materiaal buitenlaag:
+M9121A3O7-A11,bootmum - straight leg jeans - off white,mango,elastaan,2.0,materiaal buitenlaag:
+M9121A3O7-A11,bootmum - straight leg jeans - off white,mango,denim,None,materiaalverwerking:
+M9121A3PR-Q11,cubi - broek - black,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0S5-A11,squared - shorts - off white,mango,katoen,94.0,materiaal buitenlaag:
+M9121S0S5-A11,squared - shorts - off white,mango,polyamide,6.0,materiaal buitenlaag:
+M9121S0S5-A11,squared - shorts - off white,mango,katoen,100.0,voering:
+M9121G1OP-N11,bodywarmer - khaki,mango,viscose,61.0,materiaal buitenlaag:
+M9121G1OP-N11,bodywarmer - khaki,mango,linnen,28.0,materiaal buitenlaag:
+M9121G1OP-N11,bodywarmer - khaki,mango,katoen,11.0,materiaal buitenlaag:
+M9121G1OP-N11,bodywarmer - khaki,mango,katoen,100.0,voering:
+M9121C7L9-A11,rita - maxi-jurk - white,mango,katoen,82.0,materiaal buitenlaag:
+M9121C7L9-A11,rita - maxi-jurk - white,mango,polyamide,15.0,materiaal buitenlaag:
+M9121C7L9-A11,rita - maxi-jurk - white,mango,elastaan,3.0,materiaal buitenlaag:
+M9121C7L9-A11,rita - maxi-jurk - white,mango,katoen,100.0,voering:
+M9121I3H0-N11,vest - khaki,mango,viscose,72.0,materiaal buitenlaag:
+M9121I3H0-N11,vest - khaki,mango,polyester,28.0,materiaal buitenlaag:
+M9121I3H0-N11,vest - khaki,mango,breiwerk,None,materiaalverwerking:
+M9121E5PE-O11,nadia - blouse - chocolate,mango,polyester,100.0,materiaal buitenlaag:
+M9121E5PT-G11,amapola - blouse - red,mango,viscose,100.0,materiaal buitenlaag:
+M9121E5PT-G11,amapola - blouse - red,mango,polyester,100.0,voering:
+M9121E5PT-G11,amapola - blouse - red,mango,chiffon,None,materiaalverwerking:
+M9121C7GM-E11,jurk - mustard,mango,linnen,80.0,materiaal buitenlaag:
+M9121C7GM-E11,jurk - mustard,mango,katoen,20.0,materiaal buitenlaag:
+M9121C7GM-E11,jurk - mustard,mango,nee,None,niet uit textiel bestaande delen van dierlijke oorsprong:
+M9121C7IE-Q11,rosa - jurk - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7IE-Q11,rosa - jurk - black,mango,polyester,100.0,voering:
+M9121N24U-A11,straight leg jeans - weiß,mango,katoen,99.0,materiaal buitenlaag:
+M9121N24U-A11,straight leg jeans - weiß,mango,elastaan,1.0,materiaal buitenlaag:
+M9121N24U-A11,straight leg jeans - weiß,mango,denim,None,materiaalverwerking:
+M9121C7FE-Q11,jurk - noir,mango,viscose,68.0,materiaal buitenlaag:
+M9121C7FE-Q11,jurk - noir,mango,polyamide,28.0,materiaal buitenlaag:
+M9121C7FE-Q11,jurk - noir,mango,elastaan,4.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,viscose,51.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,linnen,26.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,katoen,23.0,materiaal buitenlaag:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,polyester,80.0,voering:
+M9121U1TC-Q11,laguna - bodywarmer - black,mango,katoen,20.0,voering:
+M9121I3EC-O11,trui - brown,mango,polyester,60.0,materiaal buitenlaag:
+M9121I3EC-O11,trui - brown,mango,acryl,34.0,materiaal buitenlaag:
+M9121I3EC-O11,trui - brown,mango,wol,6.0,materiaal buitenlaag:
+M9121I3EC-O11,trui - brown,mango,breiwerk,None,materiaalverwerking:
+M9121I3JC-Q11,ton - bodywarmer - black,mango,katoen,91.0,materiaal buitenlaag:
+M9121I3JC-Q11,ton - bodywarmer - black,mango,polyamide,5.0,materiaal buitenlaag:
+M9121I3JC-Q11,ton - bodywarmer - black,mango,polyester,4.0,materiaal buitenlaag:
+M9181U00W-J11,pyjamabroek - medium pink,mango,katoen,100.0,materiaal buitenlaag:
+M9121E5QW-K11,nemo - overhemdblouse - dark blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1SK-A11,lichte jas - ecru,mango,polyester,77.0,materiaal buitenlaag:
+M9121U1SK-A11,lichte jas - ecru,mango,katoen,22.0,materiaal buitenlaag:
+M9121U1SK-A11,lichte jas - ecru,mango,elastaan,1.0,materiaal buitenlaag:
+M9121U1R6-L11,pia - bodywarmer - turquoise,mango,viscose,72.0,materiaal buitenlaag:
+M9121U1R6-L11,pia - bodywarmer - turquoise,mango,polyester,28.0,materiaal buitenlaag:
+M9121E5KY-M11,overhemdblouse - light green,mango,lyocell,90.0,materiaal buitenlaag:
+M9121E5KY-M11,overhemdblouse - light green,mango,linnen,10.0,materiaal buitenlaag:
+M9121E5O5-Q11,overhemdblouse - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121D2EN-A11,camberra - top - off white,mango,viscose,62.0,materiaal buitenlaag:
+M9121D2EN-A11,camberra - top - off white,mango,linnen,24.0,materiaal buitenlaag:
+M9121D2EN-A11,camberra - top - off white,mango,polyester,14.0,materiaal buitenlaag:
+M9121D2EN-A11,camberra - top - off white,mango,katoen,100.0,voering:
+M9121C7JF-Q11,rachel - jurk - noir,mango,linnen,100.0,materiaal buitenlaag:
+M9121I3GQ-K11,trui - bleu marine foncé,mango,viscose,50.0,materiaal buitenlaag:
+M9121I3GQ-K11,trui - bleu marine foncé,mango,polyester,28.0,materiaal buitenlaag:
+M9121I3GQ-K11,trui - bleu marine foncé,mango,polyamide,22.0,materiaal buitenlaag:
+M9121E5OH-K11,clariety - overhemdblouse - dark blue,mango,ramee,100.0,materiaal buitenlaag:
+M9181U01I-B11,byron - nachtjapon - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3LH-Q11,broek - black,mango,polyester,62.0,materiaal buitenlaag:
+M9121A3LH-Q11,broek - black,mango,viscose,33.0,materiaal buitenlaag:
+M9121A3LH-Q11,broek - black,mango,elastaan,5.0,materiaal buitenlaag:
+M9121A3LH-Q11,broek - black,mango,viscose,52.0,voering:
+M9121A3LH-Q11,broek - black,mango,polyester,48.0,voering:
+M9121I3G7-N11,vest - khaki,mango,polyester,79.0,materiaal buitenlaag:
+M9121I3G7-N11,vest - khaki,mango,acryl,13.0,materiaal buitenlaag:
+M9121I3G7-N11,vest - khaki,mango,wol,5.0,materiaal buitenlaag:
+M9121I3G7-N11,vest - khaki,mango,elastaan,3.0,materiaal buitenlaag:
+M9121E5QD-M11,grass - blouse - green,mango,viscose,100.0,materiaal buitenlaag:
+M9121E5QD-M11,grass - blouse - green,mango,satijn,None,materiaalverwerking:
+M9121U1SM-B11,trenchcoat - beige,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1SM-B11,trenchcoat - beige,mango,katoen,100.0,voering:
+M9121C7EF-G11,blousejurk - red,mango,katoen,72.0,materiaal buitenlaag:
+M9121C7EF-G11,blousejurk - red,mango,lyocell,15.0,materiaal buitenlaag:
+M9121C7EF-G11,blousejurk - red,mango,polyamide,13.0,materiaal buitenlaag:
+M9121A3BY-K11,broek - dark blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121U1SD-K11,newvicky - spijkerjas - medium blue,mango,katoen,99.0,materiaal buitenlaag:
+M9121U1SD-K11,newvicky - spijkerjas - medium blue,mango,elastaan,1.0,materiaal buitenlaag:
+M9121U1SD-K11,newvicky - spijkerjas - medium blue,mango,katoen,99.0,voering:
+M9121U1SD-K11,newvicky - spijkerjas - medium blue,mango,elastaan,1.0,voering:
+M9121U1SD-K11,newvicky - spijkerjas - medium blue,mango,denim,None,materiaalverwerking:
+M9121E5QU-K11,zelda - blouse - dark blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121G1SF-G11,blazer - red,mango,linnen,100.0,materiaal buitenlaag:
+M9121A3MS-M11,forte - broek - mint green,mango,viscose,100.0,materiaal buitenlaag:
+M9121A3MS-M11,forte - broek - mint green,mango,polyester,100.0,voering:
+M9181T004-Q11,patmos - badpak - black,mango,polyester,85.0,materiaal buitenlaag:
+M9181T004-Q11,patmos - badpak - black,mango,elastaan,15.0,materiaal buitenlaag:
+M9181T004-Q11,patmos - badpak - black,mango,polyester,100.0,materiaal vulling:
+M9181T004-Q11,patmos - badpak - black,mango,polyester,92.0,voering:
+M9181T004-Q11,patmos - badpak - black,mango,elastaan,8.0,voering:
+M9121B27D-A11,daisy - kokerrok - écru,mango,polyamide,100.0,materiaal buitenlaag:
+M9121B27D-A11,daisy - kokerrok - écru,mango,polyester,100.0,voering:
+M9121I3JA-K11,skie - t-shirt print - blauw,mango,polyester,100.0,materiaal buitenlaag:
+M9121I3JA-K11,skie - t-shirt print - blauw,mango,breiwerk,None,materiaalverwerking:
+M9121A3FW-O11,broek - brown,mango,polyester,68.0,materiaal buitenlaag:
+M9121A3FW-O11,broek - brown,mango,viscose,28.0,materiaal buitenlaag:
+M9121A3FW-O11,broek - brown,mango,elastaan,4.0,materiaal buitenlaag:
+M9121A3FW-O11,broek - brown,mango,polyester,100.0,voering:
+M9121A3FW-O11,broek - brown,mango,flanel,None,materiaalverwerking:
+M9121A3MH-A11,puigdi - broek - off white,mango,viscose,59.0,materiaal buitenlaag:
+M9121A3MH-A11,puigdi - broek - off white,mango,polyester,41.0,materiaal buitenlaag:
+M9121A3MH-A11,puigdi - broek - off white,mango,breiwerk,None,materiaalverwerking:
+M9121G1S3-A11,boreli - blazer - blanc cassé,mango,linnen,100.0,materiaal buitenlaag:
+M9121G1S3-A11,boreli - blazer - blanc cassé,mango,katoen,100.0,voering:
+M9121C7E7-K11,jurk - dark blue,mango,katoen,62.0,materiaal buitenlaag:
+M9121C7E7-K11,jurk - dark blue,mango,polyamide,33.0,materiaal buitenlaag:
+M9121C7E7-K11,jurk - dark blue,mango,elastaan,5.0,materiaal buitenlaag:
+M9121S0S2-M11,shorts - mint,mango,katoen,80.0,materiaal buitenlaag:
+M9121S0S2-M11,shorts - mint,mango,polyester,20.0,materiaal buitenlaag:
+M9121E5MY-M11,bazaar - longsleeve - green,mango,katoen,100.0,materiaal buitenlaag:
+M9121A3MQ-Q11,romi - broek - black,mango,viscose,68.0,materiaal buitenlaag:
+M9121A3MQ-Q11,romi - broek - black,mango,polyamide,28.0,materiaal buitenlaag:
+M9121A3MQ-Q11,romi - broek - black,mango,elastaan,4.0,materiaal buitenlaag:
+M9121S0SN-K11,jeansshort - medium blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0SN-K11,jeansshort - medium blue,mango,denim,None,materiaalverwerking:
+M9121C7IQ-Q11,luisa - jurk - black,mango,polyamide,93.0,materiaal buitenlaag:
+M9121C7IQ-Q11,luisa - jurk - black,mango,elastaan,7.0,materiaal buitenlaag:
+M9121U1NZ-Q11,jas - black,mango,polyester,100.0,materiaal buitenlaag:
+M9121U1NZ-Q11,jas - black,mango,polyurethaan,100.0,materiaal vulling:
+M9121U1NZ-Q11,jas - black,mango,polyester,100.0,voering:
+M9121C7DR-O11,jurk - brown,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7DR-O11,jurk - brown,mango,polyester,100.0,voering:
+M9121C7DR-O11,jurk - brown,mango,fluweel(achtig),None,materiaalverwerking:
+M9121E5MI-B11,overhemdblouse - beige,mango,viscose,84.0,materiaal buitenlaag:
+M9121E5MI-B11,overhemdblouse - beige,mango,linnen,7.0,materiaal buitenlaag:
+M9121E5MI-B11,overhemdblouse - beige,mango,lyocell,6.0,materiaal buitenlaag:
+M9121E5MI-B11,overhemdblouse - beige,mango,katoen,3.0,materiaal buitenlaag:
+M9121G1PK-K11,bodywarmer - royal blue,mango,polyester,76.0,materiaal buitenlaag:
+M9121G1PK-K11,bodywarmer - royal blue,mango,viscose,18.0,materiaal buitenlaag:
+M9121G1PK-K11,bodywarmer - royal blue,mango,elastaan,6.0,materiaal buitenlaag:
+M9121G1PK-K11,bodywarmer - royal blue,mango,polyester,55.0,voering:
+M9121G1PK-K11,bodywarmer - royal blue,mango,viscose,45.0,voering:
+M9121N245-K11,alex - flared jeans - blue,mango,katoen,98.0,materiaal buitenlaag:
+M9121N245-K11,alex - flared jeans - blue,mango,elastaan,2.0,materiaal buitenlaag:
+M9121N245-K11,alex - flared jeans - blue,mango,denim,None,materiaalverwerking:
+M9121J0G5-K11,bomberjacks - dark blue,mango,polyester,93.0,materiaal buitenlaag:
+M9121J0G5-K11,bomberjacks - dark blue,mango,elastaan,7.0,materiaal buitenlaag:
+M9121J0G5-K11,bomberjacks - dark blue,mango,polyester,93.0,voering:
+M9121J0G5-K11,bomberjacks - dark blue,mango,elastaan,7.0,voering:
+M9121D2C5-A11,t-shirt basic - rå,mango,katoen,100.0,materiaal buitenlaag:
+M9121D2ED-A11,top - blanc cassé,mango,polyester,100.0,materiaal buitenlaag:
+M9181U01G-I11,gabi - pyjamashirt - mauve,mango,katoen,100.0,materiaal buitenlaag:
+M9121C7HP-Q11,camelia - gebreide jurk - noir,mango,lyocell,91.0,materiaal buitenlaag:
+M9121C7HP-Q11,camelia - gebreide jurk - noir,mango,polyamide,9.0,materiaal buitenlaag:
+M9121S0RM-K11,jeansshort - blue,mango,katoen,100.0,materiaal buitenlaag:
+M9121S0RM-K11,jeansshort - blue,mango,denim,None,materiaalverwerking:
+M9121C7FK-N11,jurk - olive green,mango,polyester,100.0,materiaal buitenlaag:
+M9121C7FK-N11,jurk - olive green,mango,polyester,100.0,voering:
+M9121C7FK-N11,jurk - olive green,mango,chiffon,None,materiaalverwerking:
+M9121C7EB-K11,blousejurk - neon blue,mango,viscose,86.0,materiaal buitenlaag:
+M9121C7EB-K11,blousejurk - neon blue,mango,polyester,14.0,materiaal buitenlaag:
+M9121A3LP-A11,broek - écru,mango,viscose,58.0,materiaal buitenlaag:
+M9121A3LP-A11,broek - écru,mango,katoen,42.0,materiaal buitenlaag:
+M9121A3LP-A11,broek - écru,mango,satijn,None,materiaalverwerking:
+M9121A3E8-O11,broek - light brown,mango,polyester,86.0,materiaal buitenlaag:
+M9121A3E8-O11,broek - light brown,mango,acryl,7.0,materiaal buitenlaag:
+M9121A3E8-O11,broek - light brown,mango,wol,4.0,materiaal buitenlaag:
+M9121A3E8-O11,broek - light brown,mango,elastaan,3.0,materiaal buitenlaag:
+M9121A3E8-O11,broek - light brown,mango,rib,None,materiaalverwerking:
+M9121A3ML-N11,botones - broek - khaki,mango,katoen,52.0,materiaal buitenlaag:
+M9121A3ML-N11,botones - broek - khaki,mango,polyester,45.0,materiaal buitenlaag:
+M9121A3ML-N11,botones - broek - khaki,mango,elastaan,3.0,materiaal buitenlaag:
+M9121A3ML-N11,botones - broek - khaki,mango,polyester,100.0,voering:
+M9121A3MY-E11,suki - broek - vanille,mango,viscose,63.0,materiaal buitenlaag:
+M9121A3MY-E11,suki - broek - vanille,mango,lyocell,37.0,materiaal buitenlaag:
+M9121A3MY-E11,suki - broek - vanille,mango,viscose,55.0,voering:
+M9121A3MY-E11,suki - broek - vanille,mango,polyester,45.0,voering:
+M9121C7M6-I11,lotus - galajurk - violet,mango,polyester,100.0,materiaal buitenlaag:

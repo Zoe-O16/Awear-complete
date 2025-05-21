@@ -50,7 +50,7 @@ def get_brand_urls(brand):
     Gets the urls per brand text file
     """
     rows = []
-    with open(f"{brand}.txt", 'r', encoding='utf-8') as file:
+    with open(f"urls_{brand}.txt", 'r', encoding='utf-8') as file:
         for line in file:
             rows.append(line.strip())
     return rows
