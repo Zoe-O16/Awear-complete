@@ -20,7 +20,6 @@ def get_urls(driver, website, brand_name):
     driver.get(website)
     handle_popups(driver, website)
     print("handled popups")
-
     
     links = []
     i = 0

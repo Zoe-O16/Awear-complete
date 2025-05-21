@@ -103,24 +103,13 @@ def find_materials(driver, website):
     # sla dit ook apart op
 
     return materials_found
-    
 
-    
-    
 def open_brand_links(brand, driver):
     """
     Executes scraping functions and collects data
     """
-    item_data = []
-    item_material_data = []
-    unique_materials = set()
 
     urls = get_brand_urls(brand)
-
-    # Safety file
-    safety_filename = f"safety_{brand}.txt"
-    with open(safety_filename, "w", encoding="utf-8") as safety_file:
-        safety_file.write("item_id,item_name,brand,material,percentage,term\n")
 
     for url in urls:
         try:
@@ -128,80 +117,44 @@ def open_brand_links(brand, driver):
             handle_popups(driver, url)
 
             item_name = find_item_name(driver, url)
-            materials = find_materials(driver, url)  # This returns list of (material, percentage, term)
+            materials = find_materials(driver, url)
             item_id = find_item_webid(driver, url)
 
-            item_data.append((item_id, item_name, brand))
-
             for material_name, percentage, term in materials:
-                unique_materials.add(material_name)
-                item_material_data.append((item_id, material_name, percentage, term))
+                # Append to scraped file
+                scraped_filename = f"scraped.txt"
+                with open(scraped_filename, "a", encoding="utf-8") as scraped_file:
+                    scraped_file.write(f"{item_id},{item_name},{brand},{material_name},{percentage},{term}\n")
 
-                # Append to safety file
-                with open(safety_filename, "a", encoding="utf-8") as safety_file:
-                    safety_file.write(f"{item_id},{item_name},{brand},{material_name},{percentage},{term}\n")
         # In case of error with a URL
         except:
             continue
-
-    return item_data, item_material_data, unique_materials
-    # hier ook 
 
 def brand_data():
     """
     Accumulates overall datasets and saves data to database
     """
-    # brands = get_brands()
     brands = get_brands()
-    all_item_data = []
-    all_item_material_data = []
-    all_unique_materials = set()
 
     driver = initialize_driver()
+
+    # Initialize scraped file
+    scraped_filename = f"scraped.txt"
+    with open(scraped_filename, "w", encoding="utf-8") as scraped_file:
+        scraped_file.write("item_id,item_name,brand,material,percentage,term\n")
 
     for brand in brands:
         filename = f"urls_{brand}.txt"
         with open(filename, "r", encoding="utf-8") as brand_file:
-                # Execute the scraping functions over all links
-                item_data, item_material_data, unique_materials = open_brand_links(brand, driver)
+            open_brand_links(brand, driver)
 
-                # Update & extend all lists
-                all_item_data.extend(item_data)
-                all_item_material_data.extend(item_material_data)
-                all_unique_materials.update(unique_materials)
-        
     driver.quit()
-
-    save_data_to_txt(all_item_data, all_item_material_data, brands, all_unique_materials)
-
-def save_data_to_txt(item_data, item_material_data, brand_names, unique_materials):
-    """
-    Provides template to save data to database
-    """
-    # Material table
-    with open("materials.txt", "w", encoding="utf-8") as mat_file:
-        mat_file.write("material_name\n")
-        for material in sorted(unique_materials):
-            mat_file.write(f"{material}\n")
-
-    # Item-Material table
-    with open("item_materials.txt", "w", encoding="utf-8") as item_mat_file:
-        item_mat_file.write("item_id,material,material_percentage,material_term\n")
-        for item_id, material, perc, term in item_material_data:
-            item_mat_file.write(f"{item_id},{material},{perc},{term}\n")
-
-    # Items table
-    with open("items.txt", "w", encoding="utf-8") as item_file:
-        item_file.write("item_id,item_name,brand_name\n")
-        for item_id, item_name, brand in item_data:
-            item_file.write(f"{item_id},{item_name},{brand}\n")
-
-    # Brands table isn't needed: use brands.txt
 
 # Main execution
 if __name__ == "__main__":
     brand_data()
 
+# Main execution for a singular site: left here for assessment
 """
 if __name__ == "__main__":
     driver = initialize_driver()

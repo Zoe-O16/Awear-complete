@@ -142,6 +142,20 @@ maakt txt files met alles! dus dat is fijn
 To do:
 - iteratively txt files updaten in material_scraper --> done
 - data direct in txt files zetten --> done
-- meer links verzamelen, maar misschien wel een cap zetten
-- filters maken voor txt files (af en toe een foute link, missende materialen etc)
+- meer links verzamelen, maar misschien wel een cap zetten --> done
+- filters maken voor link files (af en toe een foute link, missende materialen etc) --> done
 - alvast kijken naar app.py
+
+21/05/2025
+
+Alles is goed ingeladen!
+
+To do:
+- Data filteren
+- Inladen in models.py
+- Databases goed zetten
+
+maak reproductie .md
+Ook screenshots van app laten zien
+Plaatje in readme.md
+
