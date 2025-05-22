@@ -174,5 +174,14 @@ https://docs.sqlalchemy.org/en/20/core/sqlelement.html
 https://docs.sqlalchemy.org/en/20/core/operators.html
 
 to do:
-- Databases inladen: problem gister was dat ik niet eerst create.py deed
-- 
+- Databases inladen: problem gister was dat ik niet eerst create.py deed + bugs in models.py --> done
+- App.py opstarten --> gelukt
+- Favicon.ico toevoegen: gelukt als tussendoortje
+- App.py search functie
+- App.py resultaten
+
+dropdown search function:
+https://stackoverflow.com/questions/72819429/filter-with-drop-down-options-in-python-flask-app-with-javascript
+
+natural fibers
+https://www.sciencedirect.com/science/article/pii/S2590123023003985

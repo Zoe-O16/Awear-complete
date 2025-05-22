@@ -1,7 +1,7 @@
 {% extends "layout.html" %}
 
 {% block content %}
-  <h2>Check Fashion Brand's Sustainability Scores</h2>
+  <h2>Search</h2>
   <form action="/search" method="post">
     <label for="brand">Select a brand:</label>
     <select name="brand" id="brand" required>
@@ -15,6 +15,10 @@
   {% if score is not none %}
     <h3>Sustainability Score for "{{ selected_brand }}"</h3>
     <p>{{ score }} / 100</p>
+    <p>average of {{ subscore_synthetic }} % overall synthetic fibres</p>
+    <p>average of {{ subscore_mixed }} synthetic materials mixed in to the item</p>
+
   {% else %}
     <h3>Please select a brand</h3>
+  {% endif %}
 {% endblock %}
