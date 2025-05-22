@@ -10,9 +10,7 @@ from selenium.webdriver.chrome.options import Options
 def initialize_driver():
     """
     Opens the web driver with Chrome
-    
-    options = Options()
-    options.add_argument("--headless=new")"""
+    """
     driver = webdriver.Chrome()
     driver.maximize_window()
     return driver
@@ -21,7 +19,6 @@ def handle_popups(driver, website):
     """
     Handles  popups: cookie consent banner
     """
-
     # Try except route to avoid errors in case button has already been clicked
     try:
         # Find shadowroot element
@@ -39,7 +36,7 @@ def handle_popups(driver, website):
         # Locate buttons and click button
         buttons = button_container.find_elements(By.CSS_SELECTOR, "button")
 
-        # Click button if its available
+        # Click deny-all button if its available
         buttons[1].click()
     
     except (TimeoutException, NoSuchElementException):

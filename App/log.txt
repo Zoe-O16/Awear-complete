@@ -113,6 +113,7 @@ importing CSVs: https://www.analyticsvidhya.com/blog/2021/08/python-tutorial-wor
 Models tables updates
 
 models.py logica klopt nu
+https://stackoverflow.com/questions/5033547/sqlalchemy-cascade-delete
 link scraper logica klopt nu
 Ervoor zorgen dat de material scraper percentages goed oplsaat --> klopt nu
 als vervolg executie van material scraper kloppend maken --> klopt nu bijna
@@ -151,11 +152,27 @@ To do:
 Alles is goed ingeladen!
 
 To do:
-- Data filteren
+- Data filteren --> done
 - Inladen in models.py
 - Databases goed zetten
 
-maak reproductie .md
-Ook screenshots van app laten zien
-Plaatje in readme.md
+maak reproductie.md
+Ook screenshots van app laten zien: Plaatje in readme.md
 
+Oke grote verwijdering:
+- Material_scraper slaat alles nu op in 1 file die 1 x gefilterd moet worden (voorheen 3 files die overeenkomen met models.py)
+- halve file weg maar verbeterde logica
+
+line 21 app.py
+https://www.geeksforgeeks.org/how-to-use-flask-session-in-python-flask/
+
+lines in  models.py for checking whether it exists
+https://stackoverflow.com/questions/29326297/sqlalchemy-filter-by-field-in-list-but-keep-original-order
+
+22/05/2025
+https://docs.sqlalchemy.org/en/20/core/sqlelement.html
+https://docs.sqlalchemy.org/en/20/core/operators.html
+
+to do:
+- Databases inladen: problem gister was dat ik niet eerst create.py deed
+- 

@@ -32,7 +32,7 @@ def filter_scraped_file():
 
     # Open the file
     with open("scraped.txt", "r", encoding="utf-8") as file:
-        header = file.readline()    # Skip the header
+        header = file.readline()  # Skip the header
         filtered_lines.append(header)
 
 
@@ -47,13 +47,13 @@ def filter_scraped_file():
             percentage = parts[4].strip()
             print(f"percentage: '{percentage}'")
 
-
-            if item_id and percentage.strip().lower() != "none":
+            # If the item id or the percantage is not "None", keep the line
+            if (item_id and percentage) and (item_id and percentage.strip().lower() != "none"):
                 filtered_lines.append(line)
 
     with open("scraped_filtered.txt", "w", encoding="utf-8") as file:
         file.writelines(filtered_lines)
 
 if __name__ == "__main__":
-    filter_safety_file()
+    filter_scraped_file()
     

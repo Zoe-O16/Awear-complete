@@ -18,6 +18,8 @@ if not os.getenv("DATABASE_URL"):
     raise RuntimeError("DATABASE_URL is not set")
 
 app.config["SQLALCHEMY_DATABASE_URI"] = os.getenv("DATABASE_URL")
+# End session when browser is closed
+app.config["SESSION_PERMANENT"] = False 
 db.init_app(app)
 
 # Configure session to use filesystem

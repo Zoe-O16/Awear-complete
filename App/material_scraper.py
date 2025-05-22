@@ -132,7 +132,7 @@ def open_brand_links(brand, driver):
 
 def brand_data():
     """
-    Accumulates overall datasets and saves data to database
+    Initializes data file and loops through brands
     """
     brands = get_brands()
 
