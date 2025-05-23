@@ -13,9 +13,9 @@
   </form>
 
   {% if scores is not none %}
-    <h3>Sustainability Score for "{{ selected_brand }}"</h3>
+    <h3>Sustainability Score for {{ selected_brand }}</h3>
     <p>{{ scores.score }} / 10</p>
-    <p>{{ scores.rating }} / 10</p>
+    <p>{{ scores.rating }}</p>
     <p>average of {{ scores.subscore_synthetic }} % overall synthetic fibres</p>
     <p>average of {{ scores.subscore_mixed }} synthetic materials mixed in to the item</p>
     <p>top 3 materials used: {{ scores.most_used }} synthetic materials mixed in to the item</p>

@@ -1,24 +1,19 @@
 from models import db, Item, Material, ItemMaterial, Brand
 from sqlalchemy import func
-from app import app, db
-
 
 NATURAL_FIBERS = {"katoen", "linnen", "wol", "zijde"}
+
+# zorg ervoor dat ie met .2 digits returned
 
 def get_overall_score(brand_name):
     """
     Queries the database and calculates a score based on material usage
     """
     synthetic_score = get_synthetic_score(brand_name) / 10
-    mixed_score = get_mixed_material_score(brand_name) 
+    mixed_score = get_mixed_material_score(brand_name)
 
-    # Can't be recycled after having a blend of 2 materials or more
-    if mixed_score == 0:
-        mixed_score_adjusted = 10
-    elif mixed_score == 1:
-        mixed_score_adjusted = 5
-    elif mixed_score >= 2:
-        mixed_score_adjusted = 0
+    # Can't be recycled after having a blend of 2 synthetic materials or more, continuous score
+    mixed_score_adjusted = max(0, 10 - 2.5 * mixed_score)
 
     # Adjusts for factors
     overall = round((synthetic_score * 0.5 + mixed_score_adjusted * 0.5), 2)
@@ -77,7 +72,7 @@ def get_synthetic_score(brand_name):
     # Calculate ratio
     synthetic_ratio = total_synthetic / total_materials
 
-    return synthetic_ratio
+    return round(synthetic_ratio, 2)
 
 def get_mixed_material_score(brand_name):
     """
@@ -105,43 +100,53 @@ def get_mixed_material_score(brand_name):
 
     avg_mixed_synthetics = synthetic_material_count / len(item_counted)
     
-    return avg_mixed_synthetics
+    return round(avg_mixed_synthetics, 2)
 
 def get_most_used_materials(brand_name):
     """
     Returns the top 3 most used materials + percentages for a brand
     """
     items = Item.query.join(Brand).filter(Brand.brand_name == brand_name).all()
-    if not items:
+    total_items = len(items)
+    if total_items == 0:
         return []
 
     material_totals = {}
 
     # Get material percentages and put as value fro material names
     for item in items:
+        seen = set()
         for item_material in item.item_materials:
             if item_material.material_percentage:
                 name = item_material.material.material_name
-                if name in material_totals:
-                    material_totals[name] += item_material.material_percentage
-                else:
-                    material_totals[name] = item_material.material_percentage
+                if name not in seen:
+                    if name in material_totals:
+                        material_totals[name] += 1
+                    else:
+                        material_totals[name] = 1
+                    seen.add(name)
 
     if not material_totals:
         return []
 
-    # Sort materials in descending order by value & get the top 3
+    # Convert counts to percentage
+    for name in material_totals:
+        material_totals[name] = round((material_totals[name] / total_items) * 100, 2)
+
+    # Sort and return top 3
     sorted_materials = sorted(material_totals.items(), key=lambda v: v[1], reverse=True)
     top_3 = sorted_materials[:3]
 
     return top_3
 
-if __name__ == "__main__":
-    brand = "Nike"
-    score = get_overall_score(brand)
-    rating = rate_overall_score(score)
-    synthetic = get_synthetic_score(brand)
-    mixed = get_mixed_material_score(brand)
-    used = get_most_used_materials(brand)
+def get_all_materials():
+    """
+    Retrieves all unique material names
+    """
+    material_objects = Material.query.all()
+    material_names = set()
 
-    print(f"{brand} {score} {rating} {synthetic} {mixed} {used}")
+    for material in material_objects:
+        material_names.add(material.material_name)
+
+    return material_names

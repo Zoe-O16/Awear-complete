@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+
+{% block content %}
+  <h2>Find Sustainable Brands</h2>
+
+  <form action="/find" method="post">
+    <div>
+      <label for="synthetic_percentage">Max synthetic percentage:</label>
+      <select name="synthetic_percentage" id="synthetic_percentage">
+        <option value="">Any</option>
+        {% for percentage in [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] %}
+          <option value="{{ pct }}" {% if selected_synthetic and pct == selected_synthetic|int %}selected{% endif %}>{{ pct }}%</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div>
+      <label for="average_materials_per_item">Max avg. materials per item:</label>
+      <select name="average_materials_per_item" id="average_materials_per_item">
+        <option value="">Any</option>
+        {% for avg in [0, 1, 2, 3, 4, 5] %}
+          <option value="{{ amt }}" {% if selected_mixed and amt == selected_mixed|int %}selected{% endif %}>{{ avg }}+</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div>
+        <label for="rating">Rating:</label>
+            <select name="rating" id="rating">
+                <option value="">Any</option>
+                <option value="poor">poor</option>
+                <option value="underwhelming">underwhelming</option>
+                <option value="good">good</option>
+                <option value="great">great</option>
+            </select>
+    </div>
+
+    <div>
+        <label for="most_used_material">Most Used Material:</label>
+        <select name="most_used_material" id="most_used_material">
+            <option value="">Any</option>
+            {% for material in materials %}
+            <option value="{{ material }}">{{ material }}</option>
+            {% endfor %}
+        </select>
+    </div>
+
+    <button type="submit">Find Brands</button>
+  </form>
+
+    {% if brands %}
+        <h3>Qualified Brands:</h3>
+        <ul>
+            {% for brand in brands %}
+            <li><a href="/search?brand={{ brand }}">{{ brand }}</a></li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+{% endblock %}

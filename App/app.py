@@ -60,15 +60,13 @@ def search():
     "search.html",
     scores=None,
     brands=brand_list
-    )
+)
 
 @app.route("/compare", methods=["GET", "POST"])
 def compare():
     """
     allows the user to compare a second brand next to a first one
     """
-    # Passes the first brand from search
-    brand1 = request.args.get("brand1")
     brand_list = get_brands()
 
     # Same as search() but with double the values
@@ -77,8 +75,10 @@ def compare():
         brand2 = request.form.get("brand2")
 
         # Get all scores for brand 1 & 2
-        scores1 = Scores(brand1)
-        scores2 = Scores(brand2)
+        if brand1:
+            scores1 = Scores(brand1)
+        if brand2:
+            scores2 = Scores(brand2)
 
         # Pass all variables into compare.html
         return render_template(
@@ -90,23 +90,30 @@ def compare():
             scores2=scores2
         )
 
-    # GET request: render the form with brand1 prefilled
+    # GET request - passes the first brand from search
+    brand1 = request.args.get("brand1")
+    print("brand1 received:", brand1)
+    if brand1:
+        scores1 = Scores(brand1)
+
+    brand2 = None
+    scores2 = None
+
     return render_template(
         "compare.html",
         brand1=brand1,
-        scores1=None,
-        scores2=None,
-        brand2=None,
+        brand2=brand2,
+        scores1=scores1,
+        scores2=scores2,
         brands=brand_list,
     )
-
 
 @app.route("/about")
 def about():
     """goes to about page"""
     return render_template("about.html")
 
-@app.route("/find")
+@app.route("/find", methods=["GET", "POST"])
 def find_brands():
     """
     find brands with low synthetic count etc etc
@@ -121,6 +128,7 @@ def find_brands():
     #push button
 
     qualified_brands = []
+    all_materials=get_all_materials()
 
     if request.method == "POST":
         selected_synthetic = request.form.get("synthetic percentage")
@@ -131,23 +139,39 @@ def find_brands():
         for brand in brand_list:
             scores = Scores(brand)
 
-            # Hier klopt natuurlijk geen bal van maar goed
-            # eerlijk als de logica hiervan klopt is deze wel klaar
-            if selected_synthetic != None and selected_synthetic == scores.subscore_synthetic:
-                qualified_brands.append(brand)
+            # All are True in case nothing is filled in
+            synthetic_ok = True
+            mixed_ok = True
+            rating_ok = True
+            most_used_ok = True
+
+            # Gebruik truth values om te kieken
+            if selected_synthetic:
+                try:
+                    synthetic_ok = scores.subscore_synthetic <= float(selected_synthetic)
+                except:
+                    synthetic_ok = False
             
-            if selected_mixed != None and selected_mixed == scores.subscore_mixed:
-                qualified_brands.append(brand)
+            if selected_mixed:
+                try:
+                    mixed_ok = round(scores.subscore_mixed) <= int(selected_mixed)
+                except:
+                    mixed_ok = False
 
-            if selected_rating != None and selected_rating == scores.rating:
-                qualified_brands.append(brand)
+            if selected_rating:
+                rating_ok = (scores.rating == selected_rating)
 
-            if selected_most_used != None and selected_most_used == scores.most_used:
+            if selected_most_used:
+                most_used_ok = (scores.most_used == selected_most_used)
+
+            # Add brand if all conditions met
+            if synthetic_ok and mixed_ok and rating_ok and most_used_ok:
                 qualified_brands.append(brand)
 
         return render_template(
         "find.html",
-        brands=qualified_brands
+        brands=qualified_brands,
+        all_materials=all_materials
         )
         # en dan voor ieder merk een link naar search met die input als ik tijd heb
 
