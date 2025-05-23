@@ -28,12 +28,11 @@ def filter_scraped_file():
     """
     filter the raw scraped data: drop lines not indicating material percentages
     """
-    filtered_lines = []
+    item_data = {}
 
     # Open the file
     with open("scraped.txt", "r", encoding="utf-8") as file:
         header = file.readline()  # Skip the header
-        filtered_lines.append(header)
 
 
         for line in file:
@@ -45,14 +44,70 @@ def filter_scraped_file():
             # Check for the item_id and the percentage
             item_id = parts[0].strip()
             percentage = parts[4].strip()
-            print(f"percentage: '{percentage}'")
+            material_term = parts[5].strip()
 
-            # If the item id or the percantage is not "None", keep the line
-            if (item_id and percentage) and (item_id and percentage.strip().lower() != "none"):
-                filtered_lines.append(line)
+            # don't keep the line in case of none values
+            if (
+                not item_id
+                or not percentage
+                or not material_term
+                or item_id.strip().lower() == "none"
+                or percentage.strip().lower() == "none"
+                or material_term.strip().lower() == "none"
+            ):
+                continue
 
+                
+            percentage_float = float(percentage)
+            
+            # Append the item to item data
+            if item_id not in item_data:
+                item_data[item_id] = []
+
+            item_data[item_id].append((material_term, percentage_float, parts))
+
+    filtered_lines = adjust_percentages(item_data, header)
+    
     with open("scraped_filtered.txt", "w", encoding="utf-8") as file:
         file.writelines(filtered_lines)
+
+    print("Filtered to scraped_filtered.txt.")
+
+def adjust_percentages(item_data, header):
+
+    filtered_lines = []
+    filtered_lines.append(header)
+
+    for item_id, materials in item_data.items():
+    # Collect all terms per item
+        terms = []
+        for material in materials:
+            term = material[0]
+            terms.append(term)
+
+        # Get the count of unique terms
+        term_count = len(set(terms))
+
+        # Process all material entries
+        for material in materials:
+            term = material[0]
+            original_percentage = material[1]
+            parts = material[2]
+
+            if term_count > 1:
+                adjusted_percentage = original_percentage / term_count
+                adjusted_percentage = round(adjusted_percentage, 2)
+                parts[4] = f"{adjusted_percentage}"
+            else:
+                parts[4] = f"{original_percentage}"
+
+            line = ",".join(parts) + "\n"
+            filtered_lines.append(line)
+
+
+    return filtered_lines
+    
+
 
 if __name__ == "__main__":
     filter_scraped_file()

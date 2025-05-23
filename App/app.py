@@ -44,32 +44,23 @@ def search():
     if request.method == "POST":
         brand = request.form.get("brand")
 
-        # Get all scores for the searched brand
-        score = get_overall_score(brand)
-        rating = rate_overall_score()
-        subscore_synthetic = get_synthetic_score(brand)
-        subscore_mixed = get_mixed_material_score(brand)
-        most_used = get_most_used_materials(brand)
+        # Create a Scores object
+        scores = Scores(brand)
 
-        # Return scores
+        # Pass scores on
         return render_template(
-            "search.html", 
-            selected_brand=brand, 
-            score=score,
-            subscore_synthetic=subscore_synthetic,
-            subscore_mixed=subscore_mixed,
-            most_used=most_used,
-            rating=rating,
-            brands=brand_list)
+            "search.html",
+            selected_brand=brand,
+            scores=scores,
+            brands=brand_list
+        )
     
     # GET method
     return render_template(
-        "search.html",
-        score=None, 
-        subscore_synthetic=None,
-        subscore_mixed=None,
-        most_used=most_used,
-        brands=sorted(brand_list))
+    "search.html",
+    scores=None,
+    brands=brand_list
+    )
 
 @app.route("/compare", methods=["GET", "POST"])
 def compare():
@@ -86,43 +77,27 @@ def compare():
         brand2 = request.form.get("brand2")
 
         # Get all scores for brand 1 & 2
-        score1 = get_overall_score(brand1)
-        rating1 = rate_overall_score(brand1)
-        subscore_synthetic1 = get_synthetic_score(brand1)
-        subscore_mixed1 = get_mixed_material_score(brand1)
-        most_used1 = get_most_used_materials(brand1)
-
-
-        score2 = get_overall_score(brand2)
-        rating2 = rate_overall_score(brand2)
-        subscore_synthetic2 = get_synthetic_score(brand2)
-        subscore_mixed2 = get_mixed_material_score(brand2)
-        most_used2 = get_most_used_materials(brand2)
+        scores1 = Scores(brand1)
+        scores2 = Scores(brand2)
 
         # Pass all variables into compare.html
         return render_template(
             "compare.html",
             brand1=brand1,
             brand2=brand2,
-            score1=score1,
-            score2=score2,
-            rating1=rating1,
-            rating2=rating2,
             brands=brand_list,
-            subscore_synthetic1=subscore_synthetic1,
-            subscore_mixed1=subscore_mixed1,
-            most_used1=most_used1,
-            subscore_synthetic2=subscore_synthetic2,
-            subscore_mixed2=subscore_mixed2,
-            most_used2=most_used2,
+            scores1=scores1,
+            scores2=scores2
         )
 
     # GET request: render the form with brand1 prefilled
     return render_template(
         "compare.html",
         brand1=brand1,
+        scores1=None,
+        scores2=None,
         brand2=None,
-        brands=brand_list
+        brands=brand_list,
     )
 
 
@@ -154,24 +129,20 @@ def find_brands():
         selected_most_used = request.form.get("most used material")
     
         for brand in brand_list:
-            score = get_overall_score(brand)
-            rating = rate_overall_score()
-            subscore_synthetic = get_synthetic_score(brand)
-            subscore_mixed = get_mixed_material_score(brand)
-            most_used = get_most_used_materials(brand)
+            scores = Scores(brand)
 
             # Hier klopt natuurlijk geen bal van maar goed
             # eerlijk als de logica hiervan klopt is deze wel klaar
-            if selected_synthetic != None and selected_synthetic == subscore_synthetic:
+            if selected_synthetic != None and selected_synthetic == scores.subscore_synthetic:
                 qualified_brands.append(brand)
             
-            if selected_mixed != None and selected_mixed == subscore_mixed:
+            if selected_mixed != None and selected_mixed == scores.subscore_mixed:
                 qualified_brands.append(brand)
 
-            if selected_rating != None and selected_rating == rating:
+            if selected_rating != None and selected_rating == scores.rating:
                 qualified_brands.append(brand)
 
-            if selected_most_used != None and selected_most_used == most_used:
+            if selected_most_used != None and selected_most_used == scores.most_used:
                 qualified_brands.append(brand)
 
         return render_template(
@@ -186,3 +157,12 @@ def find_brands():
         brands=qualified_brands
         )
     
+
+class Scores:
+    def __init__(self, brand):
+        self.brand = brand
+        self.score = get_overall_score(brand)
+        self.rating = rate_overall_score(self.score)
+        self.subscore_synthetic = get_synthetic_score(brand)
+        self.subscore_mixed = get_mixed_material_score(brand)
+        self.most_used = get_most_used_materials(brand)

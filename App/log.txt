@@ -190,9 +190,11 @@ https://www.sciencedirect.com/science/article/pii/S2590123023003985
 23/05/2025
 
 to do:
-- Scores afmaken --> prio
-- Compare.html afmaken
+- Adjust percentages in filter maken -> done
+- Scores afmaken --> done vgm
+- Score class aanmaken 
 - Find logica laten kloppend
+- Compare.html afmaken
 - find.html maken
 - search.html updaten met alle variabelen
 - tekst toevoegen bij about.html (ga ik samenvoegen met resources maar bestond toch nog niet)
@@ -202,3 +204,8 @@ daarna:
 - stylings
 - alle juiste inlever files maken
 - video opnemen
+
+sorting dicts (scores last one)
+
+progress donut charts
+https://codepen.io/peavy/pen/NzYVjw
