@@ -18,6 +18,11 @@
     <p>average of {{ subscore_synthetic }} % overall synthetic fibres</p>
     <p>average of {{ subscore_mixed }} synthetic materials mixed in to the item</p>
 
+    <form action="/compare" method="get">
+      <input type="hidden" name="brand1" value="{{ selected_brand }}">
+      <button type="submit">Compare another brand</button>
+    </form>
+
   {% else %}
     <h3>Please select a brand</h3>
   {% endif %}

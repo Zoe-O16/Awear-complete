@@ -1,0 +1,58 @@
+{% extends "layout.html" %}
+
+{% block content %}
+  <h2>Compare Brands</h2>
+  <form action="/compare" method="post">
+    <div>
+      <label for="brand1">Brand 1:</label>
+      <select name="brand1" id="brand1" required>
+        <option value="" disabled {% if not brand1 %}selected{% endif %}>Select brand 1</option>
+        {% for brand in brands %}
+          <option value="{{ brand }}" {% if brand == brand1 %}selected{% endif %}>{{ brand }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div>
+      <label for="brand2">Brand 2:</label>
+      <select name="brand2" id="brand2" required>
+        <option value="" disabled {% if not brand2 %}selected{% endif %}>Select brand 2</option>
+        {% for brand in brands %}
+          <option value="{{ brand }}" {% if brand == brand2 %}selected{% endif %}>{{ brand }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <button type="submit">Compare</button>
+  </form>
+
+  {% if score1 is not none %}
+    <h3>Sustainability Score for "{{ selected_brand }}"</h3>
+    <p>{{ score }} / 100</p>
+    <p>average of {{ subscore_synthetic }} % overall synthetic fibres</p>
+    <p>average of {{ subscore_mixed }} synthetic materials mixed in to the item</p>
+
+    <form action="/compare" method="get">
+      <input type="hidden" name="brand1" value="{{ selected_brand }}">
+      <button type="submit">Compare another brand</button>
+    </form>
+
+  {% if score2 is not none %}
+    <h3>Sustainability Score for "{{ selected_brand }}"</h3>
+    <p>{{ score }} / 10</p>
+    <p>average of {{ subscore_synthetic }} % overall synthetic fibres</p>
+    <p>average of {{ subscore_mixed }} synthetic materials mixed in to the item</p>
+
+    <form action="/compare" method="get">
+      <input type="hidden" name="brand1" value="{{ selected_brand }}">
+      <button type="submit">Compare another brand</button>
+    </form>
+
+  {% else %}
+    <h3>Please select a brand</h3>
+  {% endif %}
+{% endblock %}
+
+
+
+  
