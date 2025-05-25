@@ -30,7 +30,8 @@ Session(app)
 
 @app.route("/")
 def index():
-    return render_template("index.html")
+    brand_list = get_brands()
+    return render_template("index.html", brand_list=brand_list)
 
 @app.route("/search", methods=["GET", "POST"])
 def search():
@@ -43,16 +44,28 @@ def search():
     print("Search route hit")
     if request.method == "POST":
         brand = request.form.get("brand")
+        if brand:
+            brand = brand.lower()
+
+        if brand not in brand_list:
+            # Return if the brand is invalid for speed
+            return render_template(
+                "search.html",
+                scores=None,
+                brands=brand_list,
+                most_used=[],
+            )
 
         # Create a Scores object
         scores = Scores(brand)
+    
 
         # Pass scores on
         return render_template(
             "search.html",
             selected_brand=brand,
             scores=scores,
-            brands=brand_list
+            brands=brand_list,
         )
     
     # GET method
@@ -96,6 +109,7 @@ def compare():
     if brand1:
         scores1 = Scores(brand1)
 
+
     brand2 = None
     scores2 = None
 
@@ -128,7 +142,8 @@ def find_brands():
     #push button
 
     qualified_brands = []
-    all_materials=get_all_materials()
+    all_materials = get_all_materials()
+    error_message = None
 
     if request.method == "POST":
         selected_synthetic = request.form.get("synthetic percentage")
@@ -145,6 +160,8 @@ def find_brands():
             rating_ok = True
             most_used_ok = True
 
+            first_material = scores.most_used[0][0]
+
             # Gebruik truth values om te kieken
             if selected_synthetic:
                 try:
@@ -154,26 +171,35 @@ def find_brands():
             
             if selected_mixed:
                 try:
-                    mixed_ok = round(scores.subscore_mixed) <= int(selected_mixed)
+                    mixed_ok = scores.subscore_mixed <= int(selected_mixed)
                 except:
                     mixed_ok = False
 
             if selected_rating:
                 rating_ok = (scores.rating == selected_rating)
 
+            # Check the first most used material
             if selected_most_used:
-                most_used_ok = (scores.most_used == selected_most_used)
+                if selected_most_used.lower() not in all_materials:
+                    error_message = "Please insert a valid material"
+                    most_used_ok = False
+                else:
+                    most_used_ok = (first_material.lower() == selected_most_used.lower())
 
             # Add brand if all conditions met
             if synthetic_ok and mixed_ok and rating_ok and most_used_ok:
                 qualified_brands.append(brand)
 
         return render_template(
-        "find.html",
-        brands=qualified_brands,
-        all_materials=all_materials
+            "find.html",
+            brands=qualified_brands,
+            all_materials=all_materials,
+            error_message=error_message,
+            selected_synthetic=selected_synthetic,
+            selected_mixed=selected_mixed,
+            selected_rating=selected_rating,
+            selected_most_used=selected_most_used,
         )
-        # en dan voor ieder merk een link naar search met die input als ik tijd heb
 
     # GET request
     return render_template(

@@ -1,5 +1,8 @@
 {% extends "layout.html" %}
 
+{% block title %}Compare{% endblock %}
+{% block header_title %}CHECK BRANDS{% endblock %}
+
 {% block content %}
   <h2>Compare Brands</h2>
   <form action="/compare" method="post">
@@ -32,16 +35,26 @@
         <p>{{ scores1.rating }}</p>
         <p>Average of {{ scores1.subscore_synthetic }}% synthetic fibres</p>
         <p>Average of {{ scores1.subscore_mixed }} synthetic materials per item</p>
-        <p>top 3 materials used: {{ scores1.most_used }} synthetic materials mixed in to the item</p>
+        <p>Top 3 materials used:</p>
+        <ul>
+          {% for material, percent in scores1.most_used %}
+            <li>{{ material }}: {{ percent }}%</li>
+          {% endfor %}
+        </ul>
     {% endif %}
 
     {% if scores2 %}
-        <h3>Sustainability Score for {{ brand2 }}</h3>
+        <h2>Sustainability Score for {{ brand2 }}</h2>
         <p>{{ scores2.score }} / 10</p>
         <p>{{ scores1.rating }}</p>
         <p>Average of {{ scores2.subscore_synthetic }}% synthetic fibres</p>
         <p>Average of {{ scores2.subscore_mixed }} synthetic materials per item</p>
-        <p>top 3 materials used: {{ scores2.most_used }} synthetic materials mixed in to the item</p>
+        <p>Top 3 materials used:</p>
+        <ul>
+          {% for material, percent in scores2.most_used %}
+            <li>{{ material }}: {{ percent }}%</li>
+          {% endfor %}
+        </ul>
     {% endif %}
 
 {% endblock %}

@@ -1,13 +1,40 @@
 {% extends "layout.html" %}
 
 {% block title %}Home{% endblock %}
+{% block header_title %}HOME{% endblock %}
+
+
+{% block body_class %}hero-background{% endblock %}
 
 {% block content %}
-    <h2>Welcome to Awear!
-    </h2>
-    <form action="/search" method="post">
-        <input name="brand" placeholder="Check a brand" required>
-        <button type="submit">Search</button>
-        <p> The most sustainable outfit is being naked!</p>
-    </form>
+
+    <div class="container">
+        <section class="half search">
+            <form action="/search" method="post">
+                <img src="static/AWEAR.svg">
+                <input name="brand" list="brand-options" placeholder="Insert a brand" required>
+                <datalist id="brand-options">
+                    {% for brand in brand_list %}
+                        <option value="{{ brand }}">
+                    {% endfor %}
+                </datalist>
+                <button type="submit">Check</button>
+            </form>
+        </section>
+        
+
+
+        <section class="half buttons">
+            <a href="/search" class="pill-button">check brands
+                <img src="/static/arrow.png" class="arrow">
+            </a>
+            <a href="/find" class="pill-button">find a brand
+                <img src="/static/arrow.png" class="arrow">
+            </a>
+            <a href="/about" class="pill-button">about
+                <img src="/static/arrow.png" class="arrow">
+            </a>
+            <p class="advice"> The most sustainable outfit is being naked!</p>
+        </section>
+    </div>
 {% endblock %}

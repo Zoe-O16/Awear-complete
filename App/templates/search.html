@@ -1,31 +1,41 @@
 {% extends "layout.html" %}
 
+{% block title %}Search{% endblock %}
+{% block header_title %}CHECK BRANDS{% endblock %}
+
 {% block content %}
-  <h2>Search</h2>
-  <form action="/search" method="post">
-    <label for="brand">Select a brand:</label>
-    <select name="brand" id="brand" required>
-      {% for brand in brands %}
-        <option value="{{ brand }}">{{ brand }}</option>
-      {% endfor %}
-    </select>
-    <button type="submit">Check</button>
-  </form>
-
-  {% if scores is not none %}
-    <h3>Sustainability Score for {{ selected_brand }}</h3>
-    <p>{{ scores.score }} / 10</p>
-    <p>{{ scores.rating }}</p>
-    <p>average of {{ scores.subscore_synthetic }} % overall synthetic fibres</p>
-    <p>average of {{ scores.subscore_mixed }} synthetic materials mixed in to the item</p>
-    <p>top 3 materials used: {{ scores.most_used }} synthetic materials mixed in to the item</p>
-
-    <form action="/compare" method="get">
-      <input type="hidden" name="brand1" value="{{ selected_brand }}">
-      <button type="submit">Compare another brand</button>
+  <div class="searching">
+    <form action="/search" method="post">
+      <label for="brand">Select a brand:</label>
+      <input name="brand" id="brand" list="brand-options" placeholder="Insert a brand" required>
+      <datalist id="brand-options">
+        {% for brand in brands %}
+          <option value="{{ brand }}">
+        {% endfor %}
+      </datalist>
+      <button type="submit">Check</button>
     </form>
 
-  {% else %}
-    <h3>Please select a brand</h3>
-  {% endif %}
+    {% if selected_brand in brands %}
+      <h2>Sustainability Score for {{ selected_brand }}</h2>
+      <p>{{ scores.score }} / 10</p>
+      <p>{{ scores.rating }}</p>
+      <p>average of {{ scores.subscore_synthetic }} % overall synthetic fibres</p>
+      <p>average of {{ scores.subscore_mixed }} synthetic materials mixed in to the item</p>
+      <p>Top 3 materials used:</p>
+        <ul>
+          {% for material, percent in scores.most_used %}
+            <li>{{ material }}: {{ percent }}%</li>
+          {% endfor %}
+        </ul>
+
+      <form action="/compare" method="get">
+        <input type="hidden" name="brand1" value="{{ selected_brand }}">
+        <button type="submit">Compare another brand</button>
+      </form>
+
+    {% else %}
+      <h3>Please select a valid brand</h3>
+    {% endif %}
+  </div>
 {% endblock %}

@@ -147,6 +147,6 @@ def get_all_materials():
     material_names = set()
 
     for material in material_objects:
-        material_names.add(material.material_name)
+        material_names.add(material.material_name.lower())
 
     return material_names

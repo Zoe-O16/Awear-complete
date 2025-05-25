@@ -1,1 +1,55 @@
-#about page
+{% extends "layout.html" %}
+
+{% block title %}About{% endblock %}
+{% block header_title %}ABOUT{% endblock %}
+
+{% block content %}
+
+    <div class="about">
+        <h2>The Goal</h2>
+        <p>
+            When we talk about fast fashion, we usually focus on how quickly brands churn out new styles—from sketchpad to store shelf in a matter of weeks. 
+            But rarely do we stop to consider what happens after the clothes enter our closets. The truth is, the average clothing item is worn just seven times before it's discarded. Seven 
+        </p>
+        <p>
+            This isn’t just a problem of overproduction—it’s a problem of underuse. We’re trained to see value in quantity and trendiness rather than quality and longevity. But if we want to make a real impact, we need to shift the conversation. 
+            It’s not only about how fast fashion is made; it’s about how long it lasts, how often it’s worn, and how easily it can be recycled when it's no longer wanted.
+        </p>
+        <p>
+            At Awear, we believe that sustainability starts with smart materials. That’s why we evaluate brands not just by how they produce, but by what they produce. 
+            Our scoring system prioritizes durability, recyclability, and material responsibility, so you can shop with a clearer conscience—and a longer-lasting wardrobe.
+        </p>
+
+        <h2>How it works</h2>
+        <p>
+            Awear aims to give insights into brand's use of materials by providing you with several scores:
+        </p>
+        <ul>
+            <li>The overall score: this score between 0 and 10 lets you know what we think of the brand, </li>
+            <li>The synthetic score: this score calculates what percentage of all clothing items is synthetic</li>
+            <li>The mixed fabrics score: this score lets you know how many synthetics are mixed into the items, on average</li>
+            <li>The top 3 most used materials: this lets you know which materials are used most by the brand</li>
+        </ul>
+
+        <h2>Alternatives</h2>
+        <p>
+            The most sustainable clothes are the clothes you already have! But if you're still looking to shop, we recommend the following:
+        </p>
+        <ul>
+            <li><a href="https://www.vinted.nl" target="_blank" rel="noopener">Vinted</a></li>
+            <li><a href="https://www.vestiairecollective.com" target="_blank" rel="noopener">Vestiaire</a></li>
+            <li><a href="https://www.renttherunway.com/?srsltid=AfmBOopnKbheX-iOnMEKrrUK3NWerSva73jPoTW-oFK3i9sw2Dio41Ut" target="_blank" rel="noopener">Rent the Runway</a></li>
+        </ul>
+
+        <h2>Other resources</h2>
+        <p>
+            Use these other sites to find out more about your favourite brands and materials:
+        </p>
+        <ul>
+            <li><a href="https://textileexchange.org/materials/" target="_blank" rel="noopener">Textile Exchange</a></li>
+            <li><a href="https://goodonyou.eco" target="_blank" rel="noopener">Good on You</a></li>
+            <li><a href="https://www.compareethics.com" target="_blank" rel="noopener">Compare Ethics</a></li>
+        </ul>
+    </div>
+
+{% endblock %}

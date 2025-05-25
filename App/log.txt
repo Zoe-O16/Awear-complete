@@ -195,13 +195,12 @@ to do:
 - Score class aanmaken -->done
 - Find logica laten kloppend -->done
 - Compare.html afmaken --> done
-- find.html maken 
+- find.html maken --> done
 - search.html updaten met alle variabelen --> done
 en dan is het in principe klaar :O
 
 daarna:
 - tekst toevoegen bij about.html (ga ik samenvoegen met resources maar bestond toch nog niet)
-
 - stylings
 - alle juiste inlever files maken
 - video opnemen
@@ -211,3 +210,20 @@ https://www.geeksforgeeks.org/python-sort-python-dictionaries-by-key-or-value/
 
 progress donut charts
 https://codepen.io/peavy/pen/NzYVjw
+
+24/05/2025
+
+https://fonts.google.com/selection/embed
+
+
+to do:
+- CSS basic
+- VIsualisatie toevoegen
+- ABout.html schrijven
+
+25/05/2025
+
+Heel veel stylings gedaan
+
+Beetje logica van find gefixt
+Datalist search gemaakt
