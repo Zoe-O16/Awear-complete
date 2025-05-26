@@ -10,16 +10,16 @@
 
     <div class="container">
         <section class="half search">
-            <form action="/search" method="post">
-                <img src="static/AWEAR.svg">
-                <input name="brand" list="brand-options" placeholder="Insert a brand" required>
-                <datalist id="brand-options">
-                    {% for brand in brand_list %}
-                        <option value="{{ brand }}">
-                    {% endfor %}
-                </datalist>
-                <button type="submit">Check</button>
-            </form>
+                <form action="/search" method="post">
+                    <img src="static/AWEAR.svg">
+                    <input name="brand" list="brand-options" placeholder="Check the recyclability of a brand" required>
+                    <datalist id="brand-options">
+                        {% for brand in brand_list %}
+                            <option value="{{ brand }}">
+                        {% endfor %}
+                    </datalist>
+                    <button type="submit">Check</button>
+                </form>
         </section>
         
 

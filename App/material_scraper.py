@@ -38,7 +38,6 @@ def find_item_webid(driver, website):
                 term = pair.find_element(By.XPATH, ".//dt").text.strip()
                 value = pair.find_element(By.XPATH, ".//dd").text.strip()
                 if "Artikelnummer" in term:
-                    print("Artikelnummer found:", value)
                     return value
             except Exception as inner_e:
                 print("Skipping one pair due to error:", inner_e)

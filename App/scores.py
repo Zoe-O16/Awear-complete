@@ -3,13 +3,11 @@ from sqlalchemy import func
 
 NATURAL_FIBERS = {"katoen", "linnen", "wol", "zijde"}
 
-# zorg ervoor dat ie met .2 digits returned
-
 def get_overall_score(brand_name):
     """
     Queries the database and calculates a score based on material usage
     """
-    synthetic_score = get_synthetic_score(brand_name) / 10
+    synthetic_score = (100 - get_synthetic_score(brand_name)) / 10
     mixed_score = get_mixed_material_score(brand_name)
 
     # Can't be recycled after having a blend of 2 synthetic materials or more, continuous score
@@ -21,16 +19,18 @@ def get_overall_score(brand_name):
     return overall
 
 def rate_overall_score(score):
-    ratings = ["poor", "underwhelming", "good", "great"]    
+    ratings = ["very poor", "poor", "moderate", "good", "excellent"]
 
-    if score < 2.5:
+    if score < 2:
         rating = ratings[0]
-    elif 2.5 <= score <= 5:
+    elif 2 <= score < 4:
         rating = ratings[1]
-    elif 5 < score <= 7.5:
+    elif 4 <= score < 6:
         rating = ratings[2]
-    elif 7.5 < score <= 10:
+    elif 6 <= score < 8:
         rating = ratings[3]
+    elif 8 <= score <= 10:
+        rating = ratings[4]
     else:
         rating = "unknown"
 
@@ -39,9 +39,7 @@ def rate_overall_score(score):
 
 def get_synthetic_score(brand_name):
     """
-    Checks the percental use of synthetics over non-synthetics of a brand
-    If an item contains more than 100% it should be divided (eg. 200% should be divided in 2, 300% in 3 etc)
-    should return a percentage
+    Checks the percental use of synthetics over all items of a brand
     """
 
     brand = Brand.query.filter_by(brand_name=brand_name).first()
@@ -70,7 +68,7 @@ def get_synthetic_score(brand_name):
         return 0.0
 
     # Calculate ratio
-    synthetic_ratio = total_synthetic / total_materials
+    synthetic_ratio = (total_synthetic / total_materials) * 100
 
     return round(synthetic_ratio, 2)
 

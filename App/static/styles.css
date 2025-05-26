@@ -15,6 +15,9 @@ body {
     padding: 0;
     background-repeat: no-repeat;
 }
+.hero-bakcground img {
+    size: 50% auto;
+}
 
 header {
     display: flex;
@@ -39,7 +42,7 @@ header h1{
     vertical-align: middle;
     color: #4C7958;
     font-family: "Montserrat", sans-serif;
-    font-size: 70px;
+    font-size: 60px;
     font-weight: 300;
 }
 
@@ -92,7 +95,7 @@ main h1,  h2, h3, h4{
     height: 100vh;
     padding: 0;
     margin-top: 0;
-    max-height: 300px;
+    max-height: 200px;
 }
 
 .half {
@@ -206,7 +209,7 @@ form button:hover {
     color: #FADDE9;
 }
     
-form select {
+form select, form input {
     padding: 12px 16px;
     width: 100%;
     border: 2px solid #386749;
@@ -218,6 +221,7 @@ form select {
     transition: border-color 0.3s ease;
     appearance: none;
 }
+
 
 form select:focus {
     border-color: #679272;
@@ -248,6 +252,7 @@ form select:focus {
 .searching {
     max-width: 40%;
     padding-left: 100px;
+    padding-bottom: 80px;
 }
 
 .searching form, .find form {
@@ -257,15 +262,30 @@ form select:focus {
     max-width: 100%;
 }
 
-.searching form input, .find form input {
+.compare {
+    padding-left: 100px;
+    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.compare form {
+    margin: 0; /* remove centering */
+    max-width: 60%; /* keep width */
+    align-items: flex-start; /* align inputs and labels to the left */
+}
+
+.searching form input {
     max-width: 60%
 }
 
-.searching h2, .find h2 {
+.searching h2, .find h2, .compare h2 {
     margin-top: 40px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    font-weight: 500;
 }
 
 .searching h3 {
@@ -276,25 +296,80 @@ form select:focus {
     color: #b74675;
 }
 
-.searching label {
+.searching label, .compare label {
     font-size: 24px;
 }
 
 .find {
     display: flex;
-    gap: 40px; /* space between find and results */
-    align-items: flex-start; /* align items at the top */
-    max-width: 60%;
+    gap: 40px;
+    align-items: flex-start;
+    max-width: 40%;
     padding-left: 100px;
 }
 
-find form, .results {
-    max-width: 40%;
+.find form {
+    max-width: 600px;
+    width: 100%;
 }
 
+.find form select {
+    max-width: 40%
+}
+
+.find form input {
+    max-width: 70%
+}
+
+
 .results {
-    margin-top: 40px;
     display: flex;
-    flex-direction: column;
-    align-items: flex-end;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 60%;
+}
+
+.compare .results {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    flex-wrap: wrap; 
+}
+
+.result-column {
+    flex: 1 1 45%;
+    box-sizing: border-box;
+}
+
+.find form button {
+    background-color: #679272;
+    color:#FADDE9;
+}
+
+.find form button:hover {
+    background-color:#FADDE9;
+    color:#b74675;
+}
+
+.find a {
+    color:#4C7958;
+    text-decoration: none;
+}
+
+.find a:hover {
+    color:#b74675;
+    text-decoration: none;
+}
+
+.find .results {
+    max-width: 100%;
+    margin-top: none;
+}
+
+.find h2 {
+    margin-top: none;
 }

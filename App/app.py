@@ -146,13 +146,22 @@ def find_brands():
     error_message = None
 
     if request.method == "POST":
-        selected_synthetic = request.form.get("synthetic percentage")
-        selected_mixed = request.form.get("average materials per item")
+        selected_synthetic = request.form.get("synthetic_percentage")
+        selected_mixed = request.form.get("average_materials_per_item")
         selected_rating = request.form.get("rating")
-        selected_most_used = request.form.get("most used material")
+        selected_most_used = request.form.get("most_used_material")
+
+        print("Form Data:")
+        print("synthetic:", selected_synthetic)
+        print("mixed:", selected_mixed)
+        print("rating:", selected_rating)
+        print("most used:", selected_most_used)
     
         for brand in brand_list:
             scores = Scores(brand)
+
+            print("Checking brand:", brand)
+            print("Scores:", scores.subscore_synthetic, scores.subscore_mixed, scores.rating, scores.most_used)
 
             # All are True in case nothing is filled in
             synthetic_ok = True
@@ -189,6 +198,7 @@ def find_brands():
             # Add brand if all conditions met
             if synthetic_ok and mixed_ok and rating_ok and most_used_ok:
                 qualified_brands.append(brand)
+            print("Conditions:", synthetic_ok, mixed_ok, rating_ok, most_used_ok)
 
         return render_template(
             "find.html",

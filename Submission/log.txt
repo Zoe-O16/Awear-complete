@@ -218,7 +218,7 @@ https://fonts.google.com/selection/embed
 
 to do:
 - CSS basic
-- VIsualisatie toevoegen
+- Visualisatie toevoegen
 - ABout.html schrijven
 
 25/05/2025
@@ -227,3 +227,6 @@ Heel veel stylings gedaan
 
 Beetje logica van find gefixt
 Datalist search gemaakt
+
+Styling is klaar
+Datavisualisatie laat ik achterwege want echt geen tijd meer!

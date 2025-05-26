@@ -7,7 +7,7 @@
   <div class="searching">
     <form action="/search" method="post">
       <label for="brand">Select a brand:</label>
-      <input name="brand" id="brand" list="brand-options" placeholder="Insert a brand" required>
+      <input name="brand" id="brand" list="brand-options" placeholder="Check the recyclability of a brand" required>
       <datalist id="brand-options">
         {% for brand in brands %}
           <option value="{{ brand }}">

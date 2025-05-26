@@ -6,60 +6,55 @@
 {% block content %}
     <div class="find">
         <form action="/find" method="post">
-            <h2>Find Sustainable Brands</h2>
-            <div>
+            <h2>Find Brands based on Recyclability</h2>
             <label for="synthetic_percentage">Max synthetic percentage:</label>
-            <select name="synthetic_percentage" id="synthetic_percentage">
+            <select name="synthetic_percentage" id="synthetic_p">
                 <option value="">Any</option>
                 {% for percentage in [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] %}
                     <option value="{{ percentage }}" {% if selected_synthetic and percentage == selected_synthetic|int %}selected{% endif %}>{{ percentage }}%</option>
                 {% endfor %}
             </select>
-            </div>
-
-            <div>
+            
             <label for="average_materials_per_item">Max avg. materials per item:</label>
-            <select name="average_materials_per_item" id="average_materials_per_item">
+            <select name="average_materials_per_item" id="average_materials">
                 <option value="">Any</option>
                 {% for avg in [0, 1, 2, 3, 4] %}
                     <option value="{{ avg }}" {% if selected_mixed and avg == selected_mixed|int %}selected{% endif %}>{{ avg }}</option>
                 {% endfor %}
             </select>
-            </div>
+            
+            <label for="rating">Rating:</label>
+            <select name="rating" id="rat">
+                <option value="">Any</option>
+                <option value="very poor">very poor</option>
+                <option value="poor">poor</option>
+                <option value="moderate">moderate</option>
+                <option value="good">good</option>
+                <option value="excellent">excellent</option>
+            </select>
+            
 
-            <div>
-                <label for="rating">Rating:</label>
-                    <select name="rating" id="rating">
-                        <option value="">Any</option>
-                        <option value="poor">poor</option>
-                        <option value="underwhelming">underwhelming</option>
-                        <option value="good">good</option>
-                        <option value="great">great</option>
-                    </select>
-            </div>
-
-            <div>
-                <label for="most_used_material">Most Used Material:</label>
-                <input type="text" name="most_used_material" id="most_used_material" value="{{ selected_most_used or '' }}">
-                {% if error_message %}
-                <p class="error">{{ error_message }}</p>
-                {% endif %}
-            </div>
-
-        
-
+            <label for="most_used_material">Most Used Material:</label>
+            <input type="text" name="most_used_material" id="most_used_material" value="{{ selected_most_used or '' }}">
+            {% if error_message %}
+            <p class="error">{{ error_message }}</p>
+            {% endif %}
+            
             <button type="submit">Find Brands</button>
         </form>
 
-            
         {% if brands %}
             <div class="results">
-                <h3>Qualified Brands:</h3>
+                <h2>Qualified Brands:</h2>
                 <ul>
                     {% for brand in brands %}
                     <li><a href="/search?brand={{ brand }}">{{ brand }}</a></li>
                     {% endfor %}
                 </ul>
+            </div>
+        {% else %}
+            <div class="results">
+                <p>No brands found</p>
             </div>
         {% endif %}
     </div>

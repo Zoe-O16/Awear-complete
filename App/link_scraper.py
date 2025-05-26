@@ -8,7 +8,6 @@ from selenium.webdriver.support.ui import WebDriverWait
 from material_scraper import *
 from selenium.webdriver.common.action_chains import ActionChains
 from time import sleep
-import csv
 from helpers import *
 
 
