@@ -206,7 +206,7 @@ Libraries:
 - **[time](https://docs.python.org/3/library/time.html)** – Python standard library module used to control scraping intervals and delays
 
 Non-coding resources:
-- **[Zalando](https://www.zalando.com/)** – Source of data (web scraping target)
+- **[Zalando](https://www.zalando.com/)** – Source of data (web scraping target), Copyright of Zalando and associated brands 2025
 - **[Unsplash](https://unsplash.com/)** – Source of background shopping cart image
     - *"Photo by [Victoria Aleksandrova](https://unsplash.com/@vicaleksa)*
 - **[Canva](https://www.canva.com/)** – Design tool used to create custom logo visuals
