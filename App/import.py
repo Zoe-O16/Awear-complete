@@ -61,8 +61,6 @@ def main():
 
 
             # Check if item_material row exists or add it
-            #   Gebruik cast om het percentage ongeveer te vergelijken ivm flaoting point precision
-            #   Gebruik filter ipv filter_by voor niet geheel equivalente vergelijkingen
             item_material = ItemMaterial.query.filter(
                 and_(
                     ItemMaterial.item_id == item.item_id,
