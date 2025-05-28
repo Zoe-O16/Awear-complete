@@ -127,7 +127,7 @@ In `Project/App`:
     If the database has been created already:
 
     ```bash
-    export DATABASE_URL="postgresql://localhost/books"
+    export DATABASE_URL="postgresql://localhost/brands"
     ```
 
     Otherwise:
