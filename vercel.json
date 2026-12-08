@@ -3,6 +3,5 @@
     "api/index.py": {
       "includeFiles": "{App/awear.db,App/*.py,App/templates/**,App/static/**,original/**,site/**,README.md}"
     }
-  },
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
+  }
 }
