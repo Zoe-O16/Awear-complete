@@ -424,7 +424,7 @@ form select:focus {
 .breakdown, .most-used { border-top: 1px solid var(--sand); margin-top: 24px; padding-top: 6px; }
 .breakdown h3, .most-used h3 { font-weight: 500; }
 .pie-wrap { display: flex; align-items: center; gap: 36px; flex-wrap: wrap; }
-.pie { width: 170px; height: 170px; }
+.pie { width: 180px; height: 180px; flex-shrink: 0; overflow: visible; }
 .slice { fill: none; stroke-width: 6; transition: stroke-width .2s, opacity .2s; cursor: pointer; }
 .hovering .slice:not(.on) { opacity: .35; }
 .slice.on { stroke-width: 7.5; }
