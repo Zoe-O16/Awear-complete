@@ -111,6 +111,12 @@ def tutorial():
     return render_template("tutorial.html", content=html)
 
 
+@site.errorhandler(404)
+def not_found(e):
+    from flask import request
+    return f"Page not found: {request.environ.get('SCRIPT_NAME','')}{request.path}", 404
+
+
 def add_trailing_slash(wsgi_app):
     """/app and /original without a slash would break relative links"""
 
