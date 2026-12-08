@@ -6,6 +6,7 @@ import re
 from link_scraper import *
 from helpers import *
 from time import sleep
+from selenium.common.exceptions import TimeoutException, NoSuchElementException
 
 
 def find_item_name(driver, website):
@@ -15,92 +16,71 @@ def find_item_name(driver, website):
     print(item_name)
     return item_name
 
-def find_item_webid(driver, website):
+def get_accordion_pairs(driver, testid):
+    """
+    Returns (term, value) pairs from one of the product page's accordion sections.
+    Reads textContent, so the section does not need to be opened (clicked) first
+    and no generated CSS class names are needed.
+    """
     try:
-        WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]"))
+        section = WebDriverWait(driver, 10).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, f"div[data-testid='{testid}']"))
         )
-        sections = driver.find_elements(By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]")
-        sections[0].click()  # Open the "about this product" section
-        print("About section found", sections[1])
-    except Exception as e:
-        print("Error opening the section:", e)
-        return
-    
-    try:
-        sleep(1)
-        # Get all term/definition pairs
-        article_section = driver.find_element(By.CSS_SELECTOR, "div[data-testid='pdp-accordion-details']")
-        pairs = article_section.find_elements(By.CSS_SELECTOR, ".qMOFyE")
+    except TimeoutException:
+        print(f"Section {testid} not found")
+        return []
 
-        for pair in pairs:
-            try:
-                term = pair.find_element(By.XPATH, ".//dt").text.strip()
-                value = pair.find_element(By.XPATH, ".//dd").text.strip()
-                if "Artikelnummer" in term:
-                    return value
-            except Exception as inner_e:
-                print("Skipping one pair due to error:", inner_e)
-                continue
+    pairs = []
+    for row in section.find_elements(By.CSS_SELECTOR, "dl > div"):
+        try:
+            term = row.find_element(By.TAG_NAME, "dt").get_attribute("textContent").strip().lower()
+            value = row.find_element(By.TAG_NAME, "dd").get_attribute("textContent").strip()
+            pairs.append((term, value))
+        except NoSuchElementException:
+            continue
+    return pairs
 
-        return "0"
 
-    except:
-        return "0"
+def find_item_webid(driver, website):
+    """
+    Finds the Zalando article number in the "about this product" section
+    """
+    for term, value in get_accordion_pairs(driver, "pdp-accordion-details"):
+        if "artikelnummer" in term:
+            return value
+    return "0"
+
 
 def find_materials(driver, website):
     """
-    Functie die navigeert van brand overview page naar brand page naar individuele items, en daar de materialen van scraped
+    Scrapes the materials from the "material & care" section of a product page.
+    Returns a list of (material, percentage, term) tuples
+        terms indicate things like "materiaal buitenlaag:" and "voering:"
     """
-
-    try:
-        WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]"))
-        )
-        material_section = driver.find_element(By.XPATH, "//h2//button[contains(@aria-expanded, 'false')]")
-        material_section.click()  # Open the material & care section
-    except Exception as e:
-        print("Error opening the material section:", e)
-        return
-
-
-    # Find the elements
     materials_found = []
-    material_elements = driver.find_elements(By.CSS_SELECTOR, "div[data-testid=pdp-accordion-material_care] .qMOFyE")
 
-    # Iterate over material values    
-    for element in material_elements:
-        try:
-            # Finds material terms and values
-                #   Terms indicate things like "materiaal buitenlaag" and "voering"
-                #   Values indicate the fabric type   
-            material_term = element.find_element(By.XPATH, ".//dt[contains(@role, 'term')]").text.strip().lower()
-            material_value = element.find_element(By.XPATH, ".//dd[contains(@role, 'definition')]")
-            print("materials found")
+    for material_term, material_string in get_accordion_pairs(driver, "pdp-accordion-material_care"):
+        # Only keep rows that describe material composition (skip washing instructions etc.)
+        if "%" not in material_string:
+            continue
 
-            # Get the string and split it
-            material_string = material_value.text.strip().lower()
-            materials_list = [mat.strip() for mat in material_string.split(',')]
-            print("material list found")
+        # Split the string, e.g. "80% katoen, 20% polyester"
+        materials_list = [mat.strip() for mat in material_string.lower().split(",")]
 
-            # Check all materials and match percentages. 
-            for mat in materials_list:
-                match = re.match(r'(\d+)%\s*(.+)', mat)
-                if match:
-                    percentage = float(match.group(1))
-                    material = match.group(2).strip()
+        # Check all materials and match percentages
+        for mat in materials_list:
+            match = re.match(r"(\d+(?:[.,]\d+)?)%\s*(.+)", mat)
+            if match:
+                percentage = float(match.group(1).replace(",", "."))
+                material = match.group(2).strip()
+            else:
+                # In case there's no percentage data
+                percentage = None
+                material = mat.strip()
 
-                else:
-                    # In case there's no percentage data
-                    percentage = None  # or 0.0 if preferred
-                    material = mat.strip()
-                
-                materials_found.append((material, percentage, material_term))
-                print(materials_found)
-        except:
-            print("Error extracting materials")
-    # sla dit ook apart op
+            materials_found.append((material, percentage, material_term))
 
+    print(materials_found)
     return materials_found
 
 def open_brand_links(brand, driver):
