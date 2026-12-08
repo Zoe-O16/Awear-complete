@@ -14,6 +14,10 @@ h1 { font-family:"Montserrat",sans-serif; font-weight:300; font-size:56px; lette
 .card p { margin:0 0 20px; flex:1; }
 .pill { align-self:flex-start; background:var(--green); color:var(--pink); text-decoration:none; border-radius:999px; padding:10px 22px; font-weight:600; transition:background-color .3s; }
 .pill:hover { background:var(--berry); }
+.github { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:20px; padding:22px 28px; border:1px solid var(--sand); border-radius:20px; background:#fff8; }
+.github p { margin:0; }
+.pill.outline { background:transparent; color:var(--green); border:1.5px solid var(--green); }
+.pill.outline:hover { background:var(--green); color:var(--pink); }
 .card .more { font-size:14px; margin-top:14px; }
 .preview { margin-top:48px; border-radius:20px; overflow:hidden; border:1px solid var(--sand); }
 .preview img { width:100%; display:block; }
