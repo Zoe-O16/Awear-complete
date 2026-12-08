@@ -2,7 +2,7 @@
 
 Awear is a small Flask web app that scores fashion brands on how many synthetic materials they use. The data comes from a Selenium scraper that collects product material compositions from an e-commerce website.
 
-It was built as a bachelor programming project (2025) and is kept runnable so it can be used as a teaching example. The original project write-up is in [`Submission/README.md`](https://github.com/Zoe-O16/Awear-complete/blob/main/Submission/README.md).
+It was originally made for the programming project course (2025) and is kept runnable so it can be used as a teaching example. The original project write-up is in [`Submission/README.md`](https://github.com/Zoe-O16/Awear-complete/blob/main/Submission/README.md).
 
 Live site: https://awear.vercel.app
 
