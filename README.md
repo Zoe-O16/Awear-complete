@@ -16,7 +16,14 @@ pip install -r requirements.txt
 flask run
 ```
 
-Open http://127.0.0.1:5000 and try a brand such as `nike` or `patagonia`.
+Open http://127.0.0.1:5000 and try a brand such as `nike` or `patagonia`. On a Mac, port 5000 is sometimes taken by AirPlay. If so, use `flask run --port 5050`.
+
+To run the whole website (landing page, original version, improved version and this tutorial), run this from the repository root:
+
+```bash
+pip install -r requirements.txt
+PORT=5050 python api/index.py
+```
 
 ## How the project fits together
 
