@@ -8,7 +8,7 @@ body {
 }
 
 .hero-background {
-    background-image: url('/static/cart.jpg');
+    background-image: url('cart.jpg');
     background-size: 50% auto;
     background-position: left top;
     margin: 0;

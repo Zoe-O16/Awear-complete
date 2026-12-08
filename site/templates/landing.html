@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<header>
+  <img src="{{ url_for('static', filename='round_logo.png') }}" alt="Awear logo">
+  <h1>AWEAR</h1>
+</header>
+
+<p class="lead">Awear scores fashion brands on how many synthetic materials they use, based on product data scraped from Zalando. It started as a bachelor programming project in 2025 and is now kept as a teaching example.</p>
+
+<div class="cards">
+  <section class="card">
+    <span class="tag">2025</span>
+    <h2>Original version</h2>
+    <p>The app exactly as it was handed in, with the original code and data.</p>
+    <a class="pill" href="/original/">Visit the original</a>
+  </section>
+
+  <section class="card">
+    <span class="tag">Now</span>
+    <h2>Improved version</h2>
+    <p>The same app with bug fixes, a bundled database and a scraper that works with Zalando's current pages.</p>
+    <a class="pill" href="/app/">Visit the improved app</a>
+  </section>
+
+  <section class="card">
+    <span class="tag">Do it yourself</span>
+    <h2>Scraper tutorial</h2>
+    <p>Run the app on your own computer and scrape new brands, step by step, from installing it to loading your own data.</p>
+    <a class="pill" href="/tutorial">Read the tutorial</a>
+  </section>
+</div>
+
+<div class="preview"><img src="{{ url_for('static', filename='preview.png') }}" alt="Screenshot of the Awear home page"></div>
+
+<footer>Made by Zoë Oggel. Product data © Zalando and the respective brands, used for educational purposes.</footer>
+{% endblock %}

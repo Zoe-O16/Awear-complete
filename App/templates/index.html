@@ -10,8 +10,8 @@
 
     <div class="container">
         <section class="half search">
-                <form action="/search" method="post">
-                    <img src="static/AWEAR.svg">
+                <form action="{{ url_for('search') }}" method="post">
+                    <img src="{{ url_for('static', filename='AWEAR.svg') }}">
                     <input name="brand" list="brand-options" placeholder="Check the recyclability of a brand" required>
                     <datalist id="brand-options">
                         {% for brand in brand_list %}
@@ -25,14 +25,14 @@
 
 
         <section class="half buttons">
-            <a href="/search" class="pill-button">check brands
-                <img src="/static/arrow.png" class="arrow">
+            <a href="{{ url_for('search') }}" class="pill-button">check brands
+                <img src="{{ url_for('static', filename='arrow.png') }}" class="arrow">
             </a>
-            <a href="/find" class="pill-button">find a brand
-                <img src="/static/arrow.png" class="arrow">
+            <a href="{{ url_for('find_brands') }}" class="pill-button">find a brand
+                <img src="{{ url_for('static', filename='arrow.png') }}" class="arrow">
             </a>
-            <a href="/about" class="pill-button">about
-                <img src="/static/arrow.png" class="arrow">
+            <a href="{{ url_for('about') }}" class="pill-button">about
+                <img src="{{ url_for('static', filename='arrow.png') }}" class="arrow">
             </a>
             <p class="advice"> The most sustainable outfit is being naked!</p>
         </section>

@@ -5,7 +5,7 @@
 
 {% block content %}
     <div class="find">
-        <form action="/find" method="post">
+        <form action="{{ url_for('find_brands') }}" method="post">
             <h2>Find Brands based on Recyclability</h2>
             <label for="synthetic_percentage">Max synthetic percentage:</label>
             <select name="synthetic_percentage" id="synthetic_p">
@@ -48,7 +48,7 @@
                 <h2>Qualified Brands:</h2>
                 <ul>
                     {% for brand in brands %}
-                    <li><a href="/search?brand={{ brand }}">{{ brand }}</a></li>
+                    <li><a href="{{ url_for('search', brand=brand) }}">{{ brand }}</a></li>
                     {% endfor %}
                 </ul>
             </div>

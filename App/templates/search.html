@@ -5,7 +5,7 @@
 
 {% block content %}
   <div class="searching">
-    <form action="/search" method="post">
+    <form action="{{ url_for('search') }}" method="post">
       <label for="brand">Select a brand:</label>
       <input name="brand" id="brand" list="brand-options" placeholder="Check the recyclability of a brand" required>
       <datalist id="brand-options">
@@ -29,7 +29,7 @@
           {% endfor %}
         </ul>
 
-      <form action="/compare" method="get">
+      <form action="{{ url_for('compare') }}" method="get">
         <input type="hidden" name="brand1" value="{{ selected_brand }}">
         <button type="submit">Compare another brand</button>
       </form>

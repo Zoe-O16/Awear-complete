@@ -1,0 +1,6 @@
+Proposal/
+Submission/
+App/*.txt
+App/flask_session/
+**/.DS_Store
+**/__pycache__/

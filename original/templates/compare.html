@@ -1,0 +1,68 @@
+{% extends "layout.html" %}
+
+{% block title %}Compare{% endblock %}
+{% block header_title %}CHECK BRANDS{% endblock %}
+
+{% block content %}
+  <div class="compare">
+    <h2>Compare Brands</h2>
+    <form action="/compare" method="post">
+      <div>
+        <label for="brand1">Brand 1:</label>
+        <select name="brand1" id="brand1" required>
+          <option value="" disabled {% if not brand1 %}selected{% endif %}>Select brand 1</option>
+          {% for brand in brands %}
+            <option value="{{ brand }}" {% if brand == brand1 %}selected{% endif %}>{{ brand }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div>
+        <label for="brand2">Brand 2:</label>
+        <select name="brand2" id="brand2" required>
+          <option value="" disabled {% if not brand2 %}selected{% endif %}>Select brand 2</option>
+          {% for brand in brands %}
+            <option value="{{ brand }}" {% if brand == brand2 %}selected{% endif %}>{{ brand }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <button type="submit">Compare</button>
+    </form>
+
+    <div class="results">
+      {% if scores1 %}
+        <div class="result-column">
+          <h2>Sustainability Score for {{ brand1 }}</h2>
+          <p>{{ scores1.score }} / 10</p>
+          <p>{{ scores1.rating }}</p>
+          <p>Average of {{ scores1.subscore_synthetic }}% synthetic fibres</p>
+          <p>Average of {{ scores1.subscore_mixed }} synthetic materials mixed in to the item</p>
+          <p>Top 3 materials used:</p>
+          <ul>
+            {% for material, percent in scores1.most_used %}
+              <li>{{ material }}: {{ percent }}%</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      {% if scores2 %}
+        <div class="result-column">
+          <h2>Sustainability Score for {{ brand2 }}</h2>
+          <p>{{ scores2.score }} / 10</p>
+          <p>{{ scores2.rating }}</p>
+          <p>Average of {{ scores2.subscore_synthetic }}% synthetic fibres</p>
+          <p>Average of {{ scores2.subscore_mixed }} synthetic materials mixed in to the item</p>
+          <p>Top 3 materials used:</p>
+          <ul>
+            {% for material, percent in scores2.most_used %}
+              <li>{{ material }}: {{ percent }}%</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+
+{% endblock %}

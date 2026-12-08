@@ -1,0 +1,8 @@
+# Website (Vercel). For the scraper, see App/requirements.txt
+Flask>=3.0
+Flask-Session>=0.8
+Flask-SQLAlchemy>=3.1
+SQLAlchemy>=2.0
+Markdown>=3.5
+requests
+selenium>=4.20

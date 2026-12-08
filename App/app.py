@@ -1,12 +1,9 @@
 import os
 
 from flask import Flask, session, render_template, request, redirect, session, flash, url_for
-from flask_session import Session
 from sqlalchemy import create_engine, or_, func
 from sqlalchemy.orm import scoped_session, sessionmaker
 from models import db, Item, Brand, Material, ItemMaterial
-import requests
-from helpers import get_brands
 from models import *
 from scores import *
 
@@ -21,11 +18,11 @@ app.config["SQLALCHEMY_DATABASE_URI"] = DATABASE_URL
 app.config["SESSION_PERMANENT"] = False 
 db.init_app(app)
 
-# Configure session to use filesystem
-app.config["SESSION_PERMANENT"] = False
-app.config["SESSION_TYPE"] = "filesystem"
 
-Session(app)
+
+def get_brands():
+    """Brands that have data in the database (sorted)"""
+    return [b.brand_name for b in Brand.query.order_by(Brand.brand_name).all()]
 
 @app.route("/")
 def index():

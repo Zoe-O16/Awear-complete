@@ -1,0 +1,49 @@
+<!-- layout.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta name="viewport" content="initial-scale=1, width=device-width">
+
+        <link href="/static/favicon.ico" rel="icon">
+
+        <link href="/static/styles.css" rel="stylesheet">
+
+        <title>{% block title %}Awear{% endblock %}</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+
+
+<body class="{% block body_class %}{% endblock %}"></body>
+    <header>
+        <a href="/">
+            <img src="/static/round_logo.png" alt="Home" class="logo">
+        </a>
+        <h1>{% block header_title %}HOME{% endblock %}</h1>
+
+        {% if self.title() != 'Home' %}
+        <nav>
+            <a href="/">Home</a>
+            <a href="/search">Check brands</a>
+            <a href="/find">Find a brand</a>
+            <a href="/about">About</a>
+        </nav>
+        {% endif %}
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+</body>
+</html>

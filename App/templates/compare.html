@@ -6,7 +6,7 @@
 {% block content %}
   <div class="compare">
     <h2>Compare Brands</h2>
-    <form action="/compare" method="post">
+    <form action="{{ url_for('compare') }}" method="post">
       <div>
         <label for="brand1">Brand 1:</label>
         <select name="brand1" id="brand1" required>
