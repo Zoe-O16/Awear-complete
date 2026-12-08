@@ -13,11 +13,10 @@ from scores import *
 
 app = Flask(__name__)
 
-# Check for environment variable
-if not os.getenv("DATABASE_URL"):
-    raise RuntimeError("DATABASE_URL is not set")
+# Use DATABASE_URL if set (e.g. PostgreSQL), otherwise the bundled SQLite file
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///" + os.path.join(os.path.dirname(os.path.abspath(__file__)), "awear.db"))
 
-app.config["SQLALCHEMY_DATABASE_URI"] = os.getenv("DATABASE_URL")
+app.config["SQLALCHEMY_DATABASE_URI"] = DATABASE_URL
 # End session when browser is closed
 app.config["SESSION_PERMANENT"] = False 
 db.init_app(app)
@@ -88,6 +87,7 @@ def compare():
         brand2 = request.form.get("brand2")
 
         # Get all scores for brand 1 & 2
+        scores1 = scores2 = None
         if brand1:
             scores1 = Scores(brand1)
         if brand2:
@@ -106,6 +106,7 @@ def compare():
     # GET request - passes the first brand from search
     brand1 = request.args.get("brand1")
     print("brand1 received:", brand1)
+    scores1 = None
     if brand1:
         scores1 = Scores(brand1)
 
@@ -169,6 +170,9 @@ def find_brands():
             rating_ok = True
             most_used_ok = True
 
+            # Skip brands without data (e.g. listed in brands.txt but not scraped yet)
+            if not scores.most_used:
+                continue
             first_material = scores.most_used[0][0]
 
             # Gebruik truth values om te kieken

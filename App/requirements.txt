@@ -1,8 +1,7 @@
-Flask
-Flask-Session
-Flask-SQLAlchemy
-psycopg2-binary
-SQLAlchemy
-selenium
+Flask>=3.0
+Flask-Session>=0.8
+Flask-SQLAlchemy>=3.1
+SQLAlchemy>=2.0
+psycopg[binary]>=3.1
+selenium>=4.20
 requests
-time
