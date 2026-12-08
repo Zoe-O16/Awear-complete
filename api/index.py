@@ -78,12 +78,22 @@ class PrefixLinks:
             p = self.prefix.encode()
             for old in (b'="/', b"url('/"):
                 body = body.replace(old, old + p[1:] + b"/")
+            if content_type.startswith("text/html"):
+                body = body.replace(b"</html>", OVERVIEW_BUTTON + b"</html>", 1)
             headers = [(k, v) for k, v in headers if k.lower() != "content-length"]
             headers.append(("Content-Length", str(len(body))))
 
         start_response(captured["status"], headers)
         return [body]
 
+
+# Floating button back to the landing page (added outside the original code)
+OVERVIEW_BUTTON = (
+    b'<a href="/" style="position:fixed;right:20px;bottom:20px;z-index:50;background:#4C7958;'
+    b'color:#FADDE9;text-decoration:none;font-weight:600;font-size:14px;padding:10px 18px;'
+    b'border-radius:999px;box-shadow:0 6px 18px #2f3d3333;font-family:Quicksand,sans-serif">'
+    b'\xe2\x86\x90 Awear overview</a>'
+)
 
 original_app = PrefixLinks(original_flask_app, "/original")
 
