@@ -1,61 +1,61 @@
 {% extends "layout.html" %}
+{% from "_scorecard.html" import rating_class %}
 
 {% block title %}Find{% endblock %}
 {% block header_title %}FIND A BRAND{% endblock %}
 
 {% block content %}
-    <div class="find">
-        <form action="{{ url_for('find_brands') }}" method="post">
-            <h2>Find Brands based on Recyclability</h2>
-            <label for="synthetic_percentage">Max synthetic percentage:</label>
-            <select name="synthetic_percentage" id="synthetic_p">
-                <option value="">Any</option>
-                {% for percentage in [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] %}
-                    <option value="{{ percentage }}" {% if selected_synthetic and percentage == selected_synthetic|int %}selected{% endif %}>{{ percentage }}%</option>
-                {% endfor %}
-            </select>
-            
-            <label for="average_materials_per_item">Max avg. materials per item:</label>
-            <select name="average_materials_per_item" id="average_materials">
-                <option value="">Any</option>
-                {% for avg in [0, 1, 2, 3, 4] %}
-                    <option value="{{ avg }}" {% if selected_mixed and avg == selected_mixed|int %}selected{% endif %}>{{ avg }}</option>
-                {% endfor %}
-            </select>
-            
-            <label for="rating">Rating:</label>
-            <select name="rating" id="rat">
-                <option value="">Any</option>
-                <option value="very poor">very poor</option>
-                <option value="poor">poor</option>
-                <option value="moderate">moderate</option>
-                <option value="good">good</option>
-                <option value="excellent">excellent</option>
-            </select>
-            
+  <div class="page find-layout">
+    <form class="filters" action="{{ url_for('find_brands') }}" method="post">
+      <h2>Filters</h2>
+      <label for="synthetic_p">Max synthetic fabric</label>
+      <select name="synthetic_percentage" id="synthetic_p">
+        <option value="">Any</option>
+        {% for percentage in [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] %}
+          <option value="{{ percentage }}" {% if selected_synthetic and percentage == selected_synthetic|int %}selected{% endif %}>{{ percentage }}%</option>
+        {% endfor %}
+      </select>
 
-            <label for="most_used_material">Most Used Material:</label>
-            <input type="text" name="most_used_material" id="most_used_material" value="{{ selected_most_used or '' }}">
-            {% if error_message %}
-            <p class="error">{{ error_message }}</p>
-            {% endif %}
-            
-            <button type="submit">Find Brands</button>
-        </form>
+      <label for="average_materials">Max synthetics mixed into an item</label>
+      <select name="average_materials_per_item" id="average_materials">
+        <option value="">Any</option>
+        {% for avg in [0, 1, 2, 3, 4] %}
+          <option value="{{ avg }}" {% if selected_mixed and avg == selected_mixed|int %}selected{% endif %}>{{ avg }}</option>
+        {% endfor %}
+      </select>
 
-        {% if brands %}
-            <div class="results">
-                <h2>Qualified Brands:</h2>
-                <ul>
-                    {% for brand in brands %}
-                    <li><a href="{{ url_for('search', brand=brand) }}">{{ brand }}</a></li>
-                    {% endfor %}
-                </ul>
-            </div>
-        {% else %}
-            <div class="results">
-                <p>No brands found</p>
-            </div>
-        {% endif %}
-    </div>
+      <label for="rat">Rating</label>
+      <select name="rating" id="rat">
+        <option value="">Any</option>
+        {% for r in ["very poor", "poor", "moderate", "good", "excellent"] %}
+          <option value="{{ r }}" {% if r == selected_rating %}selected{% endif %}>{{ r }}</option>
+        {% endfor %}
+      </select>
+
+      <label for="most_used_material">Most used material</label>
+      <input type="text" name="most_used_material" id="most_used_material" list="material-options" placeholder="e.g. katoen" value="{{ selected_most_used or '' }}">
+      <datalist id="material-options">
+        {% for m in (all_materials or [])|sort %}<option value="{{ m }}">{% endfor %}
+      </datalist>
+      {% if error_message %}<p class="error">{{ error_message }}</p>{% endif %}
+
+      <button type="submit">Find brands</button>
+      {% if filtered %}<a class="reset" href="{{ url_for('find_brands') }}">Clear filters</a>{% endif %}
+    </form>
+
+    <section class="ranking">
+      <h2>{% if filtered %}{{ brands|length }} matching brand{{ "s" if brands|length != 1 }}{% else %}All brands, best first{% endif %}</h2>
+      {% for s in brands %}
+        <a class="rank-row {{ rating_class(s.rating) }}" href="{{ url_for('search', brand=s.brand) }}">
+          <span class="rank-name">{{ s.brand|replace("-", " ") }}</span>
+          <span class="rank-bar"><span class="rank-fill" style="--value: {{ (s.score * 10)|round(1) }}%"></span></span>
+          <span class="rank-score">{{ s.score }}</span>
+          <span class="rating-pill">{{ s.rating }}</span>
+          <span class="rank-meta">{{ s.subscore_synthetic|round|int }}% synthetic · mostly {{ s.most_used[0][0] if s.most_used else "?" }}</span>
+        </a>
+      {% else %}
+        <p class="notice">No brands match these filters. Try loosening one.</p>
+      {% endfor %}
+    </section>
+  </div>
 {% endblock %}

@@ -64,7 +64,11 @@ def search():
             brands=brand_list,
         )
     
-    # GET method
+    # GET method: /search?brand=nike shows that brand directly
+    brand = (request.args.get("brand") or "").lower()
+    if brand in brand_list:
+        return render_template("search.html", selected_brand=brand, scores=Scores(brand), brands=brand_list)
+
     return render_template(
     "search.html",
     scores=None,
@@ -198,12 +202,14 @@ def find_brands():
 
             # Add brand if all conditions met
             if synthetic_ok and mixed_ok and rating_ok and most_used_ok:
-                qualified_brands.append(brand)
+                qualified_brands.append(scores)
             print("Conditions:", synthetic_ok, mixed_ok, rating_ok, most_used_ok)
 
+        qualified_brands.sort(key=lambda sc: sc.score, reverse=True)
         return render_template(
             "find.html",
             brands=qualified_brands,
+            filtered=True,
             all_materials=all_materials,
             error_message=error_message,
             selected_synthetic=selected_synthetic,
@@ -212,10 +218,13 @@ def find_brands():
             selected_most_used=selected_most_used,
         )
 
-    # GET request
+    # GET request: show every brand, best score first
+    all_scores = sorted((Scores(b) for b in brand_list), key=lambda sc: sc.score, reverse=True)
     return render_template(
         "find.html",
-        brands=qualified_brands
+        brands=all_scores,
+        all_materials=all_materials,
+        filtered=False,
         )
     
 
@@ -227,3 +236,5 @@ class Scores:
         self.subscore_synthetic = get_synthetic_score(brand)
         self.subscore_mixed = get_mixed_material_score(brand)
         self.most_used = get_most_used_materials(brand)
+        self.breakdown = get_material_breakdown(brand)
+        self.item_count = get_item_count(brand)

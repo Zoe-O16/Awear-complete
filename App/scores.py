@@ -148,3 +148,33 @@ def get_all_materials():
         material_names.add(material.material_name.lower())
 
     return material_names
+
+def get_material_breakdown(brand_name, top=5):
+    """
+    Share of each material in all fabric used by a brand (for the pie chart).
+    Returns [(material, percentage, is_natural)], the top materials plus "other"
+    """
+    totals = {}
+    items = Item.query.join(Brand).filter(Brand.brand_name == brand_name).all()
+    for item in items:
+        for item_material in item.item_materials:
+            if item_material.material and item_material.material_percentage:
+                name = item_material.material.material_name.lower()
+                totals[name] = totals.get(name, 0) + item_material.material_percentage
+
+    total = sum(totals.values())
+    if total == 0:
+        return []
+
+    ranked = sorted(totals.items(), key=lambda v: v[1], reverse=True)
+    breakdown = [(name, round(value / total * 100, 1), name in NATURAL_FIBERS) for name, value in ranked[:top]]
+
+    rest = sum(value for _, value in ranked[top:])
+    if rest:
+        breakdown.append(("other", round(rest / total * 100, 1), None))
+    return breakdown
+
+
+def get_item_count(brand_name):
+    """Number of products the scores are based on"""
+    return Item.query.join(Brand).filter(Brand.brand_name == brand_name).count()

@@ -1,0 +1,105 @@
+{# Reusable score card with charts. Usage: {% from "_scorecard.html" import scorecard %} {{ scorecard(scores) }} #}
+
+{% macro rating_class(rating) -%}
+  {%- if rating in ["good", "excellent"] %}good{% elif rating == "moderate" %}moderate{% else %}bad{% endif -%}
+{%- endmacro %}
+
+{% macro scorecard(s, compact=false) %}
+{% set natural_colors = ["#4C7958", "#679272", "#8fb39a", "#b9d2be"] %}
+{% set synthetic_colors = ["#b74675", "#d46f98", "#e9a3c0", "#f4c9da"] %}
+<article class="scorecard {{ rating_class(s.rating) }}">
+  <header class="scorecard-head">
+    <div>
+      <h2 class="brand-name">{{ s.brand|replace("-", " ") }}</h2>
+      <p class="muted">Based on {{ s.item_count }} products</p>
+    </div>
+    <span class="rating-pill">{{ s.rating }}</span>
+  </header>
+
+  <div class="stats">
+    {# Overall score ring #}
+    <div class="stat">
+      <svg class="ring" viewBox="0 0 36 36" aria-label="Overall score {{ s.score }} out of 10">
+        <circle class="ring-bg" cx="18" cy="18" r="15.915"></circle>
+        <circle class="ring-value" cx="18" cy="18" r="15.915"
+                style="--value: {{ (s.score * 10)|round(1) }}"></circle>
+        <text x="18" y="20.5" class="ring-text">{{ s.score }}</text>
+      </svg>
+      <p class="stat-label">overall score <span class="muted">/ 10</span></p>
+    </div>
+
+    {# Synthetic vs natural #}
+    <div class="stat">
+      <svg class="ring" viewBox="0 0 36 36" aria-label="{{ s.subscore_synthetic }}% synthetic">
+        <circle class="ring-bg natural" cx="18" cy="18" r="15.915"></circle>
+        <circle class="ring-value synthetic" cx="18" cy="18" r="15.915"
+                style="--value: {{ s.subscore_synthetic }}"></circle>
+        <text x="18" y="20.5" class="ring-text small">{{ s.subscore_synthetic|round|int }}%</text>
+      </svg>
+      <p class="stat-label">synthetic fabric</p>
+    </div>
+
+    {# Mixed synthetics per item #}
+    <div class="stat">
+      <div class="dots" aria-label="{{ s.subscore_mixed }} synthetic materials per item">
+        {% for i in range(4) %}
+          {% set fill = [[s.subscore_mixed - i, 0]|max, 1]|min %}
+          <span class="dot" style="--fill: {{ (fill * 100)|round|int }}%"></span>
+        {% endfor %}
+      </div>
+      <p class="stat-big">{{ s.subscore_mixed }}</p>
+      <p class="stat-label">synthetics mixed into an item</p>
+    </div>
+  </div>
+
+  {% if s.breakdown %}
+  <div class="breakdown">
+    <h3>What their clothes are made of</h3>
+    <div class="pie-wrap">
+      <svg class="pie" viewBox="0 0 36 36" role="img" aria-label="Material breakdown">
+        {% set ns = namespace(offset=0, n=0, s=0) %}
+        {% for name, pct, natural in s.breakdown %}
+          {% if natural is none %}{% set color = "#cfc8b0" %}
+          {% elif natural %}{% set color = natural_colors[ns.n % 4] %}{% set ns.n = ns.n + 1 %}
+          {% else %}{% set color = synthetic_colors[ns.s % 4] %}{% set ns.s = ns.s + 1 %}{% endif %}
+          <circle class="slice" data-slice="{{ loop.index }}" cx="18" cy="18" r="15.915"
+                  stroke="{{ color }}" stroke-dasharray="{{ pct }} {{ 100 - pct }}"
+                  stroke-dashoffset="{{ 25 - ns.offset }}">
+            <title>{{ name }}: {{ pct }}%</title>
+          </circle>
+          {% set ns.offset = ns.offset + pct %}
+        {% endfor %}
+      </svg>
+      <ul class="legend">
+        {% set ns2 = namespace(n=0, s=0) %}
+        {% for name, pct, natural in s.breakdown %}
+          {% if natural is none %}{% set color = "#cfc8b0" %}
+          {% elif natural %}{% set color = natural_colors[ns2.n % 4] %}{% set ns2.n = ns2.n + 1 %}
+          {% else %}{% set color = synthetic_colors[ns2.s % 4] %}{% set ns2.s = ns2.s + 1 %}{% endif %}
+          <li data-slice="{{ loop.index }}">
+            <span class="swatch" style="background: {{ color }}"></span>
+            <span class="legend-name">{{ name }}</span>
+            <span class="legend-pct">{{ pct }}%</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+    <p class="muted key"><span class="swatch" style="background:#4C7958"></span> natural
+      <span class="swatch" style="background:#b74675"></span> synthetic or semi-synthetic</p>
+  </div>
+  {% endif %}
+
+  {% if not compact and s.most_used %}
+  <div class="most-used">
+    <h3>Found in how many products</h3>
+    {% for material, percent in s.most_used %}
+      <div class="bar-row">
+        <span class="bar-label">{{ material }}</span>
+        <span class="bar"><span class="bar-fill" style="--value: {{ [percent, 100]|min }}%"></span></span>
+        <span class="bar-value">{{ percent|round|int }}%</span>
+      </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+</article>
+{% endmacro %}

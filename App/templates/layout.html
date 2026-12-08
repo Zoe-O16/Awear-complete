@@ -24,7 +24,7 @@
     </head>
 
 
-<body class="{% block body_class %}{% endblock %}"></body>
+<body class="{% block body_class %}{% endblock %}">
     <header>
         <a href="{{ url_for('index') }}">
             <img src="{{ url_for('static', filename='round_logo.png') }}" alt="Home" class="logo">
@@ -45,5 +45,6 @@
         {% block content %}
         {% endblock %}
     </main>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
 </html>

@@ -1,68 +1,41 @@
 {% extends "layout.html" %}
+{% from "_scorecard.html" import scorecard %}
 
 {% block title %}Compare{% endblock %}
-{% block header_title %}CHECK BRANDS{% endblock %}
+{% block header_title %}COMPARE BRANDS{% endblock %}
 
 {% block content %}
-  <div class="compare">
-    <h2>Compare Brands</h2>
-    <form action="{{ url_for('compare') }}" method="post">
-      <div>
-        <label for="brand1">Brand 1:</label>
-        <select name="brand1" id="brand1" required>
-          <option value="" disabled {% if not brand1 %}selected{% endif %}>Select brand 1</option>
-          {% for brand in brands %}
-            <option value="{{ brand }}" {% if brand == brand1 %}selected{% endif %}>{{ brand }}</option>
-          {% endfor %}
-        </select>
-      </div>
-
-      <div>
-        <label for="brand2">Brand 2:</label>
-        <select name="brand2" id="brand2" required>
-          <option value="" disabled {% if not brand2 %}selected{% endif %}>Select brand 2</option>
-          {% for brand in brands %}
-            <option value="{{ brand }}" {% if brand == brand2 %}selected{% endif %}>{{ brand }}</option>
-          {% endfor %}
-        </select>
-      </div>
-
+  <div class="page">
+    <form class="inline-form" action="{{ url_for('compare') }}" method="post">
+      <select name="brand1" id="brand1" required aria-label="First brand">
+        <option value="" disabled {% if not brand1 %}selected{% endif %}>First brand</option>
+        {% for brand in brands %}
+          <option value="{{ brand }}" {% if brand == brand1 %}selected{% endif %}>{{ brand }}</option>
+        {% endfor %}
+      </select>
+      <span class="vs">vs</span>
+      <select name="brand2" id="brand2" required aria-label="Second brand">
+        <option value="" disabled {% if not brand2 %}selected{% endif %}>Second brand</option>
+        {% for brand in brands %}
+          <option value="{{ brand }}" {% if brand == brand2 %}selected{% endif %}>{{ brand }}</option>
+        {% endfor %}
+      </select>
       <button type="submit">Compare</button>
     </form>
 
-    <div class="results">
-      {% if scores1 %}
-        <div class="result-column">
-          <h2>Sustainability Score for {{ brand1 }}</h2>
-          <p>{{ scores1.score }} / 10</p>
-          <p>{{ scores1.rating }}</p>
-          <p>Average of {{ scores1.subscore_synthetic }}% synthetic fibres</p>
-          <p>Average of {{ scores1.subscore_mixed }} synthetic materials mixed in to the item</p>
-          <p>Top 3 materials used:</p>
-          <ul>
-            {% for material, percent in scores1.most_used %}
-              <li>{{ material }}: {{ percent }}%</li>
-            {% endfor %}
-          </ul>
-        </div>
-      {% endif %}
+    {% if scores1 and scores2 %}
+      {% set diff = (scores1.score - scores2.score)|round(2) %}
+      <p class="verdict">
+        {% if diff > 0 %}<strong>{{ brand1|replace('-', ' ') }}</strong> scores {{ diff }} points higher than <strong>{{ brand2|replace('-', ' ') }}</strong>.
+        {% elif diff < 0 %}<strong>{{ brand2|replace('-', ' ') }}</strong> scores {{ -diff }} points higher than <strong>{{ brand1|replace('-', ' ') }}</strong>.
+        {% else %}Both brands score the same.{% endif %}
+      </p>
+    {% endif %}
 
-      {% if scores2 %}
-        <div class="result-column">
-          <h2>Sustainability Score for {{ brand2 }}</h2>
-          <p>{{ scores2.score }} / 10</p>
-          <p>{{ scores2.rating }}</p>
-          <p>Average of {{ scores2.subscore_synthetic }}% synthetic fibres</p>
-          <p>Average of {{ scores2.subscore_mixed }} synthetic materials mixed in to the item</p>
-          <p>Top 3 materials used:</p>
-          <ul>
-            {% for material, percent in scores2.most_used %}
-              <li>{{ material }}: {{ percent }}%</li>
-            {% endfor %}
-          </ul>
-        </div>
-      {% endif %}
+    <div class="compare-grid">
+      {% if scores1 %}{{ scorecard(scores1) }}{% endif %}
+      {% if scores2 %}{{ scorecard(scores2) }}
+      {% elif scores1 %}<div class="placeholder">Pick a second brand to compare</div>{% endif %}
     </div>
   </div>
-
 {% endblock %}
